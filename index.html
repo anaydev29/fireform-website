@@ -3,14 +3,77 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Report once, file everywhere — FireForm</title>
+    <title>FireForm — Report once, file everywhere | Local AI PDF Form Filler</title>
     <meta
       name="description"
-      content="FireForm is an open-source, local-first tool for first responders: describe an incident once and it fills your PDF forms. A recognized Digital Public Good.">
+      content="FireForm is a free, open-source, local-first AI tool for first responders: dictate or type an incident once and automatically fill ICS and PDF forms offline. A UN-recognized Digital Public Good.">
+    <meta name="keywords" content="FireForm, first responder software, ICS forms, PDF form filler, local AI, llama.cpp, emergency response, Digital Public Good, open source">
+    <meta name="author" content="FireForm">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#18181b">
+    <link rel="canonical" href="https://thefireform.org/">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="apple-touch-icon" href="assets/app-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FireForm">
+    <meta property="og:url" content="https://thefireform.org/">
+    <meta property="og:title" content="FireForm — Report once, file everywhere">
+    <meta property="og:description" content="Open-source, local-first AI tool for first responders. Describe an incident once and fill your ICS &amp; PDF forms offline. Recognized Digital Public Good.">
+    <meta property="og:image" content="https://thefireform.org/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FireForm — Open-source local-first AI form filling for first responders">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FireForm — Report once, file everywhere">
+    <meta name="twitter:description" content="Open-source, local-first AI tool for first responders. Describe an incident once and fill your PDF forms offline.">
+    <meta name="twitter:image" content="https://thefireform.org/assets/og-image.png">
     <link rel="icon" type="image/png" href="assets/app-icon.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
     <script defer src="script.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://thefireform.org/#organization",
+            "name": "FireForm",
+            "url": "https://thefireform.org/",
+            "logo": "https://thefireform.org/assets/app-icon.png",
+            "sameAs": [
+              "https://github.com/fireform-core",
+              "https://discord.gg/GjTvNXTrzP"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://thefireform.org/#website",
+            "url": "https://thefireform.org/",
+            "name": "FireForm",
+            "publisher": { "@id": "https://thefireform.org/#organization" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "FireForm",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "macOS, Windows, Linux",
+            "softwareVersion": "1.1.3",
+            "license": "https://opensource.org/licenses/MIT",
+            "url": "https://thefireform.org/",
+            "downloadUrl": "https://thefireform.org/download.html",
+            "screenshot": "https://thefireform.org/assets/screenshots/fill.png",
+            "description": "Open-source, local-first AI desktop app for first responders that turns a single typed or dictated incident narrative into filled ICS and PDF forms.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": { "@id": "https://thefireform.org/#organization" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body id="top" class="home">
     <a class="skip" href="#content">Skip to content</a>
@@ -400,7 +463,7 @@
         </div>
         <div class="people">
           <div>
-            <img src="assets/team/marc.jpg" alt="">
+            <img src="assets/team/marc.jpg" loading="lazy" decoding="async" alt="Marc Vergés, FireForm co-creator">
             <strong>Marc Vergés</strong>
             <span>Desktop app and AI pipeline</span>
             <a href="https://www.linkedin.com/in/marc-verg%C3%A9s/" aria-label="Marc Vergés on LinkedIn">
@@ -409,7 +472,7 @@
             </a>
           </div>
           <div>
-            <img src="assets/team/vincent.png" alt="">
+            <img src="assets/team/vincent.png" loading="lazy" decoding="async" alt="Vincent Harkins, FireForm co-creator">
             <strong>Vincent Harkins</strong>
             <span>Benchmarks and field mapping</span>
             <a

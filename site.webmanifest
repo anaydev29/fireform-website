@@ -1,0 +1,16 @@
+{
+  "name": "FireForm",
+  "short_name": "FireForm",
+  "description": "Open-source, local-first AI form filling for first responders. Report once, file everywhere.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#18181b",
+  "icons": [
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
