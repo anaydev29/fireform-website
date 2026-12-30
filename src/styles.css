@@ -3173,9 +3173,9 @@ html {
 .lang-switcher-mobile .lang-select {
   width: 100%;
 }
-@media (min-width: 901px) and (max-width: 1120px) {
+@media (min-width: 761px) and (max-width: 1120px) {
   .head nav {
-    gap: clamp(12px, 1.5vw, 22px);
+    gap: clamp(10px, 1.5vw, 22px);
     font-size: 13.5px;
   }
   .head nav > a,
@@ -3200,73 +3200,66 @@ html {
     height: 13px;
   }
 }
-@media (max-width: 900px) {
+@media (min-width: 761px) and (max-width: 960px) {
+  header .head {
+    width: 96%;
+    gap: 8px;
+  }
+  .head .brand {
+    font-size: 19px;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .head .brand img {
+    width: 30px;
+    border-radius: 8px;
+  }
+  .head nav {
+    gap: clamp(8px, 1.2vw, 16px);
+    font-size: 12.5px;
+  }
+  .head .nav-trigger svg {
+    width: 12px;
+    height: 12px;
+  }
+  .head .actions {
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .head .smallbtn {
+    font-size: 12px;
+    padding: 0 9px;
+    height: 36px;
+    gap: 4px;
+  }
+  .head .smallbtn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .lang-switcher-desktop,
+  .lang-switcher-desktop .lang-select {
+    height: 36px;
+  }
+  .lang-switcher-desktop .lang-select {
+    padding: 0 20px 0 24px;
+    font-size: 12px;
+  }
+  .lang-switcher-desktop .lang-icon {
+    left: 7px;
+    width: 13px;
+    height: 13px;
+  }
+  .lang-switcher-desktop .lang-chevron {
+    right: 5px;
+    width: 12px;
+    height: 12px;
+  }
+}
+@media (max-width: 760px) {
   .lang-switcher-desktop {
     display: none;
   }
   .lang-switcher-mobile {
     display: flex;
-  }
-  .head .git {
-    display: none;
-  }
-  .mobile-only {
-    display: flex;
-    gap: 6px;
-    align-items: center;
-  }
-  #menu {
-    display: grid;
-    font-size: 19px;
-  }
-  nav {
-    display: none;
-  }
-  nav.open {
-    display: grid;
-    max-height: calc(100dvh - 65px);
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    padding: 14px 5% 22px;
-    gap: 18px;
-    background: white;
-    border-bottom: 1px solid var(--line);
-    box-shadow: var(--sh);
-  }
-  .nav-dropdown {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .nav-trigger {
-    justify-content: space-between;
-    padding: 4px 0;
-    width: 100%;
-  }
-  .mega-menu {
-    position: static;
-    transform: none;
-    width: 100%;
-    margin-top: 8px;
-    box-shadow: none;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 12px;
-    max-height: none;
-    overflow: visible;
-  }
-  .mega-grid,
-  .mega-grid-2 {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  .mega-head,
-  .mega-foot {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
   }
 }
