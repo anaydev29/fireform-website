@@ -27,47 +27,63 @@ document.addEventListener("focusin", (event) => {
   if (!event.target.closest("header")) showMenu(false);
 });
 
-const productsDropdown = document.querySelector(".nav-dropdown");
-const productsToggle = document.querySelector("#products-toggle");
-const productsMenu = document.querySelector("#products-menu");
-if (productsDropdown && productsToggle && productsMenu) {
-  let closeTimer = null;
-  const setProductsOpen = (open) => {
-    clearTimeout(closeTimer);
-    productsToggle.setAttribute("aria-expanded", String(open));
-    productsMenu.hidden = !open;
-  };
-  const scheduleClose = () => {
-    clearTimeout(closeTimer);
-    closeTimer = setTimeout(() => setProductsOpen(false), 140);
-  };
+const navDropdowns = Array.from(document.querySelectorAll(".nav-dropdown"));
+if (navDropdowns.length) {
+  const controllers = [];
+  navDropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".nav-trigger");
+    const menuEl = dropdown.querySelector(".mega-menu");
+    if (!toggle || !menuEl) return;
+    let closeTimer = null;
 
-  productsDropdown.addEventListener("mouseenter", () => {
-    if (window.innerWidth > 900) setProductsOpen(true);
-  });
-  productsDropdown.addEventListener("mouseleave", () => {
-    if (window.innerWidth > 900) scheduleClose();
-  });
-  productsMenu.addEventListener("mouseenter", () => {
-    if (window.innerWidth > 900) clearTimeout(closeTimer);
-  });
-  productsMenu.addEventListener("mouseleave", () => {
-    if (window.innerWidth > 900) scheduleClose();
+    const setOpen = (open) => {
+      clearTimeout(closeTimer);
+      if (open) {
+        controllers.forEach((other) => {
+          if (other.menuEl !== menuEl) other.setOpen(false);
+        });
+      }
+      toggle.setAttribute("aria-expanded", String(open));
+      menuEl.hidden = !open;
+    };
+    const scheduleClose = () => {
+      clearTimeout(closeTimer);
+      closeTimer = setTimeout(() => setOpen(false), 140);
+    };
+
+    controllers.push({ toggle, menuEl, setOpen });
+
+    dropdown.addEventListener("mouseenter", () => {
+      if (window.innerWidth > 900) setOpen(true);
+    });
+    dropdown.addEventListener("mouseleave", () => {
+      if (window.innerWidth > 900) scheduleClose();
+    });
+    menuEl.addEventListener("mouseenter", () => {
+      if (window.innerWidth > 900) clearTimeout(closeTimer);
+    });
+    menuEl.addEventListener("mouseleave", () => {
+      if (window.innerWidth > 900) scheduleClose();
+    });
+    toggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setOpen(menuEl.hidden);
+    });
   });
 
-  productsToggle.addEventListener("click", (event) => {
-    event.stopPropagation();
-    setProductsOpen(productsMenu.hidden);
-  });
   document.addEventListener("click", (event) => {
-    if (!productsMenu.hidden && !event.target.closest(".nav-dropdown")) {
-      setProductsOpen(false);
+    if (!event.target.closest(".nav-dropdown")) {
+      controllers.forEach((c) => c.setOpen(false));
     }
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !productsMenu.hidden) {
-      setProductsOpen(false);
-      productsToggle.focus();
+    if (event.key === "Escape") {
+      controllers.forEach((c) => {
+        if (!c.menuEl.hidden) {
+          c.setOpen(false);
+          c.toggle.focus();
+        }
+      });
     }
   });
 }
