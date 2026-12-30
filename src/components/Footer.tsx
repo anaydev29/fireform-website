@@ -11,7 +11,7 @@ export function Footer() {
           <img src="/assets/app-icon.png" alt="" />
           {t('common.brandName')}
         </Link>
-        <Link to="/products">{t('footer.products')}</Link>
+        <Link to="/products/">{t('footer.products')}</Link>
         <Link to="/dpg/">{t('footer.dpg')}</Link>
         <Link to="/privacy/">{t('footer.privacy')}</Link>
         <Link to="/terms/">{t('footer.terms')}</Link>

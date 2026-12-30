@@ -95,19 +95,73 @@ describe('FireForm website smoke tests', () => {
   });
 
   it.each([
-    '/download',
-    '/dpg',
-    '/privacy',
-    '/terms',
-    '/about',
-    '/about/team',
-    '/about/news',
-    '/about/contribute',
-    '/about/publications',
+    ['/download/', 'Download FireForm', 'What you need'],
+    ['/dpg/', 'Digital Public Good & SDG Relevance', 'Relevant Sustainable Development Goals'],
+    ['/privacy/', 'Privacy Policy', '1. Local-First Architecture'],
+    ['/terms/', 'Terms of Service', '1. Acceptance of Terms'],
+    ['/about/', 'About FireForm', 'Everything behind FireForm.'],
+    ['/about/contribute/', 'Build with the FireForm community.', 'Three ways to get started.'],
+    ['/about/news/', 'Featured stories, quotes, and community updates.', 'Featured LinkedIn posts.'],
+    ['/about/publications/', 'Publications & Articles', 'Paper highlights'],
+    ['/about/team/', 'Who builds FireForm?', 'Project stewardship'],
+  ])('renders ported Batch 2A page %s without placeholder', (route, h1Text, sectionHeading) => {
+    renderAt(route);
+    const meta = getRouteMeta(route);
+    expect(meta).not.toBeNull();
+    expect(document.title).toBe(meta?.title);
+    expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute(
+      'href',
+      meta?.canonical,
+    );
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(h1Text);
+    expect(screen.getByRole('heading', { level: 2, name: sectionHeading })).toBeInTheDocument();
+    expect(screen.queryByText(/Migration in progress/i)).toBeNull();
+    expect(screen.queryByRole('link', { name: 'Back to home' })).toBeNull();
+  });
+
+  it('renders trailing-slash internal links across ported Batch 2A pages', () => {
+    const { unmount } = renderAt('/dpg/');
+    expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute(
+      'href',
+      '/privacy/',
+    );
+    unmount();
+
+    const { unmount: unmountTerms } = renderAt('/terms/');
+    expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute(
+      'href',
+      '/privacy/',
+    );
+    unmountTerms();
+
+    const { unmount: unmountAbout } = renderAt('/about/');
+    expect(screen.getByRole('link', { name: 'Meet the Team' })).toHaveAttribute(
+      'href',
+      '/about/team/',
+    );
+    expect(screen.getByRole('link', { name: 'DPG' })).toHaveAttribute('href', '/dpg/');
+    unmountAbout();
+
+    renderAt('/about/team/');
+    expect(screen.getByRole('link', { name: 'News & Press' })).toHaveAttribute(
+      'href',
+      '/about/news/',
+    );
+    expect(screen.getByRole('link', { name: 'How to Contribute' })).toHaveAttribute(
+      'href',
+      '/about/contribute/',
+    );
+    const dpgLinks = screen.getAllByRole('link', { name: 'Digital Public Good' });
+    for (const link of dpgLinks) {
+      expect(link).toHaveAttribute('href', '/dpg/');
+    }
+  });
+
+  it.each([
     '/products',
     '/products/voice-recognition',
     '/products/template-studio',
-  ])('renders route %s with preserved document metadata', (route) => {
+  ])('renders placeholder for unported product route %s with preserved metadata', (route) => {
     renderAt(route);
     const meta = getRouteMeta(route);
     expect(meta).not.toBeNull();

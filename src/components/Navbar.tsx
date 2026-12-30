@@ -199,21 +199,21 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaProducts.groups.intake')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/products/voice-recognition">
+                      <Link className="mega-item" to="/products/voice-recognition/">
                         <span className="mega-icon"><MicStandIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.voice.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.voice.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/form-filling">
+                      <Link className="mega-item" to="/products/form-filling/">
                         <span className="mega-icon"><SparklesIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.formFilling.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.formFilling.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/template-studio">
+                      <Link className="mega-item" to="/products/template-studio/">
                         <span className="mega-icon"><LayersIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.templateStudio.title')}</span>
@@ -227,21 +227,21 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaProducts.groups.ai')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/products/llm-providers">
+                      <Link className="mega-item" to="/products/llm-providers/">
                         <span className="mega-icon"><CpuIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.llmProviders.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.llmProviders.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/service-analyzer">
+                      <Link className="mega-item" to="/products/service-analyzer/">
                         <span className="mega-icon"><ActivityIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.serviceAnalyzer.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.serviceAnalyzer.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/languages">
+                      <Link className="mega-item" to="/products/languages/">
                         <span className="mega-icon"><GlobeIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.languages.title')}</span>
@@ -253,7 +253,7 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaProducts.groups.insights')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/products/submissions-analytics">
+                      <Link className="mega-item" to="/products/submissions-analytics/">
                         <span className="mega-icon"><ChartLineIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.submissions.title')}</span>
@@ -267,21 +267,21 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaProducts.groups.compliance')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/products/digital-signing">
+                      <Link className="mega-item" to="/products/digital-signing/">
                         <span className="mega-icon"><ShieldCheckIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.digitalSigning.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.digitalSigning.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/profile-context">
+                      <Link className="mega-item" to="/products/profile-context/">
                         <span className="mega-icon"><UserIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.profileContext.title')}</span>
                           <span className="mega-item-sub">{t('megaProducts.items.profileContext.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/products/template-packs">
+                      <Link className="mega-item" to="/products/template-packs/">
                         <span className="mega-icon"><ArchiveIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.templatePacks.title')}</span>
@@ -293,7 +293,7 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaProducts.groups.insights')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/products/periodic-reports">
+                      <Link className="mega-item" to="/products/periodic-reports/">
                         <span className="mega-icon"><FileChartColumnIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaProducts.items.periodicReports.title')}</span>
@@ -306,7 +306,7 @@ export function Navbar() {
               </div>
               <div className="mega-foot">
                 <span>{t('megaProducts.footText')}</span>
-                <Link to="/products">
+                <Link to="/products/">
                   {t('megaProducts.footLink')}
                   <ArrowRightIcon />
                 </Link>
@@ -362,14 +362,14 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaAbout.groups.organization')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/about/team">
+                      <Link className="mega-item" to="/about/team/">
                         <span className="mega-icon"><TeamIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaAbout.items.team.title')}</span>
                           <span className="mega-item-sub">{t('megaAbout.items.team.sub')}</span>
                         </span>
                       </Link>
-                      <Link className="mega-item" to="/about/news">
+                      <Link className="mega-item" to="/about/news/">
                         <span className="mega-icon"><NewspaperIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaAbout.items.news.title')}</span>
@@ -390,7 +390,7 @@ export function Navbar() {
                   <div>
                     <p className="mega-group-label">{t('megaAbout.groups.community')}</p>
                     <div className="mega-list">
-                      <Link className="mega-item" to="/about/contribute">
+                      <Link className="mega-item" to="/about/contribute/">
                         <span className="mega-icon"><GitHubOutlineIcon /></span>
                         <span className="mega-item-text">
                           <span className="mega-item-title">{t('megaAbout.items.contribute.title')}</span>
@@ -417,7 +417,7 @@ export function Navbar() {
               </div>
               <div className="mega-foot">
                 <span>{t('megaAbout.footText')}</span>
-                <Link to="/about">
+                <Link to="/about/">
                   {t('megaAbout.footLink')}
                   <ArrowRightIcon />
                 </Link>

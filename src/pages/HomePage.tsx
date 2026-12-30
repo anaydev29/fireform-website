@@ -327,7 +327,7 @@ export function HomePage() {
               </div>
               <div className="gsoc-meta">
                 <span>{t('home.gsoc.abhishek.meta')}</span>
-                <Link to="/about/publications">{t('home.gsoc.abhishek.link')}</Link>
+                <Link to="/about/publications/">{t('home.gsoc.abhishek.link')}</Link>
               </div>
             </article>
           </div>
@@ -354,7 +354,7 @@ export function HomePage() {
               </a>
               <Link
                 className="btn"
-                to="/about/contribute"
+                to="/about/contribute/"
                 style={{ background: '#18181b', color: '#fafafa', borderColor: '#3f3f46' }}
               >
                 {t('home.gsoc.next.ctaContribute')}
@@ -415,7 +415,7 @@ export function HomePage() {
               <span className="over">{t('home.news.over')}</span>
               <h2>{t('home.news.heading')}</h2>
             </div>
-            <Link className="smallbtn" to="/about/news">
+            <Link className="smallbtn" to="/about/news/">
               {t('home.news.allLink')}
             </Link>
           </div>

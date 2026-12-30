@@ -35,7 +35,7 @@ export function PlaceholderPage({ path, notFound = false }: PlaceholderPageProps
           {t('placeholder.backHome')}
         </Link>
         {path !== '/products' && (
-          <Link className="btn" to="/products">
+          <Link className="btn" to="/products/">
             {t('placeholder.viewAllProducts')}
           </Link>
         )}

@@ -64,7 +64,7 @@ export function ContactSection() {
               <MailIcon />
               {t('home.contact.ctaDirect')}
             </button>
-            <Link className="btn" to="/about">
+            <Link className="btn" to="/about/">
               {t('home.contact.ctaAbout')}
             </Link>
           </div>

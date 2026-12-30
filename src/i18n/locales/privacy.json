@@ -1,0 +1,59 @@
+{
+  "header": {
+    "badgeStars": "Privacy by design",
+    "badgeText": "Local by default",
+    "title": "Privacy Policy",
+    "subtitle": "FireForm is local by default. With a local AI model, your incident notes, templates and filled forms stay on your computer. This page explains when data can leave it."
+  },
+  "s1": {
+    "heading": "1. Local-First Architecture",
+    "p1": "By default, FireForm processes everything on your computer. Information extraction uses a local Large Language Model (LLM) through Ollama, and voice transcription uses faster-whisper, also running locally.",
+    "p2": "We do not run central servers that collect your data, and FireForm does not send telemetry. We do not collect, process, or share your PII.",
+    "p3": "Data leaves your computer only in these cases:",
+    "items": [
+      {
+        "label": "Cloud AI providers (optional):",
+        "text": "If you add an API key for Gemini, OpenAI or Anthropic and choose that provider, the incident text and form fields are sent to that provider and handled under its terms and privacy policy."
+      },
+      {
+        "label": "Weather and address lookups (optional):",
+        "text": "When you use them, FireForm sends the location you entered to Open-Meteo (weather) or OpenStreetMap Nominatim (address)."
+      },
+      {
+        "label": "Downloads:",
+        "text": "On first run, FireForm downloads the AI model through Ollama. On Windows, the installer can also download Ollama itself."
+      }
+    ]
+  },
+  "s2": {
+    "heading": "2. Data Collection and Usage",
+    "p1": "The only data FireForm handles is what you enter (voice memos, text notes, and PDF templates) to fill forms. It is stored on your computer in a local database (SQLite by default) and as files. You keep full ownership and control of this data, and can delete or export it at any time.",
+    "p2": "Because the data stays on your device unless you choose a cloud provider or a lookup, consent management and data subject requests are within the control of the user or the deploying organization (for example, a fire department)."
+  },
+  "s3": {
+    "heading": "3. Applicable Laws",
+    "p1": "FireForm is not certified under any privacy or health-data law. Keeping processing on the local computer can help deploying organizations meet their own obligations, for example under:",
+    "items": [
+      {
+        "label": "Health Insurance Portability and Accountability Act (HIPAA):",
+        "text": "With a local model, EMS and health-related incident data stays on the device. Using a cloud provider sends it to that provider; check your own requirements before doing so."
+      },
+      {
+        "label": "California Consumer Privacy Act (CCPA) / CPRA:",
+        "text": "We do not share or sell consumer data."
+      },
+      {
+        "label": "General Data Protection Regulation (GDPR):",
+        "text": "Local processing avoids cross-border transfers unless you choose a cloud provider or an online lookup."
+      }
+    ]
+  },
+  "s4": {
+    "heading": "4. Contact Us",
+    "before": "If you have any questions about this Privacy Policy or how FireForm handles data, please contact the maintainers via our ",
+    "githubLink": "GitHub Repository",
+    "middle": " or on ",
+    "discordLink": "Discord",
+    "after": "."
+  }
+}
