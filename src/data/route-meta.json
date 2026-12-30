@@ -1,0 +1,1091 @@
+{
+  "/": {
+    "file": "index.html",
+    "title": "FireForm — Report once, file everywhere | Local AI PDF Form Filler",
+    "description": "FireForm is a free, open-source, local-first AI tool for first responders: dictate or type an incident once and automatically fill ICS and PDF forms offline. A UN-recognized Digital Public Good.",
+    "keywords": "FireForm, first responder software, ICS forms, PDF form filler, local AI, llama.cpp, emergency response, Digital Public Good, open source",
+    "author": "FireForm",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/",
+      "title": "FireForm — Report once, file everywhere",
+      "description": "Open-source, local-first AI tool for first responders. Describe an incident once and fill your ICS & PDF forms offline. Recognized Digital Public Good.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": "1200",
+      "imageHeight": "630",
+      "imageAlt": "FireForm — Open-source local-first AI form filling for first responders"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "FireForm — Report once, file everywhere",
+      "description": "Open-source, local-first AI tool for first responders. Describe an incident once and fill your PDF forms offline.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://thefireform.org/#organization",
+            "name": "FireForm",
+            "url": "https://thefireform.org/",
+            "logo": "https://thefireform.org/assets/app-icon.png",
+            "sameAs": [
+              "https://github.com/fireform-core",
+              "https://discord.gg/GjTvNXTrzP"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://thefireform.org/#website",
+            "url": "https://thefireform.org/",
+            "name": "FireForm",
+            "publisher": {
+              "@id": "https://thefireform.org/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "FireForm",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "macOS, Windows, Linux",
+            "softwareVersion": "1.1.3",
+            "license": "https://opensource.org/licenses/MIT",
+            "url": "https://thefireform.org/",
+            "downloadUrl": "https://thefireform.org/download.html",
+            "screenshot": "https://thefireform.org/assets/screenshots/fill.png",
+            "description": "Open-source, local-first AI desktop app for first responders that turns a single typed or dictated incident narrative into filled ICS and PDF forms.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": {
+              "@id": "https://thefireform.org/#organization"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/download": {
+    "file": "download.html",
+    "title": "Download FireForm v1.1.3 (macOS, Windows, Linux) — FireForm",
+    "description": "Download FireForm v1.1.3 for macOS (.dmg), Windows (.exe), and Linux (.AppImage). Free, open source, and local-first AI form filling.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/download/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/download/",
+      "title": "Download FireForm v1.1.3 — macOS, Windows & Linux",
+      "description": "Free, open-source desktop installers for FireForm. Runs locally on your computer with built-in AI.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Download FireForm v1.1.3 — macOS, Windows & Linux",
+      "description": "Free, open-source desktop installers for FireForm. Runs locally on your computer with built-in AI.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Download",
+            "item": "https://thefireform.org/download.html"
+          }
+        ]
+      }
+    ]
+  },
+  "/dpg": {
+    "file": "dpg.html",
+    "title": "Digital Public Good & UN SDGs — FireForm",
+    "description": "FireForm is an open-source, recognized Digital Public Good aligned with UN Sustainable Development Goals 16, 11, and 9.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/dpg/",
+    "og": {
+      "type": "article",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/dpg/",
+      "title": "Digital Public Good & UN SDGs — FireForm",
+      "description": "How FireForm aligns with UN Sustainable Development Goals 16, 11, and 9 and the Digital Public Goods Standard.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Digital Public Good & UN SDGs — FireForm",
+      "description": "How FireForm aligns with UN Sustainable Development Goals 16, 11, and 9 and the Digital Public Goods Standard.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Digital Public Good",
+            "item": "https://thefireform.org/dpg.html"
+          }
+        ]
+      }
+    ]
+  },
+  "/privacy": {
+    "file": "privacy.html",
+    "title": "Privacy Policy — FireForm",
+    "description": "FireForm Privacy Policy: local-first processing by default, and exact transparency on when data can leave your computer.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/privacy/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/privacy/",
+      "title": "Privacy Policy — FireForm",
+      "description": "FireForm Privacy Policy: local-first by default, and when data can leave your computer.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": null,
+      "title": null,
+      "description": null,
+      "image": null
+    },
+    "jsonLd": []
+  },
+  "/terms": {
+    "file": "terms.html",
+    "title": "Terms of Service — FireForm",
+    "description": "FireForm Terms of Service and MIT License conditions for using the FireForm open-source desktop application.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/terms/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/terms/",
+      "title": "Terms of Service — FireForm",
+      "description": "FireForm Terms of Service and MIT License conditions.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": null,
+      "title": null,
+      "description": null,
+      "image": null
+    },
+    "jsonLd": []
+  },
+  "/about": {
+    "file": "about/index.html",
+    "title": "About FireForm — Team, Press, Contributing & Governance",
+    "description": "Meet the FireForm team, read press coverage, learn how to contribute, and review our privacy policy and terms.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/about/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/about/",
+      "title": "About FireForm — Team, Press, Contributing & Governance",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "About FireForm — Team, Press, Contributing & Governance",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://thefireform.org/about/"
+          }
+        ]
+      }
+    ]
+  },
+  "/about/contribute": {
+    "file": "about/contribute/index.html",
+    "title": "How to Contribute — FireForm",
+    "description": "Contribute code, incident PDF templates, or documentation to FireForm.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/about/contribute/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/about/contribute/",
+      "title": "How to Contribute — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "How to Contribute — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How to Contribute",
+            "item": "https://thefireform.org/about/contribute/"
+          }
+        ]
+      }
+    ]
+  },
+  "/about/news": {
+    "file": "about/news/index.html",
+    "title": "News & Press — FireForm",
+    "description": "Press coverage, quotes, UN Reboot the Earth stories, DPGA recognition, and LinkedIn updates from FireForm.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/about/news/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/about/news/",
+      "title": "News & Press — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "News & Press — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "News &amp; Press",
+            "item": "https://thefireform.org/about/news/"
+          }
+        ]
+      }
+    ]
+  },
+  "/about/publications": {
+    "file": "about/publications/index.html",
+    "title": "Publications & Articles — FireForm",
+    "description": "Research publications and technical articles from the FireForm team, including our Zenodo benchmark paper on local LLM emergency form filling.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/about/publications/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/about/publications/",
+      "title": "Publications & Articles — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Publications & Articles — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Publications &amp; Articles",
+            "item": "https://thefireform.org/about/publications/"
+          }
+        ]
+      }
+    ]
+  },
+  "/about/team": {
+    "file": "about/team/index.html",
+    "title": "Team & Founders — FireForm",
+    "description": "Meet the 5 founders, maintainers, and contributors building FireForm.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/about/team/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/about/team/",
+      "title": "Team & Founders — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Team & Founders — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Team &amp; Founders",
+            "item": "https://thefireform.org/about/team/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products": {
+    "file": "products/index.html",
+    "title": "Products & Platform Modules — FireForm",
+    "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/",
+      "title": "Products & Platform Modules — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Products & Platform Modules — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/digital-signing": {
+    "file": "products/digital-signing/index.html",
+    "title": "Digital Certificate Signing — FireForm",
+    "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/digital-signing/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/digital-signing/",
+      "title": "Digital Certificate Signing — FireForm",
+      "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Digital Certificate Signing — FireForm",
+      "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Digital Certificate Signing",
+            "item": "https://thefireform.org/products/digital-signing/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/form-filling": {
+    "file": "products/form-filling/index.html",
+    "title": "Automated Form Filling — FireForm",
+    "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/form-filling/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/form-filling/",
+      "title": "Automated Form Filling — FireForm",
+      "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Automated Form Filling — FireForm",
+      "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Automated Form Filling",
+            "item": "https://thefireform.org/products/form-filling/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/languages": {
+    "file": "products/languages/index.html",
+    "title": "Multi-Language Support — FireForm",
+    "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/languages/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/languages/",
+      "title": "Multi-Language Support — FireForm",
+      "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Multi-Language Support — FireForm",
+      "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Multi-Language Support",
+            "item": "https://thefireform.org/products/languages/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/llm-providers": {
+    "file": "products/llm-providers/index.html",
+    "title": "LLM Providers & Models — FireForm",
+    "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/llm-providers/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/llm-providers/",
+      "title": "LLM Providers & Models — FireForm",
+      "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "LLM Providers & Models — FireForm",
+      "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "LLM Providers & Models",
+            "item": "https://thefireform.org/products/llm-providers/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/periodic-reports": {
+    "file": "products/periodic-reports/index.html",
+    "title": "Periodic Reports — FireForm",
+    "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/periodic-reports/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/periodic-reports/",
+      "title": "Periodic Reports — FireForm",
+      "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Periodic Reports — FireForm",
+      "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Periodic Reports",
+            "item": "https://thefireform.org/products/periodic-reports/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/profile-context": {
+    "file": "products/profile-context/index.html",
+    "title": "Officer Profile Context — FireForm",
+    "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/profile-context/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/profile-context/",
+      "title": "Officer Profile Context — FireForm",
+      "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Officer Profile Context — FireForm",
+      "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Officer Profile Context",
+            "item": "https://thefireform.org/products/profile-context/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/service-analyzer": {
+    "file": "products/service-analyzer/index.html",
+    "title": "Service Status Analyzer — FireForm",
+    "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/service-analyzer/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/service-analyzer/",
+      "title": "Service Status Analyzer — FireForm",
+      "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Service Status Analyzer — FireForm",
+      "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Service Status Analyzer",
+            "item": "https://thefireform.org/products/service-analyzer/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/submissions-analytics": {
+    "file": "products/submissions-analytics/index.html",
+    "title": "Submissions & Analytics — FireForm",
+    "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/submissions-analytics/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/submissions-analytics/",
+      "title": "Submissions & Analytics — FireForm",
+      "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Submissions & Analytics — FireForm",
+      "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Submissions & Analytics",
+            "item": "https://thefireform.org/products/submissions-analytics/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/template-packs": {
+    "file": "products/template-packs/index.html",
+    "title": "Template Packs (ZIP) — FireForm",
+    "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/template-packs/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/template-packs/",
+      "title": "Template Packs (ZIP) — FireForm",
+      "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Template Packs (ZIP) — FireForm",
+      "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Template Packs (ZIP)",
+            "item": "https://thefireform.org/products/template-packs/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/template-studio": {
+    "file": "products/template-studio/index.html",
+    "title": "Template Studio — FireForm",
+    "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/template-studio/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/template-studio/",
+      "title": "Template Studio — FireForm",
+      "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Template Studio — FireForm",
+      "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Template Studio",
+            "item": "https://thefireform.org/products/template-studio/"
+          }
+        ]
+      }
+    ]
+  },
+  "/products/voice-recognition": {
+    "file": "products/voice-recognition/index.html",
+    "title": "Voice-to-Text Recognition — FireForm",
+    "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow, max-image-preview:large",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/products/voice-recognition/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/products/voice-recognition/",
+      "title": "Voice-to-Text Recognition — FireForm",
+      "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Voice-to-Text Recognition — FireForm",
+      "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription.",
+      "image": "https://thefireform.org/assets/og-image.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://thefireform.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://thefireform.org/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Voice-to-Text Recognition",
+            "item": "https://thefireform.org/products/voice-recognition/"
+          }
+        ]
+      }
+    ]
+  }
+}

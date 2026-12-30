@@ -1,80 +1,92 @@
 # FireForm Website
 
-[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-recognized-blue.svg)](https://thefireform.org/dpg.html)
+[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-recognized-blue.svg)](https://thefireform.org/dpg)
 
 The public website for **FireForm**, a recognized Digital Public Good and 1st place winner of the Reboot the Earth hackathon, hosted by the United Nations and UC Santa Cruz. Salesforce provided project mentorship.
 
-This repository contains the static website only. For the app, see the [backend](https://github.com/fireform-core/fireform-backend) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
+This repository contains the website built with **Vite + React + TypeScript** (currently migrating from static HTML — **Phase 1**: scaffold, shared layout, i18n wiring, and Home `/` are complete; remaining 21 routes render placeholders pending subsequent phases). For the app, see the [backend](https://github.com/fireform-core/fireform-backend) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
 
 ---
 
-## About FireForm
+## Tech Stack
 
-FireForm is an open-source, local-first tool for first responders: **report once, file everywhere**. Responders often have to file the same incident on several agencies' forms. With FireForm:
-
-1. You type or dictate one description of the incident.
-2. A language model extracts the values for each form field. By default this is a local model (Ollama, `qwen2.5:3b`); llama.cpp, a custom OpenAI-compatible server, or optional cloud providers (Gemini, OpenAI, Anthropic, with your own API key) can be used instead.
-3. FireForm fills your PDF forms (ICS 201 to 213 are included, or any fillable PDF you add), and you review the result before using it.
-
-With the default setup, FireForm processes incident reports on your computer. Choosing a cloud provider or a custom server on another machine sends incident text and form fields to that service. Weather and address lookups send location data. The first run downloads the model.
+- **Vite** (`base: '/'` for custom domain `thefireform.org`)
+- **React 19** + **TypeScript**
+- **React Router** (`BrowserRouter` with all 22 routes)
+- **i18next / react-i18next** (`src/i18n/`, English default & `fallbackLng: 'en'`, ready for `es`/`ca` in #891)
+- **Vitest + React Testing Library**
+- Post-build prerender script (`scripts/prerender.mjs`) emitting `dist/<route>/index.html` with route-specific SEO tags and `dist/404.html`
 
 ---
 
-## What This Repo Contains
+## Project Structure
 
-Plain HTML/CSS/JS, no build step.
-
-| File | Description |
+| Path | Description |
 |---|---|
-| `index.html` | Landing page: how it works (real app screenshots), team, Digital Public Good, join us |
-| `download.html` | Downloads for macOS, Windows and Linux, requirements and first-time setup |
-| `dpg.html` | Digital Public Good and UN Sustainable Development Goal (SDG) relevance |
-| `privacy.html` | Privacy policy: local by default, and when data can leave the computer |
-| `terms.html` | Terms of service |
-| `styles.css` | Shared stylesheet |
-| `script.js` | Mobile navigation, animated sample forms, Studio walkthrough and image viewer |
-| `assets/` | App icon, organization logos, team images, Studio screenshots, local font and license files |
-
-The Classic homepage animates two illustrative form excerpts (ICS 201 and ICS 209) with sample data. This runs in the browser without a model or microphone. The animation starts paused with completed fields when the visitor prefers reduced motion.
-
-The Studio walkthrough uses 4880 × 2720 screenshots of the desktop app with a sample incident and a replayed fill. Update the development build number in the caption when replacing the images. The download page separately tracks the published release. Check installer names, sizes and links against [GitHub Releases](https://github.com/fireform-core/fireform-frontend/releases) when updating that page.
+| `index.html` | Vite HTML entry with replaceable SEO marker block |
+| `public/` | Unchanged static assets (`assets/`, `CNAME`, `robots.txt`, `sitemap.xml`, `site.webmanifest`) and `.html` redirect files (`download.html`, `dpg.html`, `privacy.html`, `terms.html`) |
+| `src/styles.css` | Shared stylesheet preserved from the static site |
+| `src/data/route-meta.json` | Source-of-truth SEO metadata (`title`, meta, canonical, Open Graph, Twitter, JSON-LD) for all 22 routes |
+| `src/data/routes.ts` | Route list and metadata helpers |
+| `src/i18n/` | `i18next` configuration and `locales/en.json` |
+| `src/components/` | `Layout`, `Navbar`, `Footer`, `SeoHead`, `HeroDemo`, `StudioWalkthrough`, `ContactSection`, `Icons` |
+| `src/pages/` | `HomePage` (ported) and `PlaceholderPage` (temporary for unported routes) |
+| `scripts/prerender.mjs` | Emits `dist/<route>/index.html` for all 22 routes and copies `dist/index.html` to `dist/404.html` |
+| `.github/workflows/deploy.yml` | GitHub Pages workflow (runs only on push to `main`) |
 
 ---
 
-## Running Locally
+## Setup & Commands
 
-No build step is required — this is a plain static site.
+Requires **Node.js 22+** (or any modern LTS compatible with Vite 6) and **npm**.
 
 ```bash
 # Clone the repository
 git clone https://github.com/fireform-core/fireform-website.git
 cd fireform-website
 
-# Open directly in your browser
-open index.html
-```
+# Install dependencies
+npm install
 
-To serve it with a local HTTP server (recommended to avoid font/asset CORS issues):
+# Start local dev server
+npm run dev
 
-```bash
-npx serve .
-# or
-python3 -m http.server 8080
+# Run TypeScript type check
+npm run typecheck
+
+# Run Vitest + React Testing Library tests
+npm test
+
+# Watch mode for tests
+npm run test:watch
+
+# Build production bundle, emit per-route index.html files, and copy 404.html
+npm run build
+
+# Preview production build locally
+npm run preview
 ```
 
 ---
 
 ## Deployment
 
-The site is deployed via **GitHub Pages** from the `main` branch. Every push to `main` is reflected on the live site automatically. No CI pipeline or build process is needed.
+Deployment is configured via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) for **GitHub Pages**, running **only on push to `main`**.
 
-The live site is linked from the main FireForm repository as the canonical source for DPG documentation, the privacy policy, and terms of service.
+> **Note:** Before merging and deploying to `main`, switch GitHub repository **Settings → Pages → Build and deployment → Source** from *Deploy from a branch (`main`)* to ***GitHub Actions***.
+
+The build outputs:
+- `dist/index.html` (Home)
+- `dist/<route>/index.html` for all 22 routes with route-specific `<title>`, `<meta>`, `<link rel="canonical">`, Open Graph, Twitter, and JSON-LD tags
+- `dist/404.html` (copy of `dist/index.html`)
+- `dist/download.html`, `dist/dpg.html`, `dist/privacy.html`, `dist/terms.html` (static redirects preserving query strings and hashes)
+- `dist/CNAME`, `dist/robots.txt`, `dist/sitemap.xml`, `dist/site.webmanifest`, and `dist/assets/`
 
 ---
 
 ## Contributing
 
-Contributions to the website (copy improvements, accessibility fixes, new pages) are welcome. Please read the [Contributing Guide](https://github.com/fireform-core/fireform-backend/blob/development/CONTRIBUTING.md) and [Code of Conduct](https://github.com/fireform-core/fireform-backend/blob/development/CODE_OF_CONDUCT.md) in the main repository before submitting a pull request.
+Contributions to the website (copy improvements, accessibility fixes, new pages, translations) are welcome. Please read the [Contributing Guide](https://github.com/fireform-core/fireform-backend/blob/development/CONTRIBUTING.md) and [Code of Conduct](https://github.com/fireform-core/fireform-backend/blob/development/CODE_OF_CONDUCT.md) in the main repository before submitting a pull request.
 
 ---
 
@@ -82,4 +94,4 @@ Contributions to the website (copy improvements, accessibility fixes, new pages)
 
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
-Inter is hosted locally under the [SIL Open Font License](assets/fonts/inter-license.txt). Interface icons are from [Lucide](assets/lucide-license.txt). Platform marks are from [Simple Icons](https://simpleicons.org/). Organization and product marks belong to their respective owners.
+Inter is hosted locally under the [SIL Open Font License](public/assets/fonts/inter-license.txt). Interface icons are from [Lucide](public/assets/lucide-license.txt). Platform marks are from [Simple Icons](https://simpleicons.org/). Organization and product marks belong to their respective owners.
