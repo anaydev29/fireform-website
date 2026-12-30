@@ -403,6 +403,71 @@
     </section>
 
     <section class="download-details-section">
+      <div class="wrap">
+        <div class="setup-card" style="margin-top:0;margin-bottom:44px;">
+          <div class="setup-card-head">
+            <h2>First-time setup</h2>
+            <span>6 steps from download to your first filled PDF</span>
+          </div>
+
+          <div class="setup-timeline">
+            <div class="setup-step">
+              <span class="setup-step-num">1</span>
+              <h3>Download</h3>
+              <p>Grab the installer above for macOS (<code>.dmg</code>), Windows (<code>.exe</code>), or Linux (<code>.AppImage</code>).</p>
+            </div>
+            <div class="setup-step">
+              <span class="setup-step-num">2</span>
+              <h3>Install</h3>
+              <p>Drag to Applications, run the Windows setup, or make the Linux AppImage executable.</p>
+            </div>
+            <div class="setup-step">
+              <span class="setup-step-num">3</span>
+              <h3>Wait for <code>llama.cpp</code></h3>
+              <p>FireForm initializes its bundled <code>llama.cpp</code> runtime and Whisper sidecar automatically.</p>
+            </div>
+            <div class="setup-step highlight">
+              <span class="setup-step-num">4</span>
+              <h3>Choose model</h3>
+              <p>A startup popup asks you to pull a model, load a <code>.gguf</code> file, or add an API key. We recommend starting the default download.</p>
+            </div>
+            <div class="setup-step">
+              <span class="setup-step-num">5</span>
+              <h3>Check analyzer</h3>
+              <p>Open the <strong>Service Status Analyzer</strong> in the top bar to verify services are connected and your model is selected.</p>
+            </div>
+            <div class="setup-step highlight">
+              <span class="setup-step-num">6</span>
+              <h3>Record &amp; fill</h3>
+              <p>Start recording or typing in the main tab, then generate your filled PDFs.</p>
+            </div>
+          </div>
+
+          <div class="setup-os-notes">
+            <div class="setup-os-note">
+              <strong>macOS</strong>
+              Open <code>FireForm-1.1.3-arm64.dmg</code> and drag to <code>Applications</code>. Unsigned build: right-click → <strong>Open</strong> on first launch.
+            </div>
+            <div class="setup-os-note">
+              <strong>Windows</strong>
+              Run <code>FireForm-Setup-1.1.3.exe</code>. If SmartScreen appears, click <strong>More info</strong> → <strong>Run anyway</strong>.
+            </div>
+            <div class="setup-os-note">
+              <strong>Linux</strong>
+              Make executable and launch: <code>chmod +x FireForm-1.1.3.AppImage &amp;&amp; ./FireForm-1.1.3.AppImage</code>
+            </div>
+          </div>
+
+          <p style="margin:18px 0 0;font-size:13.5px;color:var(--muted);">
+            Something not working? Ask on
+            <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer">Discord</a>
+            or open an issue on
+            <a href="https://github.com/fireform-core/fireform-frontend/issues" target="_blank"
+              rel="noopener noreferrer">GitHub</a>.
+          </p>
+        </div>
+      </div>
+
       <div class="wrap container-narrow">
         <div class="section-head">
           <span class="section-pill">Before you start</span>
@@ -440,33 +505,6 @@
               The default GGUF model downloads inside the app on first launch. After that, dictation, form filling, and PDF signing work 100% offline.
             </div>
           </div>
-        </div>
-
-        <div class="doc-card doc-card-spaced">
-          <h2>First-time setup</h2>
-          <p>
-            <strong>macOS</strong> — Open <code>FireForm-1.1.3-arm64.dmg</code> and drag FireForm into <code>Applications</code>. The build is not signed yet,
-            so macOS blocks a normal double-click the first time: right-click FireForm in Applications and
-            choose <strong>Open</strong>, then confirm.
-          </p>
-          <p>
-            <strong>Windows</strong> — Run <code>FireForm-Setup-1.1.3.exe</code>. The installer is not signed
-            yet; if SmartScreen appears, click <strong>More info</strong>, then <strong>Run anyway</strong>.
-          </p>
-          <p>
-            <strong>Linux</strong> — Make the AppImage executable and run it:
-            <code class="code-block">chmod +x FireForm-1.1.3.AppImage &amp;&amp; ./FireForm-1.1.3.AppImage</code>
-          </p>
-          <p>
-            On first launch, FireForm prompts you to download the default local GGUF model (<code>Qwen2.5-1.5B-Instruct</code>, Apache 2.0) directly inside the app—no external setup needed. Leave it connected until the download finishes; after that, everything runs offline. You can switch models or enable Ollama, Gemini, OpenAI, Anthropic, or a custom server anytime in <strong>Settings → Configure providers</strong>.
-          </p>
-          <p>
-            Something not working? Ask on
-            <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer">Discord</a>
-            or open an issue on
-            <a href="https://github.com/fireform-core/fireform-frontend/issues" target="_blank"
-              rel="noopener noreferrer">GitHub</a>.
-          </p>
         </div>
       </div>
     </section>
