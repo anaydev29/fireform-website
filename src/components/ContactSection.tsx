@@ -17,7 +17,7 @@ export function ContactSection() {
 
   const handleDirectEmail = () => {
     window.location.href = `mailto:${resolveRecipient()}?subject=${encodeURIComponent(
-      t('home.contact.emailSubjectDefault'),
+      t('home.contact.emailSubjectDefault', { lng: 'en' }),
     )}`;
   };
 
@@ -30,9 +30,9 @@ export function ContactSection() {
 
     const subject = `[FireForm] ${trimmedTopic}${trimmedName ? ` — ${trimmedName}` : ''}`;
     const lines = [
-      trimmedName ? t('home.contact.emailLineName', { name: trimmedName }) : null,
-      trimmedOrg ? t('home.contact.emailLineOrg', { org: trimmedOrg }) : null,
-      t('home.contact.emailLineTopic', { topic: trimmedTopic }),
+      trimmedName ? t('home.contact.emailLineName', { name: trimmedName, lng: 'en' }) : null,
+      trimmedOrg ? t('home.contact.emailLineOrg', { org: trimmedOrg, lng: 'en' }) : null,
+      t('home.contact.emailLineTopic', { topic: trimmedTopic, lng: 'en' }),
       '',
       trimmedMessage,
     ].filter((line): line is string => line !== null);

@@ -1,0 +1,260 @@
+{
+  "/": {
+    "title": "FireForm — Informa una vez, archiva en todas partes | Rellenador de PDF con IA local",
+    "description": "FireForm es una herramienta de IA gratuita, de código abierto y local-first para personal de emergencias: dicta o escribe un incidente una vez y rellena automáticamente formularios ICS y PDF sin conexión. Bien Público Digital reconocido por la ONU.",
+    "keywords": "FireForm, software de emergencias, formularios ICS, rellenador PDF, IA local, llama.cpp, respuesta ante emergencias, Bien Público Digital, código abierto",
+    "og": {
+      "title": "FireForm — Informa una vez, archiva en todas partes",
+      "description": "Herramienta de IA local-first y código abierto para emergencias. Describe un incidente una vez y rellena tus PDF sin conexión. Bien Público Digital reconocido.",
+      "imageAlt": "FireForm — Rellenado de formularios con IA local-first y código abierto para emergencias"
+    },
+    "twitter": {
+      "title": "FireForm — Informa una vez, archiva en todas partes",
+      "description": "Herramienta de IA local-first y código abierto para emergencias. Describe un incidente una vez y rellena tus PDF sin conexión."
+    }
+  },
+  "/download": {
+    "title": "Descargar FireForm v1.1.3 (macOS, Windows, Linux) — FireForm",
+    "description": "Descarga FireForm v1.1.3 para macOS (.dmg), Windows (.exe) y Linux (.AppImage). Gratuito, código abierto y rellenado de formularios con IA local-first.",
+    "og": {
+      "title": "Descargar FireForm v1.1.3 — macOS, Windows y Linux",
+      "description": "Instaladores gratuitos de código abierto para FireForm. Funciona localmente en tu ordenador con IA integrada."
+    },
+    "twitter": {
+      "title": "Descargar FireForm v1.1.3 — macOS, Windows y Linux",
+      "description": "Instaladores gratuitos de código abierto para FireForm. Funciona localmente en tu ordenador con IA integrada."
+    }
+  },
+  "/dpg": {
+    "title": "Bien Público Digital y ODS de la ONU — FireForm",
+    "description": "FireForm es un Bien Público Digital reconocido y de código abierto alineado con los Objetivos de Desarrollo Sostenible 16, 11 y 9 de la ONU.",
+    "og": {
+      "title": "Bien Público Digital y ODS de la ONU — FireForm",
+      "description": "Cómo se alinea FireForm con los ODS 16, 11 y 9 de la ONU y el Estándar de Bienes Públicos Digitales."
+    },
+    "twitter": {
+      "title": "Bien Público Digital y ODS de la ONU — FireForm",
+      "description": "Cómo se alinea FireForm con los ODS 16, 11 y 9 de la ONU y el Estándar de Bienes Públicos Digitales."
+    }
+  },
+  "/privacy": {
+    "title": "Política de privacidad — FireForm",
+    "description": "Política de privacidad de FireForm: procesamiento local-first por defecto y transparencia total sobre cuándo pueden salir datos del ordenador.",
+    "og": {
+      "title": "Política de privacidad — FireForm",
+      "description": "Política de privacidad de FireForm: local por defecto y cuándo pueden salir datos de tu ordenador."
+    }
+  },
+  "/terms": {
+    "title": "Términos de servicio — FireForm",
+    "description": "Términos de servicio de FireForm y condiciones de la licencia MIT para usar la aplicación de escritorio de código abierto.",
+    "og": {
+      "title": "Términos de servicio — FireForm",
+      "description": "Términos de servicio de FireForm y condiciones de la licencia MIT."
+    }
+  },
+  "/about": {
+    "title": "Acerca de FireForm — Equipo, prensa, contribuciones y gobernanza",
+    "description": "Conoce al equipo de FireForm, lee la cobertura de prensa, descubre cómo contribuir y revisa nuestra política de privacidad y términos.",
+    "og": {
+      "title": "Acerca de FireForm — Equipo, prensa, contribuciones y gobernanza",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    },
+    "twitter": {
+      "title": "Acerca de FireForm — Equipo, prensa, contribuciones y gobernanza",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    }
+  },
+  "/about/contribute": {
+    "title": "Cómo contribuir — FireForm",
+    "description": "Contribuye código, plantillas PDF de incidentes o documentación a FireForm.",
+    "og": {
+      "title": "Cómo contribuir — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    },
+    "twitter": {
+      "title": "Cómo contribuir — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    }
+  },
+  "/about/news": {
+    "title": "Noticias y prensa — FireForm",
+    "description": "Cobertura de prensa, citas, historias de UN Reboot the Earth, reconocimiento DPGA y publicaciones de LinkedIn de FireForm.",
+    "og": {
+      "title": "Noticias y prensa — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    },
+    "twitter": {
+      "title": "Noticias y prensa — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    }
+  },
+  "/about/publications": {
+    "title": "Publicaciones y artículos — FireForm",
+    "description": "Publicaciones de investigación y artículos técnicos del equipo de FireForm, incluido nuestro estudio de benchmarks en Zenodo.",
+    "og": {
+      "title": "Publicaciones y artículos — FireForm",
+      "description": "Publicaciones de investigación y artículos técnicos del equipo de FireForm, incluido nuestro estudio de benchmarks en Zenodo."
+    },
+    "twitter": {
+      "title": "Publicaciones y artículos — FireForm",
+      "description": "Publicaciones de investigación y artículos técnicos del equipo de FireForm, incluido nuestro estudio de benchmarks en Zenodo."
+    }
+  },
+  "/about/team": {
+    "title": "Equipo y fundadores — FireForm",
+    "description": "Conoce a los 5 fundadores, mantenedores y colaboradores que construyen FireForm.",
+    "og": {
+      "title": "Equipo y fundadores — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    },
+    "twitter": {
+      "title": "Equipo y fundadores — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    }
+  },
+  "/products": {
+    "title": "Productos y módulos de la plataforma — FireForm",
+    "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos.",
+    "og": {
+      "title": "Productos y módulos de la plataforma — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    },
+    "twitter": {
+      "title": "Productos y módulos de la plataforma — FireForm",
+      "description": "Explora todos los módulos de FireForm: voz a texto Whisper sin conexión, rellenado PDF automático, IA local llama.cpp, firma digital nativa del SO, paquetes de plantillas, análisis e informes periódicos."
+    }
+  },
+  "/products/digital-signing": {
+    "title": "Firma con certificado digital — FireForm",
+    "description": "Firma PDF rellenados con certificados del Llavero de macOS o Windows CryptoAPI/CNG sin guardar claves privadas ni contraseñas en FireForm.",
+    "og": {
+      "title": "Firma con certificado digital — FireForm",
+      "description": "Firma PDF rellenados con certificados del Llavero de macOS o Windows CryptoAPI/CNG sin guardar claves privadas ni contraseñas en FireForm."
+    },
+    "twitter": {
+      "title": "Firma con certificado digital — FireForm",
+      "description": "Firma PDF rellenados con certificados del Llavero de macOS o Windows CryptoAPI/CNG sin guardar claves privadas ni contraseñas en FireForm."
+    }
+  },
+  "/products/form-filling": {
+    "title": "Rellenado automático de formularios — FireForm",
+    "description": "Convierte una única narrativa de incidente en formularios PDF ICS y municipales completamente rellenados con IA local.",
+    "og": {
+      "title": "Rellenado automático de formularios — FireForm",
+      "description": "Convierte una única narrativa de incidente en formularios PDF ICS y municipales completamente rellenados con IA local."
+    },
+    "twitter": {
+      "title": "Rellenado automático de formularios — FireForm",
+      "description": "Convierte una única narrativa de incidente en formularios PDF ICS y municipales completamente rellenados con IA local."
+    }
+  },
+  "/products/languages": {
+    "title": "Soporte multilingüe — FireForm",
+    "description": "Usa FireForm en inglés, español y catalán con interfaz, dictado Whisper y prompts de extracción localizados.",
+    "og": {
+      "title": "Soporte multilingüe — FireForm",
+      "description": "Usa FireForm en inglés, español y catalán con interfaz, dictado Whisper y prompts de extracción localizados."
+    },
+    "twitter": {
+      "title": "Soporte multilingüe — FireForm",
+      "description": "Usa FireForm en inglés, español y catalán con interfaz, dictado Whisper y prompts de extracción localizados."
+    }
+  },
+  "/products/llm-providers": {
+    "title": "Proveedores y modelos LLM — FireForm",
+    "description": "Ejecuta FireForm sin conexión con llama.cpp integrado, conéctate a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional.",
+    "og": {
+      "title": "Proveedores y modelos LLM — FireForm",
+      "description": "Ejecuta FireForm sin conexión con llama.cpp integrado, conéctate a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional."
+    },
+    "twitter": {
+      "title": "Proveedores y modelos LLM — FireForm",
+      "description": "Ejecuta FireForm sin conexión con llama.cpp integrado, conéctate a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional."
+    }
+  },
+  "/products/periodic-reports": {
+    "title": "Informes periódicos — FireForm",
+    "description": "Genera resúmenes operativos mensuales, trimestrales y anuales en PDF o JSON desde tu historial local de FireForm.",
+    "og": {
+      "title": "Informes periódicos — FireForm",
+      "description": "Genera resúmenes operativos mensuales, trimestrales y anuales en PDF o JSON desde tu historial local de FireForm."
+    },
+    "twitter": {
+      "title": "Informes periódicos — FireForm",
+      "description": "Genera resúmenes operativos mensuales, trimestrales y anuales en PDF o JSON desde tu historial local de FireForm."
+    }
+  },
+  "/products/profile-context": {
+    "title": "Contexto del perfil del agente — FireForm",
+    "description": "Guarda tu nombre, rango, placa y parque una vez para autorrellenar los campos de preparador y agente en cada formulario PDF.",
+    "og": {
+      "title": "Contexto del perfil del agente — FireForm",
+      "description": "Guarda tu nombre, rango, placa y parque una vez para autorrellenar los campos de preparador y agente en cada formulario PDF."
+    },
+    "twitter": {
+      "title": "Contexto del perfil del agente — FireForm",
+      "description": "Guarda tu nombre, rango, placa y parque una vez para autorrellenar los campos de preparador y agente en cada formulario PDF."
+    }
+  },
+  "/products/service-analyzer": {
+    "title": "Analizador de estado del servicio — FireForm",
+    "description": "Supervisa la salud, puertos y latencia de backend, base de datos, llama.cpp, Whisper y Ollama desde Ajustes de FireForm.",
+    "og": {
+      "title": "Analizador de estado del servicio — FireForm",
+      "description": "Supervisa la salud, puertos y latencia de backend, base de datos, llama.cpp, Whisper y Ollama desde Ajustes de FireForm."
+    },
+    "twitter": {
+      "title": "Analizador de estado del servicio — FireForm",
+      "description": "Supervisa la salud, puertos y latencia de backend, base de datos, llama.cpp, Whisper y Ollama desde Ajustes de FireForm."
+    }
+  },
+  "/products/submissions-analytics": {
+    "title": "Envíos y análisis — FireForm",
+    "description": "Consulta formularios rellenados anteriores, copia narrativas, revisa PDF y sigue las tendencias en FireForm.",
+    "og": {
+      "title": "Envíos y análisis — FireForm",
+      "description": "Consulta formularios rellenados anteriores, copia narrativas, revisa PDF y sigue las tendencias en FireForm."
+    },
+    "twitter": {
+      "title": "Envíos y análisis — FireForm",
+      "description": "Consulta formularios rellenados anteriores, copia narrativas, revisa PDF y sigue las tendencias en FireForm."
+    }
+  },
+  "/products/template-packs": {
+    "title": "Paquetes de plantillas (ZIP) — FireForm",
+    "description": "Comparte lotes estandarizados de plantillas PDF entre parques mediante importación y exportación ZIP en FireForm.",
+    "og": {
+      "title": "Paquetes de plantillas (ZIP) — FireForm",
+      "description": "Comparte lotes estandarizados de plantillas PDF entre parques mediante importación y exportación ZIP en FireForm."
+    },
+    "twitter": {
+      "title": "Paquetes de plantillas (ZIP) — FireForm",
+      "description": "Comparte lotes estandarizados de plantillas PDF entre parques mediante importación y exportación ZIP en FireForm."
+    }
+  },
+  "/products/template-studio": {
+    "title": "Estudio de plantillas — FireForm",
+    "description": "Diseña, inspecciona y personaliza plantillas PDF rellenables con el espacio de trabajo interactivo Studio de FireForm.",
+    "og": {
+      "title": "Estudio de plantillas — FireForm",
+      "description": "Diseña, inspecciona y personaliza plantillas PDF rellenables con el espacio de trabajo interactivo Studio de FireForm."
+    },
+    "twitter": {
+      "title": "Estudio de plantillas — FireForm",
+      "description": "Diseña, inspecciona y personaliza plantillas PDF rellenables con el espacio de trabajo interactivo Studio de FireForm."
+    }
+  },
+  "/products/voice-recognition": {
+    "title": "Reconocimiento de voz a texto — FireForm",
+    "description": "Dicta informes de incidentes sin conexión con el motor local Whisper de FireForm y transcripción en tiempo real.",
+    "og": {
+      "title": "Reconocimiento de voz a texto — FireForm",
+      "description": "Dicta informes de incidentes sin conexión con el motor local Whisper de FireForm y transcripción en tiempo real."
+    },
+    "twitter": {
+      "title": "Reconocimiento de voz a texto — FireForm",
+      "description": "Dicta informes de incidentes sin conexión con el motor local Whisper de FireForm y transcripción en tiempo real."
+    }
+  }
+}

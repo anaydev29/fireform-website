@@ -19,7 +19,7 @@ export function AboutContributePage() {
       <section className="product-hero">
         <div className="wrap prod-split-2">
           <div>
-            <nav className="breadcrumb" aria-label="Breadcrumb">
+            <nav className="breadcrumb" aria-label={t('common.breadcrumbAria', { ns: 'translation' })}>
               <Link to="/">{t('breadcrumb.home')}</Link>
               <span>/</span>
               <Link to="/about/">{t('breadcrumb.about')}</Link>

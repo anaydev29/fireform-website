@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { LanguageSwitcher } from './LanguageSwitcher';
 import {
   ActivityIcon,
   ArchiveIcon,
@@ -435,9 +436,11 @@ export function Navbar() {
             {t('common.github')}
             <ArrowUpRightIcon />
           </a>
+          <LanguageSwitcher variant="mobile" />
         </nav>
 
         <div className="actions">
+          <LanguageSwitcher variant="desktop" />
           <a className="smallbtn git" href="https://github.com/fireform-core">
             <GitHubIcon />
             {t('common.github')}

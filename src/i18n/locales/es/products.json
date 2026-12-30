@@ -1,0 +1,581 @@
+{
+  "common": {
+    "home": "Inicio",
+    "products": "Productos",
+    "downloadCta": "Descargar FireForm",
+    "tutorialCta": "Tutorial de instalación",
+    "continueExploring": "Seguir explorando",
+    "relatedModules": "Módulos relacionados de FireForm",
+    "learnMore": "Más información"
+  },
+  "hub": {
+    "eyebrow": "Suite FireForm",
+    "title": "Todas las herramientas para convertir notas de campo en informes firmados.",
+    "lead": "FireForm reúne reconocimiento de voz, extracción local con IA, gestión de plantillas, firma criptográfica e informes operativos en una aplicación de escritorio gratuita y de código abierto.",
+    "githubCta": "Ver en GitHub",
+    "over": "Módulos de la plataforma",
+    "heading": "Creado para personal de emergencias y administradores de parque.",
+    "cards": [
+      {
+        "key": "voice",
+        "to": "/products/voice-recognition/",
+        "cat": "Entrada y extracción",
+        "title": "Reconocimiento de voz a texto",
+        "description": "Dicta tus observaciones con cualquier micrófono. FireForm transcribe localmente las narrativas con Whisper y las convierte en texto editable listo para extraer campos."
+      },
+      {
+        "key": "formFilling",
+        "to": "/products/form-filling/",
+        "cat": "Entrada y extracción",
+        "title": "Rellenado automático de formularios",
+        "description": "Describe un incidente una vez y deja que FireForm rellene cada campo coincidente en tus formularios PDF: texto, casillas, grupos de radio y tablas repetitivas."
+      },
+      {
+        "key": "templateStudio",
+        "to": "/products/template-studio/",
+        "cat": "Entrada y extracción",
+        "title": "Estudio de plantillas",
+        "description": "Sube cualquier PDF de tu agencia, inspecciona o añade campos visualmente, añade descripciones útiles y guarda formularios reutilizables en tu biblioteca."
+      },
+      {
+        "key": "llmProviders",
+        "to": "/products/llm-providers/",
+        "cat": "IA e infraestructura",
+        "title": "Proveedores y modelos LLM",
+        "description": "Elige el motor de inferencia que encaje con tu hardware y seguridad. FireForm incluye llama.cpp listo para usar sin conexión y admite Ollama, servidores propios y APIs en la nube."
+      },
+      {
+        "key": "serviceAnalyzer",
+        "to": "/products/service-analyzer/",
+        "cat": "IA e infraestructura",
+        "title": "Analizador de estado del servicio",
+        "description": "Inspecciona cada dependencia local y en red desde una pantalla de diagnóstico dentro de Ajustes, sin comandos de terminal."
+      },
+      {
+        "key": "languages",
+        "to": "/products/languages/",
+        "cat": "IA e infraestructura",
+        "title": "Soporte multilingüe",
+        "description": "Atiende a departamentos multilingües sin esfuerzo. FireForm localiza tanto la interfaz de escritorio como los prompts de extracción en inglés, español y catalán."
+      },
+      {
+        "key": "digitalSigning",
+        "to": "/products/digital-signing/",
+        "cat": "Cumplimiento y firma",
+        "title": "Firma con certificado digital",
+        "description": "Autentica PDF oficiales con firmas criptográficas reales respaldadas por el almacén de certificados de tu sistema operativo, sin guardar claves ni contraseñas en FireForm."
+      },
+      {
+        "key": "profileContext",
+        "to": "/products/profile-context/",
+        "cat": "Cumplimiento y firma",
+        "title": "Contexto del perfil del agente",
+        "description": "Deja de repetir tu nombre, rango, placa y parque en cada narrativa. Guarda tu perfil una vez e inclúyelo cuando rellenes un formulario."
+      },
+      {
+        "key": "templatePacks",
+        "to": "/products/template-packs/",
+        "cat": "Cumplimiento y firma",
+        "title": "Paquetes de plantillas (ZIP)",
+        "description": "Estandariza formularios en todo el cuerpo. Exporta plantillas individuales o tu biblioteca entera como ZIP portátil e impórtalas en cualquier portátil."
+      },
+      {
+        "key": "submissions",
+        "to": "/products/submissions-analytics/",
+        "cat": "Análisis y exportaciones",
+        "title": "Envíos y análisis",
+        "description": "Mantén un registro local buscable de cada formulario rellenado, revisa narrativas originales, reabre PDF generados y controla el volumen de incidentes."
+      },
+      {
+        "key": "periodicReports",
+        "to": "/products/periodic-reports/",
+        "cat": "Análisis y exportaciones",
+        "title": "Informes periódicos",
+        "description": "Convierte tus envíos en resúmenes listos para mando. Genera informes mensuales, trimestrales o anuales en PDF o JSON."
+      }
+    ]
+  },
+  "digitalSigning": {
+    "crumb": "Firma con certificado digital",
+    "eyebrow": "Cumplimiento y firma",
+    "title": "Firma con certificado digital",
+    "lead": "Firma criptográficamente PDF rellenados con certificados ya guardados en el Llavero de macOS o Windows CryptoAPI/CNG. Sin contraseñas guardadas ni archivos .p12 manuales.",
+    "secondaryCta": "Contexto del perfil del agente",
+    "previewAria": "Vista previa de firma PDF criptográfica nativa del SO",
+    "winTitle": "Firmador PDF nativo del SO",
+    "winBadge": "SHA-256 · Válido",
+    "sigLabel": "Firma PDF incrustada",
+    "sigName": "Cap. Dana Ortiz · Parque 14",
+    "sigSub": "Autorizado mediante Llavero de macOS / Windows CNG",
+    "rows": [
+      { "label": "Exportación de clave privada", "value": "Nunca sale del almacén del SO", "tone": "green" },
+      { "label": "Algoritmos", "value": "RSA / ECDSA DER", "tone": "mono" },
+      { "label": "Si falla la firma", "value": "Conserva PDF sin firmar + aviso", "tone": "plain" }
+    ],
+    "over": "Integración nativa del SO",
+    "heading": "Cero contraseñas almacenadas en la configuración.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Llavero de macOS",
+        "description": "Lista las identidades de firma directamente desde tu Llavero de inicio de sesión y muestra el aviso nativo de macOS al firmar."
+      },
+      {
+        "num": "2",
+        "title": "Windows CryptoAPI / CNG",
+        "description": "Firma directamente con tu almacén Personal de Windows (incluidas tarjetas inteligentes y certificados EC) mediante APIs nativas CNG."
+      },
+      {
+        "num": "3",
+        "title": "Respaldo seguro sin firma",
+        "description": "Si el certificado no está disponible o se cancela, FireForm conserva el PDF rellenado con un aviso claro sin perder tu trabajo."
+      }
+    ],
+    "related": [
+      { "label": "Contexto del perfil del agente", "to": "/products/profile-context/" },
+      { "label": "Envíos y análisis", "to": "/products/submissions-analytics/" },
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" }
+    ]
+  },
+  "formFilling": {
+    "crumb": "Rellenado automático de formularios",
+    "eyebrow": "Entrada y extracción",
+    "title": "Una narrativa. Todos los formularios rellenados.",
+    "lead": "Describe el incidente una vez por voz o texto. FireForm rellena simultáneamente todas las plantillas seleccionadas, conserva campos AcroForm editables y permite comparar con el original en blanco antes de exportar.",
+    "secondaryCta": "Explorar Estudio de plantillas",
+    "tablistAria": "Etapas del flujo de rellenado",
+    "tabs": [
+      {
+        "id": "step1",
+        "label": "1. Describe el incidente",
+        "src": "/assets/screenshots/describe.png",
+        "alt": "Paso 1: escribir o dictar la narrativa del incidente en FireForm Studio",
+        "caption": "Paso 1 · Escribe o dicta tu narrativa junto con las ayudas de clima y dirección",
+        "status": "Listo para rellenar"
+      },
+      {
+        "id": "step2",
+        "label": "2. Ejecutar rellenado",
+        "src": "/assets/screenshots/fill.png",
+        "alt": "Paso 2: FireForm ejecutando el pipeline local sobre el ICS 201",
+        "caption": "Paso 2 · El modelo local asigna los detalles directamente al esquema PDF elegido",
+        "status": "Procesando localmente"
+      },
+      {
+        "id": "step3",
+        "label": "3. Revisar y comparar",
+        "src": "/assets/screenshots/review.png",
+        "alt": "Paso 3: PDF ICS 201 completado con botones Comparar en blanco y Abrir fuera",
+        "caption": "Paso 3 · Revisa los campos rellenados, compara en blanco o abre externamente",
+        "status": "PDF generado"
+      }
+    ],
+    "over": "Qué se rellena",
+    "heading": "De texto simple a campos PDF estructurados.",
+    "inputTitle": "Entrada · Narrativa del incidente",
+    "inputBadge": "Texto o voz",
+    "inputText": "«Engine 14 despachado a las <hi>14:05 del 12 de diciembre</hi> por un incendio de vegetación junto a Empire Grade Road. Nombre <hi>Empire Grade Fire</hi>, número <hi>CA-CZU-004512</hi>. La capitana Dana Ortiz asumió el mando.»",
+    "outputTitle": "Salida · Campos ICS 201",
+    "outputBadge": "Mapeado",
+    "outputRows": [
+      { "label": "1. Nombre del incidente", "value": "Empire Grade Fire", "mono": false },
+      { "label": "2. Número del incidente", "value": "CA-CZU-004512", "mono": true },
+      { "label": "3. Fecha / hora de inicio", "value": "12/12 · 14:05", "mono": false },
+      { "label": "6. Preparado por", "value": "Capitana Dana Ortiz", "mono": false }
+    ],
+    "related": [
+      { "label": "Reconocimiento de voz a texto", "to": "/products/voice-recognition/" },
+      { "label": "Contexto del perfil del agente", "to": "/products/profile-context/" },
+      { "label": "Firma con certificado digital", "to": "/products/digital-signing/" }
+    ]
+  },
+  "languages": {
+    "crumb": "Soporte multilingüe",
+    "eyebrow": "IA e infraestructura",
+    "title": "Soporte multilingüe",
+    "lead": "Cambia la interfaz de FireForm, el reconocimiento de voz y los prompts de extracción entre inglés, español y catalán, pensado para agencias bilingües y regionales.",
+    "secondaryCta": "Reconocimiento de voz",
+    "previewAria": "Vista previa interactiva de idiomas",
+    "winTitle": "Ajustes · Idioma de la interfaz",
+    "tabs": [
+      {
+        "id": "en",
+        "label": "English",
+        "badge": "EN · Active",
+        "heading": "Incident Narrative",
+        "description": "Describe the incident or dictate a voice note to populate all selected PDF forms.",
+        "cta": "Auto-Fill & Generate PDF"
+      },
+      {
+        "id": "es",
+        "label": "Español",
+        "badge": "ES · Activo",
+        "heading": "Narrativa del Incidente",
+        "description": "Describe el incidente o dicta una nota de voz para rellenar los formularios PDF seleccionados.",
+        "cta": "Autorrellenar y Generar PDF"
+      },
+      {
+        "id": "ca",
+        "label": "Català",
+        "badge": "CA · Actiu",
+        "heading": "Narrativa de l'Incident",
+        "description": "Descriu l'incident o dicta una nota de veu per omplir els formularis PDF seleccionats.",
+        "cta": "Emplenar i Generar PDF"
+      }
+    ],
+    "over": "Localización completa",
+    "heading": "Localizado en interfaz, voz y salida de formularios.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Interfaz de escritorio",
+        "description": "La navegación, los controles de Studio, Informes y Ajustes cambian al instante entre inglés, español y catalán."
+      },
+      {
+        "num": "2",
+        "title": "Entrada de voz Whisper",
+        "description": "Transcribe narrativas habladas en tu idioma operativo sin necesidad de cambiar manualmente."
+      },
+      {
+        "num": "3",
+        "title": "Rellenado entre idiomas",
+        "description": "Dicta en español o catalán y rellena limpiamente formularios ICS o municipales estandarizados."
+      }
+    ],
+    "related": [
+      { "label": "Reconocimiento de voz a texto", "to": "/products/voice-recognition/" },
+      { "label": "Informes periódicos", "to": "/products/periodic-reports/" },
+      { "label": "Contexto del perfil del agente", "to": "/products/profile-context/" }
+    ]
+  },
+  "llmProviders": {
+    "crumb": "Proveedores y modelos LLM",
+    "eyebrow": "IA e infraestructura",
+    "title": "Proveedores y modelos LLM",
+    "lead": "Trabaja completamente sin conexión con llama.cpp integrado y modelos GGUF locales, conéctate a un servidor Ollama del parque o activa proveedores en la nube como Gemini, OpenAI y Anthropic con consentimiento explícito.",
+    "secondaryCta": "Ver Analizador de servicio",
+    "previewAria": "Vista previa de configuración de proveedores LLM",
+    "winTitle": "Ajustes · Configurar proveedores",
+    "winBadge": "llama.cpp activo",
+    "rows": [
+      { "key": "llama", "name": "llama.cpp", "sub": "Qwen2.5-1.5B-Instruct · Motor integrado", "pill": "Local · Por defecto", "pillClass": "prod-pill ok" },
+      { "key": "ollama", "name": "Ollama", "sub": "http://127.0.0.1:11434 · Docker del parque", "pill": "Local", "pillClass": "prod-pill" },
+      { "key": "gemini", "name": "Google Gemini", "sub": "Gemini 2.5 Flash / Pro · Clave API", "pill": "Nube · Opcional", "pillClass": "prod-pill off" },
+      { "key": "openai", "name": "OpenAI (ChatGPT)", "sub": "GPT-4o / GPT-4.1 · Salidas estructuradas", "pill": "Nube · Opcional", "pillClass": "prod-pill off" },
+      { "key": "anthropic", "name": "Anthropic (Claude)", "sub": "Claude Sonnet / Haiku · Clave API", "pill": "Nube · Opcional", "pillClass": "prod-pill off" },
+      { "key": "custom", "name": "Servidor personalizado", "sub": "vLLM, LM Studio o endpoint de agencia", "pill": "Compatible OpenAI", "pillClass": "prod-pill off" }
+    ],
+    "over": "Todos los motores compatibles",
+    "heading": "Elige privacidad sin conexión o escala en la nube opcional.",
+    "cards": [
+      {
+        "key": "llama",
+        "name": "llama.cpp",
+        "pill": "Por defecto · Local",
+        "pillClass": "prod-pill ok",
+        "description": "Integrado en la app de escritorio con descargador de modelos GGUF. Cero terminal y ejecución 100 % sin conexión."
+      },
+      {
+        "key": "ollama",
+        "name": "Ollama",
+        "pill": "Local · Docker",
+        "pillClass": "prod-pill",
+        "description": "Conecta con tu servicio local de Ollama o contenedor Docker del parque (<code>:11434</code>) y gestiona modelos desde Ajustes."
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "pill": "Nube · Clave API",
+        "pillClass": "prod-pill off",
+        "description": "Usa modelos Gemini Flash o Pro con tu propia clave API cuando necesites más contexto o mayor velocidad en la nube."
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI (ChatGPT)",
+        "pill": "Nube · Clave API",
+        "pillClass": "prod-pill off",
+        "description": "Usa modelos GPT con salidas estructuradas y la clave API de tu organización, con consentimiento explícito de envío externo."
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "pill": "Nube · Clave API",
+        "pillClass": "prod-pill off",
+        "description": "Ejecuta modelos Claude para narrativas complejas de varias páginas e informes extensos usando tu clave API de Anthropic."
+      },
+      {
+        "key": "custom",
+        "name": "Servidor personalizado",
+        "pill": "Autoalojado",
+        "pillClass": "prod-pill",
+        "description": "Apunta FireForm a cualquier URL compatible con OpenAI, como vLLM, LM Studio o un clúster GPU en la red local del parque."
+      }
+    ],
+    "related": [
+      { "label": "Analizador de estado del servicio", "to": "/products/service-analyzer/" },
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" },
+      { "label": "Soporte multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "periodicReports": {
+    "crumb": "Informes periódicos",
+    "eyebrow": "Análisis y exportaciones",
+    "title": "Informes periódicos",
+    "lead": "Genera resúmenes operativos mensuales, trimestrales o anuales desde tu historial local, exportados como PDF listos para mando o JSON estructurado para otros sistemas.",
+    "secondaryCta": "Envíos y análisis",
+    "previewAria": "Vista previa de formatos de informe periódico",
+    "winTitle": "Informes · Resumen T4 2026",
+    "tabPdf": "Resumen PDF",
+    "tabJson": "Datos JSON",
+    "pdfTitle": "Resumen operativo FireForm · T4 2026",
+    "pdfBadge": "PDF",
+    "pdfLine1": "Incidentes totales: <strong>42</strong> · Formularios completados: <strong>68</strong>",
+    "pdfLine2": "Plantillas principales: ICS 201 (24), NFIRS-1 (19), ICS 202 (15)",
+    "pdfLine3": "Expedientes firmados: <strong>94%</strong>",
+    "cards": [
+      {
+        "over": "Cadencia flexible",
+        "title": "Resúmenes mensuales, trimestrales o anuales",
+        "description": "Elige cualquier periodo y año en la pestaña Informes. FireForm valida los rangos en local y genera el resumen sin bloquear Studio."
+      },
+      {
+        "over": "Para ambos públicos",
+        "title": "PDF para mando o JSON legible por máquina",
+        "description": "Envía resúmenes limpios directamente a jefaturas y órganos de control, o exporta JSON estructurado para paneles municipales y archivos."
+      }
+    ],
+    "related": [
+      { "label": "Envíos y análisis", "to": "/products/submissions-analytics/" },
+      { "label": "Paquetes de plantillas (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Soporte multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "profileContext": {
+    "crumb": "Contexto del perfil del agente",
+    "eyebrow": "Cumplimiento y firma",
+    "title": "Contexto del perfil del agente",
+    "lead": "Guarda una vez tu nombre, rango, placa, parque y agencia en Ajustes. FireForm rellena automáticamente los campos de preparador y agente en cada formulario, incluso sin mencionarlos en el dictado.",
+    "secondaryCta": "Firma digital",
+    "previewAria": "Vista previa de autorrelleno del perfil",
+    "winTitle": "Perfil → Contexto del formulario",
+    "winBadge": "Autoinyectado",
+    "rows": [
+      { "label": "Nombre completo", "value": "Capitana Dana Ortiz", "mono": false },
+      { "label": "Cargo / rango", "value": "Comandante del incidente", "mono": false },
+      { "label": "Agencia / unidad", "value": "Santa Cruz Fire · Engine 14", "mono": false },
+      { "label": "Placa / ID", "value": "SCFD-4192", "mono": true }
+    ],
+    "footer": "Rellena automáticamente <strong>Preparado por</strong>, <strong>Cargo</strong> y <strong>Agencia</strong> en todos los PDF seleccionados.",
+    "cards": [
+      {
+        "over": "Dictados más cortos",
+        "title": "Céntrate en el incidente, no en tu número de placa",
+        "description": "No deberías tener que repetir tu agencia, unidad y cargo tras cada aviso. Configura tu perfil una vez y deja que cada formulario herede los datos correctos."
+      },
+      {
+        "over": "Anulaciones flexibles",
+        "title": "Los detalles de la narrativa siempre mandan",
+        "description": "Si otra persona prepara un informe o mencionas una unidad distinta en tu narrativa, FireForm prioriza el contexto dictado o escrito sobre el valor guardado."
+      }
+    ],
+    "related": [
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" },
+      { "label": "Firma con certificado digital", "to": "/products/digital-signing/" },
+      { "label": "Soporte multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "serviceAnalyzer": {
+    "crumb": "Analizador de estado del servicio",
+    "eyebrow": "IA e infraestructura",
+    "title": "Analizador de estado del servicio",
+    "lead": "Haz clic en el indicador de estado de la barra superior para comprobar cada servicio local (API backend, base de datos, llama.cpp, Whisper y Ollama) con disponibilidad de puerto y latencia en milisegundos.",
+    "secondaryCta": "Proveedores LLM",
+    "previewAria": "Consola del analizador de estado del servicio",
+    "winTitle": "Diagnóstico de servicios",
+    "winBadge": "Todos los servicios activos",
+    "rows": [
+      { "name": "API Backend", "endpoint": ":8000", "latency": "4 ms", "pill": "Conectado", "ok": true },
+      { "name": "Base de datos", "endpoint": "SQLite / 5432", "latency": "1 ms", "pill": "Conectado", "ok": true },
+      { "name": "llama.cpp", "endpoint": ":8080/v1", "latency": "2 ms", "pill": "Conectado", "ok": true },
+      { "name": "Whisper ASR", "endpoint": ":9000", "latency": "6 ms", "pill": "Conectado", "ok": true },
+      { "name": "Ollama", "endpoint": ":11434", "latency": null, "pill": "Desactivado", "ok": false }
+    ],
+    "over": "Observabilidad integrada",
+    "heading": "Diagnostica problemas de puerto o modelo en segundos.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Sondas de salud automáticas",
+        "description": "Comprueba <code>/health</code>, la respuesta de la base de datos, los modelos LLM locales y la disponibilidad de Whisper simultáneamente."
+      },
+      {
+        "num": "2",
+        "title": "Insignias de estado claras",
+        "description": "Distingue entre Conectado, Degradado, Desactivado e Inaccesible para evitar falsas alarmas con servicios opcionales."
+      },
+      {
+        "num": "3",
+        "title": "Probador de puertos y URLs",
+        "description": "Introduce cualquier puerto local o URL LAN en el modal para verificar endpoints compatibles con OpenAI antes de guardar."
+      }
+    ],
+    "related": [
+      { "label": "Proveedores y modelos LLM", "to": "/products/llm-providers/" },
+      { "label": "Reconocimiento de voz a texto", "to": "/products/voice-recognition/" },
+      { "label": "Envíos y análisis", "to": "/products/submissions-analytics/" }
+    ]
+  },
+  "submissionsAnalytics": {
+    "crumb": "Envíos y análisis",
+    "eyebrow": "Análisis y exportaciones",
+    "title": "Envíos y análisis",
+    "lead": "Sigue cada parte completado, busca envíos por nombre o plantilla, revisa el historial de campos y vuelve a exportar PDF firmados o paquetes ZIP en un clic.",
+    "secondaryCta": "Ver informes periódicos",
+    "previewAria": "Vista previa del panel de envíos y análisis",
+    "winTitle": "Envíos y análisis",
+    "winBadge": "SQLite local",
+    "kpis": [
+      { "label": "Envíos", "value": "148" },
+      { "label": "PDF firmados", "value": "139" },
+      { "label": "Plantillas", "value": "11" },
+      { "label": "Tiempo medio", "value": "32s" }
+    ],
+    "rows": [
+      { "name": "Empire Grade Fire", "template": " · ICS 201", "pill": "Firmado · PDF", "ok": true },
+      { "name": "Highway 9 MVA", "template": " · NFIRS-1", "pill": "Exportado · ZIP", "ok": false },
+      { "name": "Bonny Doon Brush", "template": " · ICS 202", "pill": "Firmado · PDF", "ok": true }
+    ],
+    "cards": [
+      {
+        "over": "Trazabilidad",
+        "title": "Cada narrativa, campo y archivo conservado",
+        "description": "Abre cualquier envío anterior para revisar la narrativa original junto al PDF generado en ese momento o volver a descargarlo sin reejecutar el pipeline."
+      },
+      {
+        "over": "Propiedad de los datos",
+        "title": "Base de datos 100 % local con borrado seguro",
+        "description": "Los registros y métricas viven en tu SQLite local o instancia Postgres del parque, nunca en nubes de telemetría de terceros."
+      }
+    ],
+    "related": [
+      { "label": "Informes periódicos", "to": "/products/periodic-reports/" },
+      { "label": "Firma con certificado digital", "to": "/products/digital-signing/" },
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" }
+    ]
+  },
+  "templatePacks": {
+    "crumb": "Paquetes de plantillas (ZIP)",
+    "eyebrow": "Cumplimiento y firma",
+    "title": "Paquetes de plantillas (ZIP)",
+    "lead": "Empaqueta plantillas PDF y sus esquemas personalizados en un archivo .zip portátil. Comparte lotes estandarizados ICS, NFIRS o municipales entre parques incluso sin conexión.",
+    "secondaryCta": "Abrir Estudio de plantillas",
+    "previewAria": "Explorador del paquete ZIP de plantillas",
+    "winTitle": "ics-wildland-pack-v1.zip",
+    "winBadge": "Paquete portátil",
+    "rows": [
+      { "file": "manifest.json", "meta": "2.1 KB", "highlight": false },
+      { "file": "templates/ICS_201_Briefing.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/ICS_202_Objectives.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/ICS_209_Status.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/NFIRS_1_Basic.pdf", "meta": "PDF + esquema", "highlight": true }
+    ],
+    "over": "Distribución entre parques",
+    "heading": "Configura una vez y despliega en todos los equipos.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Prepara y ajusta",
+        "description": "Organiza los PDF de tu agencia y sus descripciones en el Estudio de plantillas hasta que cada campo encaje."
+      },
+      {
+        "num": "2",
+        "title": "Exporta como .zip",
+        "description": "Descarga un único paquete comprimido con los PDF originales y sus esquemas validados."
+      },
+      {
+        "num": "3",
+        "title": "Importa sin conexión",
+        "description": "Suelta el .zip en cualquier biblioteca de FireForm en portátiles aislados, sin internet ni registro."
+      }
+    ],
+    "related": [
+      { "label": "Estudio de plantillas", "to": "/products/template-studio/" },
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" },
+      { "label": "Informes periódicos", "to": "/products/periodic-reports/" }
+    ]
+  },
+  "templateStudio": {
+    "crumb": "Estudio de plantillas",
+    "eyebrow": "Entrada y extracción",
+    "title": "Estudio de plantillas",
+    "lead": "Sube cualquier PDF rellenable de tu agencia e inspecciona cada campo visualmente. Renombra etiquetas, añade pistas de extracción, agrupa casillas y verifica esquemas antes de rellenar un solo informe.",
+    "secondaryCta": "Explorar paquetes de plantillas",
+    "previewAria": "Inspector visual de campos del Estudio de plantillas",
+    "winTitle": "Constructor · ICS_201.pdf",
+    "winBadge": "42 campos detectados",
+    "fields": [
+      { "tag": "text · incident_name", "label": "1. Nombre del incidente" },
+      { "tag": "date_time · initiated_at", "label": "3. Fecha / hora de inicio" },
+      { "tag": "signature · prepared_sig", "label": "6. Firma de quien prepara" }
+    ],
+    "inspectorTitle": "Inspector de esquema",
+    "inspectorFormat": "JSON",
+    "inspectorRows": [
+      { "label": "ID de campo", "value": "incident_name", "kind": "mono" },
+      { "label": "Tipo", "value": "Texto", "kind": "pill" },
+      { "label": "Obligatorio", "value": "Sí", "kind": "plain" },
+      { "label": "Pista", "value": "Título oficial del incidente", "kind": "muted" }
+    ],
+    "over": "Pensado para formularios locales",
+    "heading": "Personaliza cada PDF de tu agencia sin programar.",
+    "bentoOver": "Análisis automático AcroForm",
+    "bentoTitle": "Detección inmediata de campos en cualquier PDF estándar",
+    "bentoDescription": "Arrastra PDF de ICS, NFIRS, inspecciones municipales o emergencias regionales. El Estudio lee los widgets AcroForm, coordenadas y tipos en un esquema editable.",
+    "badges": ["Texto", "Casilla", "Grupo de radio", "Firma", "Desplegable"],
+    "sideCards": [
+      {
+        "title": "Pistas de campo legibles",
+        "description": "Da descripciones claras a nombres crípticos de widgets como <code>txt_14a</code> para mantener la precisión en todo el equipo."
+      },
+      {
+        "title": "Cambio en un clic al rellenador IA",
+        "description": "Alterna fácilmente entre el Constructor de plantillas y el Rellenador IA dentro de Studio para probar tus cambios al instante."
+      }
+    ],
+    "related": [
+      { "label": "Paquetes de plantillas (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" },
+      { "label": "Firma con certificado digital", "to": "/products/digital-signing/" }
+    ]
+  },
+  "voiceRecognition": {
+    "crumb": "Reconocimiento de voz a texto",
+    "eyebrow": "Entrada y extracción",
+    "title": "Reconocimiento de voz a texto",
+    "lead": "Dicta notas directamente en FireForm o importa grabaciones de radio. La transcripción local con Whisper convierte la voz en texto editable en tu dispositivo sin enviarla a la nube.",
+    "secondaryCta": "Ver rellenado de formularios",
+    "badges": [".wav", ".mp3", ".m4a", ".ogg", ".webm", "Sidecar Whisper local"],
+    "previewAria": "Vista previa de dictado en directo",
+    "winTitle": "Whisper Local · Flujo",
+    "winBadge": "Grabando · ES",
+    "transcript": "«Engine 14 despachado a las 14:05 del 12 de diciembre por un incendio de vegetación junto a Empire Grade Road cerca de Bonny Doon. Nombre Empire Grade Fire, CA-CZU-004512. La capitana Dana Ortiz asumió el mando...»",
+    "privacyLeft": "Audio procesado 100 % en local",
+    "privacyRight": "0 bytes enviados fuera",
+    "shotAlt": "FireForm Studio mostrando el botón Dictar en el panel de Narrativa del incidente junto al ICS 201",
+    "shotCaption": "Estudio y espacio de trabajo · Dicta junto a tu PDF",
+    "shotTag": "ICS 201",
+    "over": "Dos modos de entrada",
+    "heading": "Habla en directo o transcribe grabaciones de campo.",
+    "description": "Ya sea dictando al volver al parque o importando una nota de voz posterior al incidente, Whisper lleva el texto al editor de Narrativa para que verifiques cada palabra antes de rellenar.",
+    "items": [
+      "<strong>Streaming en tiempo real:</strong> Las palabras aparecen mientras hablas con respuesta visual del micrófono.",
+      "<strong>Reconocimiento multilingüe:</strong> Entiende inglés, español y catalán sin cambiar de herramienta.",
+      "<strong>Privacidad de parque:</strong> Funciona con el sidecar Whisper incluido o un servicio Docker local."
+    ],
+    "related": [
+      { "label": "Rellenado automático de formularios", "to": "/products/form-filling/" },
+      { "label": "Soporte multilingüe", "to": "/products/languages/" },
+      { "label": "Analizador de estado del servicio", "to": "/products/service-analyzer/" }
+    ]
+  }
+}

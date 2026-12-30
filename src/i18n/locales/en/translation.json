@@ -7,7 +7,14 @@
     "discord": "Discord",
     "linkedin": "LinkedIn",
     "readArrow": "Read →",
-    "viewArrow": "View →"
+    "viewArrow": "View →",
+    "breadcrumbAria": "Breadcrumb"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català"
   },
   "nav": {
     "mainAria": "Main",
@@ -320,7 +327,8 @@
         "project": "“FireForm: An Open Source ‘Report Once, File Everywhere’ System for First Responders”",
         "quote": "“Starting from an API contract agreed on before any code was written taught me how real open-source systems scale. Splitting the backend and client repositories, moving onto a production-grade database, and moving extraction and form generation to background jobs changed how I think about reliability—when first responders rely on software, every failure mode matters.”",
         "meta": "Mentors: Marc Vergés, Vincent Harkins",
-        "link": "GSoC ’26 Archive →"
+        "link": "GSoC ’26 Archive →",
+        "tags": ["Python", "FastAPI", "Docker", "OpenAPI Contract", "Local LLM", "DevOps"]
       },
       "abhishek": {
         "initials": "AK",
@@ -329,7 +337,8 @@
         "project": "Local LLM Extraction Pipelines, Benchmarking & Core Maintainership",
         "quote": "“Working with the United Nations OICT and the FireForm team showed me that open-source engineering isn’t just about shipping features—it’s about designing offline-first tools that work under real hardware constraints. Seeing our pipeline reach 99.5% factual fidelity on ICS forms and mentoring new contributors completely changed how I approach public-interest software.”",
         "meta": "Co-author on FireForm Research Paper",
-        "link": "Read Publication →"
+        "link": "Read Publication →",
+        "tags": ["LLM Pipelines", "ICS Benchmarks", "Python", "Research", "Code Review"]
       },
       "next": {
         "heading": "GSoC ’27?",
@@ -404,6 +413,7 @@
     }
   },
   "notFound": {
+    "metaTitle": "Page Not Found — FireForm",
     "badge": "404 · Page not found",
     "title": "Page not found",
     "description": "We couldn’t find the page you requested. Return to the FireForm homepage to explore the platform.",

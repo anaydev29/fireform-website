@@ -1,0 +1,59 @@
+{
+  "header": {
+    "badgeStars": "Privacidad desde el diseño",
+    "badgeText": "Local por defecto",
+    "title": "Política de privacidad",
+    "subtitle": "FireForm es local por defecto. Con un modelo de IA local, tus notas del incidente, plantillas y formularios rellenados permanecen en tu ordenador. Esta página explica cuándo pueden salir datos."
+  },
+  "s1": {
+    "heading": "1. Arquitectura local-first",
+    "p1": "Por defecto, FireForm procesa todo en tu ordenador. La extracción de información usa un modelo de lenguaje grande (LLM) local mediante Ollama, y la transcripción de voz usa faster-whisper, también en local.",
+    "p2": "No operamos servidores centrales que recojan tus datos y FireForm no envía telemetría. No recopilamos, procesamos ni compartimos datos personales (PII).",
+    "p3": "Los datos solo salen de tu ordenador en estos casos:",
+    "items": [
+      {
+        "label": "Proveedores de IA en la nube (opcional):",
+        "text": "Si añades una clave API para Gemini, OpenAI o Anthropic y eliges ese proveedor, el texto del incidente y los campos del formulario se envían a ese proveedor y se rigen por sus términos y política de privacidad."
+      },
+      {
+        "label": "Consultas de clima y dirección (opcional):",
+        "text": "Cuando las utilizas, FireForm envía la ubicación introducida a Open-Meteo (clima) o OpenStreetMap Nominatim (dirección)."
+      },
+      {
+        "label": "Descargas:",
+        "text": "Al iniciarse por primera vez, FireForm descarga el modelo de IA mediante Ollama. En Windows, el instalador también puede descargar Ollama."
+      }
+    ]
+  },
+  "s2": {
+    "heading": "2. Recopilación y uso de datos",
+    "p1": "Los únicos datos que gestiona FireForm son los que tú introduces (notas de voz, notas de texto y plantillas PDF) para rellenar formularios. Se guardan en tu ordenador en una base de datos local (SQLite por defecto) y como archivos. Mantienes la propiedad y el control total de estos datos y puedes eliminarlos o exportarlos en cualquier momento.",
+    "p2": "Como los datos permanecen en tu dispositivo salvo que elijas un proveedor en la nube o una consulta externa, la gestión del consentimiento y las solicitudes de derechos recaen en el usuario o en la organización que despliega la herramienta (por ejemplo, un parque de bomberos)."
+  },
+  "s3": {
+    "heading": "3. Legislación aplicable",
+    "p1": "FireForm no está certificado bajo ninguna normativa de privacidad ni de datos sanitarios. Mantener el procesamiento en local puede ayudar a las organizaciones a cumplir sus propias obligaciones, por ejemplo bajo:",
+    "items": [
+      {
+        "label": "Health Insurance Portability and Accountability Act (HIPAA):",
+        "text": "Con un modelo local, los datos sanitarios y de emergencias permanecen en el dispositivo. Usar un proveedor en la nube los envía a ese proveedor; comprueba tus propios requisitos antes de hacerlo."
+      },
+      {
+        "label": "California Consumer Privacy Act (CCPA) / CPRA:",
+        "text": "No compartimos ni vendemos datos de consumidores."
+      },
+      {
+        "label": "Reglamento General de Protección de Datos (RGPD):",
+        "text": "El procesamiento local evita transferencias internacionales salvo que elijas un proveedor en la nube o una consulta en línea."
+      }
+    ]
+  },
+  "s4": {
+    "heading": "4. Contacto",
+    "before": "Si tienes alguna pregunta sobre esta Política de privacidad o sobre cómo gestiona FireForm los datos, contacta con los mantenedores a través de nuestro ",
+    "githubLink": "repositorio de GitHub",
+    "middle": " o en ",
+    "discordLink": "Discord",
+    "after": "."
+  }
+}

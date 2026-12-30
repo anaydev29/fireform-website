@@ -18,7 +18,7 @@ export function AboutTeamPage() {
       <section className="product-hero">
         <div className="wrap product-hero-inner">
           <div>
-            <nav className="breadcrumb" aria-label="Breadcrumb">
+            <nav className="breadcrumb" aria-label={t('common.breadcrumbAria', { ns: 'translation' })}>
               <Link to="/">{t('breadcrumb.home')}</Link>
               <span>/</span>
               <Link to="/about/">{t('breadcrumb.about')}</Link>

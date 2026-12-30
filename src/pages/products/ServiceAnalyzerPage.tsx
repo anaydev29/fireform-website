@@ -27,7 +27,7 @@ export function ServiceAnalyzerPage() {
       <section className="product-hero">
         <div className="wrap product-hero-inner">
           <div>
-            <nav className="breadcrumb" aria-label="Breadcrumb">
+            <nav className="breadcrumb" aria-label={t('common.breadcrumbAria', { ns: 'translation' })}>
               <Link to="/">{t('common.home')}</Link>
               <span>/</span>
               <Link to="/products/">{t('common.products')}</Link>

@@ -47,7 +47,7 @@ export function ProductsPage() {
     <>
       <section className="product-hero">
         <div className="wrap">
-          <nav className="breadcrumb" aria-label="Breadcrumb">
+          <nav className="breadcrumb" aria-label={t('common.breadcrumbAria', { ns: 'translation' })}>
             <Link to="/">{t('common.home')}</Link>
             <span>/</span>
             <span>{t('common.products')}</span>

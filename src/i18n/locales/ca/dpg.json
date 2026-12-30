@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "Bé Públic Digital reconegut",
+    "badgeText": "Digital Public Goods Alliance",
+    "title": "Bé Públic Digital i rellevància per als ODS",
+    "subtitleBefore": "La Digital Public Goods Alliance ",
+    "subtitleLink": "reconeix FireForm com a Bé Públic Digital",
+    "subtitleAfter": ". Aquesta pàgina explica la seva relació amb els Objectius de Desenvolupament Sostenible de l'ONU i com compleix l'estàndard DPG."
+  },
+  "sdgs": {
+    "heading": "Objectius de Desenvolupament Sostenible rellevants",
+    "targetLabel": "Fita",
+    "contributionLabel": "Com hi contribueix FireForm:",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "ODS 16: Pau, justícia i institucions sòlides",
+        "target": "Fita 16.6:",
+        "targetText": "Crear a tots els nivells institucions eficaces i transparents que retin comptes.",
+        "contribution": "El personal d'emergències sovint presenta el mateix incident en formularis de diverses agències. FireForm omple aquests formularis des d'una sola descripció, de manera que les dades s'introdueixen un cop i apareixen igual a cada document."
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "ODS 11: Ciutats i comunitats sostenibles",
+        "target": "Fita 11.b:",
+        "targetText": "Augmentar el nombre de ciutats que apliquen polítiques integrades per a la resiliència davant desastres.",
+        "contribution": "Dedicar menys temps a reescriure el mateix informe deixa més temps per a formació, prevenció i resposta."
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "ODS 9: Indústria, innovació i infraestructura",
+        "target": "Fita 9.4:",
+        "targetText": "Modernitzar la infraestructura perquè els sistemes siguin eficients en recursos i respectuosos amb el medi ambient.",
+        "contribution": "FireForm és programari gratuït i de codi obert que funciona en un ordinador convencional amb models d'IA de pesos oberts, permetent modernitzar la paperassa sense nova infraestructura ni llicències."
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "Propietat clara i rendició de comptes",
+    "p1": "D'acord amb els requisits de la Digital Public Goods Alliance per a programari obert, la propietat i la responsabilitat del projecte FireForm i de tots els seus actius estan clarament definides.",
+    "p2Label": "Entitat responsable:",
+    "p2Text": "La propietat intel·lectual i els drets d'autor del codi i el contingut pertanyen als creadors originals: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés i Jan Sans.",
+    "p3": "Aquesta propietat està documentada públicament i és verificable als actius del projecte:",
+    "li1Label": "Llicència del programari:",
+    "li1Before": "Detallada a la nostra ",
+    "li1Link": "llicència MIT",
+    "li1After": " pública.",
+    "li2Label": "Repositori de codi:",
+    "li2Before": "Indicada explícitament al ",
+    "li2Link": "README de GitHub",
+    "li2After": ".",
+    "li3Label": "Lloc web públic:",
+    "li3Text": "Documentada aquí al nostre web oficial del projecte."
+  },
+  "independence": {
+    "heading": "Independència de plataforma i estàndards oberts",
+    "p1": "FireForm no té dependències propietàries obligatòries ni components tancats que restringeixin la seva llicència MIT.",
+    "items": {
+      "frontend": "<strong>Frontend:</strong> React, Electron, Node.js (declarats a <code>package.json</code>).",
+      "backend": "<strong>Backend:</strong> Python i FastAPI, amb SQLite per defecte o PostgreSQL (declarats a <code>requirements.txt</code>).",
+      "ai": "<strong>Sistema d'IA:</strong> Ollama amb models de pesos oberts (per defecte <code>qwen2.5:3b</code>), llama.cpp o qualsevol servidor compatible amb OpenAI configurat per l'usuari. Els proveïdors al núvol (Gemini, OpenAI, Anthropic) són opcionals i només s'usen si afegeixes una clau API.",
+      "voice": "<strong>Transcripció de veu:</strong> faster-whisper, executat localment."
+    },
+    "sbomLabel": "Graf de dependències (SBOM):",
+    "sbomBefore": "Pots consultar el graf complet de dependències al nostre ",
+    "sbomLink": "repositori de GitHub",
+    "sbomAfter": "."
+  },
+  "extraction": {
+    "heading": "Mecanisme per extreure dades",
+    "p1": "Els béns públics digitals han de permetre extreure o importar dades i contingut en formats no propietaris. A FireForm:",
+    "items": [
+      {
+        "label": "JSON:",
+        "text": "Els valors que extreu el model s'estructuren en JSON."
+      },
+      {
+        "label": "PDF:",
+        "text": "Els formularis emplenats són fitxers PDF estàndard desats al teu ordinador."
+      },
+      {
+        "label": "Emmagatzematge obert:",
+        "text": "Les plantilles i enviaments es desen en una base de dades SQLite per defecte (també compatible amb PostgreSQL), llegibles amb eines estàndard."
+      },
+      {
+        "label": "Accés per API:",
+        "text": "El backend local FastAPI exposa endpoints REST per a accés programàtic."
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "Privadesa des del disseny i no causar dany",
+    "p1": "Els informes d'incidents sovint contenen dades personals i mèdiques. FireForm és local per defecte: amb un model local, les narratives, plantilles i formularis emplenats romanen al teu ordinador.",
+    "p2": "Si l'usuari tria un proveïdor al núvol o un servidor en una altra màquina, FireForm envia el text de l'incident i els camps del formulari a aquell servei. Les consultes de temps i adreça envien dades d'ubicació. Al primer inici es descarrega el model d'IA. FireForm no té servidor central ni telemetria. Mantenir el processament en local pot ajudar les organitzacions a complir les seves obligacions sota lleis com HIPAA, CCPA o RGPD; FireForm no està certificat sota cap d'elles.",
+    "cta": "Política de privadesa"
+  }
+}

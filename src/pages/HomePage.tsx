@@ -23,12 +23,11 @@ import {
 } from '../components/Icons';
 import { StudioWalkthrough } from '../components/StudioWalkthrough';
 
-const CHETAN_TAGS = ['Python', 'FastAPI', 'Docker', 'OpenAPI Contract', 'Local LLM', 'DevOps'];
-const ABHISHEK_TAGS = ['LLM Pipelines', 'ICS Benchmarks', 'Python', 'Research', 'Code Review'];
-
 export function HomePage() {
   const { t } = useTranslation();
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const chetanTags = t('home.gsoc.chetan.tags', { returnObjects: true }) as string[];
+  const abhishekTags = t('home.gsoc.abhishek.tags', { returnObjects: true }) as string[];
 
   return (
     <>
@@ -92,6 +91,7 @@ export function HomePage() {
         <div className="wrap partners">
           <div>
             <img
+              className="partner-logo-lg"
               src="/assets/united-nations-logo-png_seeklogo-247981.png"
               alt={t('home.partners.un')}
             />
@@ -106,7 +106,11 @@ export function HomePage() {
             <img src="/assets/Salesforce.com_logo.svg.webp" alt={t('home.partners.salesforce')} />
           </a>
           <div>
-            <img src="/assets/GSoC_logo.svg.webp" alt={t('home.partners.gsoc')} />
+            <img
+              className="partner-logo-lg"
+              src="/assets/GSoC_logo.svg.webp"
+              alt={t('home.partners.gsoc')}
+            />
           </div>
           <Link to="/dpg/">
             <img
@@ -287,7 +291,7 @@ export function HomePage() {
               </div>
               <blockquote className="gsoc-quote">{t('home.gsoc.chetan.quote')}</blockquote>
               <div className="gsoc-tags">
-                {CHETAN_TAGS.map((tag) => (
+                {chetanTags.map((tag) => (
                   <span key={tag} className="gsoc-tag">
                     {tag}
                   </span>
@@ -319,7 +323,7 @@ export function HomePage() {
               </div>
               <blockquote className="gsoc-quote">{t('home.gsoc.abhishek.quote')}</blockquote>
               <div className="gsoc-tags">
-                {ABHISHEK_TAGS.map((tag) => (
+                {abhishekTags.map((tag) => (
                   <span key={tag} className="gsoc-tag">
                     {tag}
                   </span>

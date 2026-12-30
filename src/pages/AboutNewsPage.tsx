@@ -22,7 +22,7 @@ export function AboutNewsPage() {
     <>
       <section className="product-hero">
         <div className="wrap">
-          <nav className="breadcrumb" aria-label="Breadcrumb">
+          <nav className="breadcrumb" aria-label={t('common.breadcrumbAria', { ns: 'translation' })}>
             <Link to="/">{t('breadcrumb.home')}</Link>
             <span>/</span>
             <Link to="/about/">{t('breadcrumb.about')}</Link>

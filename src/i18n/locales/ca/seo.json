@@ -1,0 +1,260 @@
+{
+  "/": {
+    "title": "FireForm — Informa un cop, arxiva arreu | Emplenador de PDF amb IA local",
+    "description": "FireForm és una eina d'IA gratuïta, de codi obert i local-first per a personal d'emergències: dicta o escriu un incident un cop i omple automàticament formularis ICS i PDF fora de línia. Bé Públic Digital reconegut per l'ONU.",
+    "keywords": "FireForm, programari d'emergències, formularis ICS, emplenador PDF, IA local, llama.cpp, resposta davant emergències, Bé Públic Digital, codi obert",
+    "og": {
+      "title": "FireForm — Informa un cop, arxiva arreu",
+      "description": "Eina d'IA local-first i codi obert per a emergències. Descriu un incident un cop i omple els teus PDF fora de línia. Bé Públic Digital reconegut.",
+      "imageAlt": "FireForm — Emplenat de formularis amb IA local-first i codi obert per a emergències"
+    },
+    "twitter": {
+      "title": "FireForm — Informa un cop, arxiva arreu",
+      "description": "Eina d'IA local-first i codi obert per a emergències. Descriu un incident un cop i omple els teus PDF fora de línia."
+    }
+  },
+  "/download": {
+    "title": "Descarrega FireForm v1.1.3 (macOS, Windows, Linux) — FireForm",
+    "description": "Descarrega FireForm v1.1.3 per a macOS (.dmg), Windows (.exe) i Linux (.AppImage). Gratuït, codi obert i emplenat de formularis amb IA local-first.",
+    "og": {
+      "title": "Descarrega FireForm v1.1.3 — macOS, Windows i Linux",
+      "description": "Instal·ladors gratuïts de codi obert per a FireForm. Funciona localment al teu ordinador amb IA integrada."
+    },
+    "twitter": {
+      "title": "Descarrega FireForm v1.1.3 — macOS, Windows i Linux",
+      "description": "Instal·ladors gratuïts de codi obert per a FireForm. Funciona localment al teu ordinador amb IA integrada."
+    }
+  },
+  "/dpg": {
+    "title": "Bé Públic Digital i ODS de l'ONU — FireForm",
+    "description": "FireForm és un Bé Públic Digital reconegut i de codi obert alineat amb els Objectius de Desenvolupament Sostenible 16, 11 i 9 de l'ONU.",
+    "og": {
+      "title": "Bé Públic Digital i ODS de l'ONU — FireForm",
+      "description": "Com s'alinea FireForm amb els ODS 16, 11 i 9 de l'ONU i l'Estàndard de Béns Públics Digitals."
+    },
+    "twitter": {
+      "title": "Bé Públic Digital i ODS de l'ONU — FireForm",
+      "description": "Com s'alinea FireForm amb els ODS 16, 11 i 9 de l'ONU i l'Estàndard de Béns Públics Digitals."
+    }
+  },
+  "/privacy": {
+    "title": "Política de privadesa — FireForm",
+    "description": "Política de privadesa de FireForm: processament local-first per defecte i transparència total sobre quan poden sortir dades de l'ordinador.",
+    "og": {
+      "title": "Política de privadesa — FireForm",
+      "description": "Política de privadesa de FireForm: local per defecte i quan poden sortir dades del teu ordinador."
+    }
+  },
+  "/terms": {
+    "title": "Condicions del servei — FireForm",
+    "description": "Condicions del servei de FireForm i condicions de la llicència MIT per usar l'aplicació d'escriptori de codi obert.",
+    "og": {
+      "title": "Condicions del servei — FireForm",
+      "description": "Condicions del servei de FireForm i condicions de la llicència MIT."
+    }
+  },
+  "/about": {
+    "title": "Quant a FireForm — Equip, premsa, contribucions i governança",
+    "description": "Coneix l'equip de FireForm, llegeix la cobertura de premsa, descobreix com contribuir i revisa la política de privadesa i les condicions.",
+    "og": {
+      "title": "Quant a FireForm — Equip, premsa, contribucions i governança",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    },
+    "twitter": {
+      "title": "Quant a FireForm — Equip, premsa, contribucions i governança",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    }
+  },
+  "/about/contribute": {
+    "title": "Com contribuir — FireForm",
+    "description": "Contribueix codi, plantilles PDF d'incidents o documentació a FireForm.",
+    "og": {
+      "title": "Com contribuir — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    },
+    "twitter": {
+      "title": "Com contribuir — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    }
+  },
+  "/about/news": {
+    "title": "Notícies i premsa — FireForm",
+    "description": "Cobertura de premsa, cites, històries de UN Reboot the Earth, reconeixement DPGA i publicacions de LinkedIn de FireForm.",
+    "og": {
+      "title": "Notícies i premsa — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    },
+    "twitter": {
+      "title": "Notícies i premsa — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    }
+  },
+  "/about/publications": {
+    "title": "Publicacions i articles — FireForm",
+    "description": "Publicacions de recerca i articles tècnics de l'equip de FireForm, inclòs el nostre estudi de benchmarks a Zenodo.",
+    "og": {
+      "title": "Publicacions i articles — FireForm",
+      "description": "Publicacions de recerca i articles tècnics de l'equip de FireForm, inclòs el nostre estudi de benchmarks a Zenodo."
+    },
+    "twitter": {
+      "title": "Publicacions i articles — FireForm",
+      "description": "Publicacions de recerca i articles tècnics de l'equip de FireForm, inclòs el nostre estudi de benchmarks a Zenodo."
+    }
+  },
+  "/about/team": {
+    "title": "Equip i fundadors — FireForm",
+    "description": "Coneix els 5 fundadors, mantenidors i col·laboradors que construeixen FireForm.",
+    "og": {
+      "title": "Equip i fundadors — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    },
+    "twitter": {
+      "title": "Equip i fundadors — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    }
+  },
+  "/products": {
+    "title": "Productes i mòduls de la plataforma — FireForm",
+    "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics.",
+    "og": {
+      "title": "Productes i mòduls de la plataforma — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    },
+    "twitter": {
+      "title": "Productes i mòduls de la plataforma — FireForm",
+      "description": "Explora tots els mòduls de FireForm: veu a text Whisper fora de línia, emplenat PDF automàtic, IA local llama.cpp, signatura digital nativa del SO, paquets de plantilles, anàlisi i informes periòdics."
+    }
+  },
+  "/products/digital-signing": {
+    "title": "Signatura amb certificat digital — FireForm",
+    "description": "Signa PDF emplenats amb certificats del Clauer de macOS o Windows CryptoAPI/CNG sense desar claus privades ni contrasenyes a FireForm.",
+    "og": {
+      "title": "Signatura amb certificat digital — FireForm",
+      "description": "Signa PDF emplenats amb certificats del Clauer de macOS o Windows CryptoAPI/CNG sense desar claus privades ni contrasenyes a FireForm."
+    },
+    "twitter": {
+      "title": "Signatura amb certificat digital — FireForm",
+      "description": "Signa PDF emplenats amb certificats del Clauer de macOS o Windows CryptoAPI/CNG sense desar claus privades ni contrasenyes a FireForm."
+    }
+  },
+  "/products/form-filling": {
+    "title": "Emplenat automàtic de formularis — FireForm",
+    "description": "Converteix una única narrativa d'incident en formularis PDF ICS i municipals completament emplenats amb IA local.",
+    "og": {
+      "title": "Emplenat automàtic de formularis — FireForm",
+      "description": "Converteix una única narrativa d'incident en formularis PDF ICS i municipals completament emplenats amb IA local."
+    },
+    "twitter": {
+      "title": "Emplenat automàtic de formularis — FireForm",
+      "description": "Converteix una única narrativa d'incident en formularis PDF ICS i municipals completament emplenats amb IA local."
+    }
+  },
+  "/products/languages": {
+    "title": "Suport multilingüe — FireForm",
+    "description": "Fes servir FireForm en anglès, castellà i català amb interfície, dictat Whisper i prompts d'extracció localitzats.",
+    "og": {
+      "title": "Suport multilingüe — FireForm",
+      "description": "Fes servir FireForm en anglès, castellà i català amb interfície, dictat Whisper i prompts d'extracció localitzats."
+    },
+    "twitter": {
+      "title": "Suport multilingüe — FireForm",
+      "description": "Fes servir FireForm en anglès, castellà i català amb interfície, dictat Whisper i prompts d'extracció localitzats."
+    }
+  },
+  "/products/llm-providers": {
+    "title": "Proveïdors i models LLM — FireForm",
+    "description": "Executa FireForm fora de línia amb llama.cpp integrat, connecta't a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional.",
+    "og": {
+      "title": "Proveïdors i models LLM — FireForm",
+      "description": "Executa FireForm fora de línia amb llama.cpp integrat, connecta't a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional."
+    },
+    "twitter": {
+      "title": "Proveïdors i models LLM — FireForm",
+      "description": "Executa FireForm fora de línia amb llama.cpp integrat, connecta't a Ollama o activa Gemini, OpenAI o Anthropic de forma opcional."
+    }
+  },
+  "/products/periodic-reports": {
+    "title": "Informes periòdics — FireForm",
+    "description": "Genera resums operatius mensuals, trimestrals i anuals en PDF o JSON des del teu historial local de FireForm.",
+    "og": {
+      "title": "Informes periòdics — FireForm",
+      "description": "Genera resums operatius mensuals, trimestrals i anuals en PDF o JSON des del teu historial local de FireForm."
+    },
+    "twitter": {
+      "title": "Informes periòdics — FireForm",
+      "description": "Genera resums operatius mensuals, trimestrals i anuals en PDF o JSON des del teu historial local de FireForm."
+    }
+  },
+  "/products/profile-context": {
+    "title": "Context del perfil de l'agent — FireForm",
+    "description": "Desa el teu nom, rang, placa i parc un cop per autoemplenar els camps de preparador i agent a cada formulari PDF.",
+    "og": {
+      "title": "Context del perfil de l'agent — FireForm",
+      "description": "Desa el teu nom, rang, placa i parc un cop per autoemplenar els camps de preparador i agent a cada formulari PDF."
+    },
+    "twitter": {
+      "title": "Context del perfil de l'agent — FireForm",
+      "description": "Desa el teu nom, rang, placa i parc un cop per autoemplenar els camps de preparador i agent a cada formulari PDF."
+    }
+  },
+  "/products/service-analyzer": {
+    "title": "Analitzador d'estat del servei — FireForm",
+    "description": "Supervisa la salut, ports i latència de backend, base de dades, llama.cpp, Whisper i Ollama des de Configuració de FireForm.",
+    "og": {
+      "title": "Analitzador d'estat del servei — FireForm",
+      "description": "Supervisa la salut, ports i latència de backend, base de dades, llama.cpp, Whisper i Ollama des de Configuració de FireForm."
+    },
+    "twitter": {
+      "title": "Analitzador d'estat del servei — FireForm",
+      "description": "Supervisa la salut, ports i latència de backend, base de dades, llama.cpp, Whisper i Ollama des de Configuració de FireForm."
+    }
+  },
+  "/products/submissions-analytics": {
+    "title": "Enviaments i anàlisi — FireForm",
+    "description": "Consulta formularis emplenats anteriors, copia narratives, revisa PDF i segueix les tendències a FireForm.",
+    "og": {
+      "title": "Enviaments i anàlisi — FireForm",
+      "description": "Consulta formularis emplenats anteriors, copia narratives, revisa PDF i segueix les tendències a FireForm."
+    },
+    "twitter": {
+      "title": "Enviaments i anàlisi — FireForm",
+      "description": "Consulta formularis emplenats anteriors, copia narratives, revisa PDF i segueix les tendències a FireForm."
+    }
+  },
+  "/products/template-packs": {
+    "title": "Paquets de plantilles (ZIP) — FireForm",
+    "description": "Comparteix lots estandarditzats de plantilles PDF entre parcs mitjançant importació i exportació ZIP a FireForm.",
+    "og": {
+      "title": "Paquets de plantilles (ZIP) — FireForm",
+      "description": "Comparteix lots estandarditzats de plantilles PDF entre parcs mitjançant importació i exportació ZIP a FireForm."
+    },
+    "twitter": {
+      "title": "Paquets de plantilles (ZIP) — FireForm",
+      "description": "Comparteix lots estandarditzats de plantilles PDF entre parcs mitjançant importació i exportació ZIP a FireForm."
+    }
+  },
+  "/products/template-studio": {
+    "title": "Estudi de plantilles — FireForm",
+    "description": "Dissenya, inspecciona i personalitza plantilles PDF emplenables amb l'espai de treball interactiu Studio de FireForm.",
+    "og": {
+      "title": "Estudi de plantilles — FireForm",
+      "description": "Dissenya, inspecciona i personalitza plantilles PDF emplenables amb l'espai de treball interactiu Studio de FireForm."
+    },
+    "twitter": {
+      "title": "Estudi de plantilles — FireForm",
+      "description": "Dissenya, inspecciona i personalitza plantilles PDF emplenables amb l'espai de treball interactiu Studio de FireForm."
+    }
+  },
+  "/products/voice-recognition": {
+    "title": "Reconeixement de veu a text — FireForm",
+    "description": "Dicta informes d'incidents fora de línia amb el motor local Whisper de FireForm i transcripció en temps real.",
+    "og": {
+      "title": "Reconeixement de veu a text — FireForm",
+      "description": "Dicta informes d'incidents fora de línia amb el motor local Whisper de FireForm i transcripció en temps real."
+    },
+    "twitter": {
+      "title": "Reconeixement de veu a text — FireForm",
+      "description": "Dicta informes d'incidents fora de línia amb el motor local Whisper de FireForm i transcripció en temps real."
+    }
+  }
+}

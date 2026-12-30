@@ -1,0 +1,423 @@
+{
+  "common": {
+    "brandName": "FireForm",
+    "skipToContent": "Salta al contingut",
+    "github": "GitHub",
+    "download": "Descarrega",
+    "discord": "Discord",
+    "linkedin": "LinkedIn",
+    "readArrow": "Llegeix →",
+    "viewArrow": "Veure →",
+    "breadcrumbAria": "Ruta de navegació"
+  },
+  "lang": {
+    "label": "Idioma",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català"
+  },
+  "nav": {
+    "mainAria": "Principal",
+    "menuAria": "Menú de navegació",
+    "products": "Productes",
+    "howItWorks": "Com funciona",
+    "gsoc": "GSoC",
+    "about": "Quant a",
+    "contactUs": "Contacte"
+  },
+  "megaProducts": {
+    "title": "Plataforma FireForm",
+    "subtitle": "Obre qualsevol mòdul per veure com encaixa en el teu flux de treball.",
+    "badge": "v1.1.3 · Local-first",
+    "groups": {
+      "intake": "Entrada i extracció",
+      "ai": "IA i infraestructura",
+      "insights": "Anàlisi i exportacions",
+      "compliance": "Compliment i signatura"
+    },
+    "items": {
+      "voice": {
+        "title": "Reconeixement de veu a text",
+        "sub": "Dictat Whisper fora de línia i en temps real"
+      },
+      "formFilling": {
+        "title": "Emplenat automàtic de formularis",
+        "sub": "Una narrativa en formularis PDF complets"
+      },
+      "templateStudio": {
+        "title": "Estudi de plantilles",
+        "sub": "Espai visual de camps PDF i esquemes"
+      },
+      "llmProviders": {
+        "title": "Proveïdors i models LLM",
+        "sub": "llama.cpp integrat, Ollama i API al núvol"
+      },
+      "serviceAnalyzer": {
+        "title": "Analitzador d'estat del servei",
+        "sub": "Diagnòstic de ports, latència i salut"
+      },
+      "languages": {
+        "title": "Suport multilingüe",
+        "sub": "Interfície i prompts en anglès, castellà i català"
+      },
+      "submissions": {
+        "title": "Enviaments i anàlisi",
+        "sub": "Historial, cerca i tendències d'activitat"
+      },
+      "digitalSigning": {
+        "title": "Signatura amb certificat digital",
+        "sub": "Signatures PDF criptogràfiques natives del SO"
+      },
+      "profileContext": {
+        "title": "Context del perfil de l'agent",
+        "sub": "Autoemplenat de placa, càrrec i agència"
+      },
+      "templatePacks": {
+        "title": "Paquets de plantilles (ZIP)",
+        "sub": "Importa i exporta lots predefinits de formularis"
+      },
+      "periodicReports": {
+        "title": "Informes periòdics",
+        "sub": "Resums mensuals, trimestrals i anuals en PDF/JSON"
+      }
+    },
+    "footText": "Tots els mòduls s'inclouen a l'aplicació d'escriptori gratuïta i de codi obert.",
+    "footLink": "Explora tots els mòduls"
+  },
+  "megaAbout": {
+    "title": "Quant a FireForm",
+    "subtitle": "Equip, reconeixement, com contribuir i governança.",
+    "badge": "Bé Públic Digital",
+    "groups": {
+      "organization": "Organització",
+      "community": "Comunitat i legal"
+    },
+    "items": {
+      "team": {
+        "title": "Equip i fundadors",
+        "sub": "Fundadors, mantenidors i col·laboradors"
+      },
+      "news": {
+        "title": "Notícies i premsa",
+        "sub": "UN Reboot the Earth, UC Davis i LinkedIn"
+      },
+      "dpga": {
+        "title": "Registre DPGA",
+        "sub": "Fitxa oficial com a Bé Públic Digital"
+      },
+      "contribute": {
+        "title": "Com contribuir",
+        "sub": "Discord, GSoC i repositoris oberts"
+      },
+      "privacy": {
+        "title": "Política de privadesa",
+        "sub": "Dades locals i zero telemetria"
+      },
+      "terms": {
+        "title": "Condicions i llicència MIT",
+        "sub": "Ús de codi obert i condicions"
+      }
+    },
+    "footText": "Bé Públic Digital de codi obert · Llicència MIT",
+    "footLink": "Veure pàgina Quant a"
+  },
+  "footer": {
+    "products": "Productes",
+    "dpg": "Bé Públic Digital",
+    "privacy": "Privadesa",
+    "terms": "Condicions",
+    "releaseNotes": "Notes de versió",
+    "discord": "Discord",
+    "github": "GitHub",
+    "copyright": "© 2026 FireForm. Un Bé Públic Digital reconegut. Sota llicència MIT."
+  },
+  "home": {
+    "hero": {
+      "awardText": "1r premi · Reboot the Earth",
+      "awardLink": "Bé Públic Digital",
+      "headingLine1": "Informa un cop,",
+      "headingHighlight": "arxiva arreu.",
+      "description": "Escriu o dicta un únic informe de l'incident. La IA de FireForm s'executa al teu ordinador per defecte i omple els formularis PDF a partir d'aquestes notes perquè els revisis abans de presentar-los.",
+      "ctaDownload": "Descarrega gratis",
+      "ctaHowItWorks": "Com funciona",
+      "stats": {
+        "voice": "Veu o text",
+        "local": "Local per defecte",
+        "openSource": "Codi obert"
+      }
+    },
+    "demo": {
+      "groupAria": "Camps d'exemple il·lustratius",
+      "sampleFieldsSuffix": "· Camps d'exemple",
+      "prevFormAria": "Formulari anterior",
+      "nextFormAria": "Formulari següent",
+      "previewLeft": "Incident d'exemple",
+      "previewRight": "FireForm \u00a0 / \u00a0 Vista prèvia",
+      "animationGroupAria": "Animació del formulari d'exemple",
+      "pauseAria": "Pausa l'animació",
+      "playAria": "Reprodueix l'animació",
+      "replayAria": "Repeteix l'animació",
+      "readyForReview": "Exemple emplenat · A punt per revisar",
+      "ics201": {
+        "code": "ICS 201",
+        "title": "Informe inicial de l'incident (ICS 201)",
+        "f1Label": "1. Nom de l'incident",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "«Empire Grade Fire, DEMO-2026-0001.»",
+        "f2Label": "2. Número de l'incident",
+        "f2Value": "DEMO-2026-0001",
+        "f3Label": "3. Data i hora d'inici",
+        "f3Value": "12 de desembre, 14:05",
+        "f3Narrative": "«12 de desembre a les 14:05.»",
+        "f7Label": "7. Objectius actuals i previstos",
+        "f7Value": "Contenir l'incendi al sud de Felton Empire Road i protegir el corredor elèctric.",
+        "f7Narrative": "«Protegir el corredor elèctric.»",
+        "f8Heading": "8. Accions actuals i previstes",
+        "f8Row1Time": "14:05",
+        "f8Row1Text": "Engine 14 despatxat",
+        "f8Row1Narrative": "«Engine 14 despatxat a les 14:05.»",
+        "f8Row2Time": "14:18",
+        "f8Row2Text": "La capitana Ortiz va assumir el comandament",
+        "f8Row2Narrative": "«A les 14:18, la capitana Ortiz va prendre el comandament.»",
+        "f6Label": "6. Preparat per",
+        "f6Value": "Dana Ortiz",
+        "f6Narrative": "«Preparat per la capitana Dana Ortiz.»",
+        "f6PosLabel": "Càrrec",
+        "f6PosValue": "Capitana"
+      },
+      "ics209": {
+        "code": "ICS 209",
+        "title": "Resum d'estat de l'incident (ICS 209)",
+        "f1Label": "1. Nom de l'incident",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "«Empire Grade Fire, DEMO-2026-0001.»",
+        "f2Label": "2. Número de l'incident",
+        "f2Value": "DEMO-2026-0001",
+        "f4Label": "4. Comandant de l'incident",
+        "f4Value": "Dana Ortiz",
+        "f4Narrative": "«La capitana Dana Ortiz va assumir el comandament.»",
+        "locLabel": "Ubicació",
+        "locValue": "Al costat d'Empire Grade Road, prop de Bonny Doon, comtat de Santa Cruz.",
+        "locNarrative": "«Al costat d'Empire Grade Road, Bonny Doon.»",
+        "condHeading": "Condicions de l'incident",
+        "cond1Key": "Extensió",
+        "cond1Val": "Uns 3 acres",
+        "cond1Narrative": "«Uns tres acres.»",
+        "cond2Key": "Vent",
+        "cond2Val": "Sud-oest, 8 mph",
+        "cond2Narrative": "«Vent del sud-oest a vuit mph.»",
+        "countyLabel": "Comtat",
+        "countyValue": "Santa Cruz",
+        "countyNarrative": "«Comtat de Santa Cruz, Califòrnia.»",
+        "stateLabel": "Estat",
+        "stateValue": "Califòrnia"
+      }
+    },
+    "partners": {
+      "un": "Nacions Unides",
+      "ucsc": "UC Santa Cruz",
+      "calFire": "CAL FIRE",
+      "salesforce": "Salesforce",
+      "gsoc": "Google Summer of Code",
+      "dpga": "Digital Public Goods Alliance"
+    },
+    "howItWorks": {
+      "over": "Com funciona",
+      "heading": "Descriu, omple i revisa.",
+      "groupAria": "Recorregut per Studio",
+      "enlargeAria": "Amplia la captura",
+      "enlarge": "Amplia",
+      "caption": "Vista prèvia de Studio · compilació de desenvolupament v1.1.3",
+      "steps": [
+        {
+          "title": "Descriu l'incident",
+          "description": "Escriu o dicta el que ha passat. FireForm transcriu el dictat al teu ordinador.",
+          "alt": "Notes de l'incident a FireForm Studio"
+        },
+        {
+          "title": "Omple el formulari",
+          "description": "Tria una plantilla. El model fa servir les teves notes per completar els camps que identifica.",
+          "alt": "FireForm Studio omplint l'ICS 201 d'exemple"
+        },
+        {
+          "title": "Revisa i exporta",
+          "description": "Comprova el PDF emplenat, corregeix qualsevol error i afegeix les dades que faltin abans de compartir-lo.",
+          "alt": "Camps d'exemple completats a l'ICS 201 dins de FireForm Studio"
+        }
+      ]
+    },
+    "lightbox": {
+      "dialogAria": "Exemple de FireForm Studio",
+      "prevAria": "Captura anterior",
+      "nextAria": "Captura següent",
+      "zoomAria": "Alterna el zoom",
+      "closeAria": "Tanca",
+      "screenshotAria": "Captura de pantalla",
+      "fallbackAlt": "Captura de Studio",
+      "counter": "{{label}} · {{current}} de {{total}}"
+    },
+    "features": {
+      "heading": "Què inclou l'aplicació",
+      "items": {
+        "templates": {
+          "title": "Plantilles PDF",
+          "description": "Fes servir els formularis ICS 201 a 213 o afegeix el teu propi PDF emplenable."
+        },
+        "localAi": {
+          "title": "IA local",
+          "description": "Ollama amb qwen2.5:3b és l'opció per defecte. També pots usar llama.cpp o el teu propi servidor compatible amb OpenAI."
+        },
+        "cloud": {
+          "title": "Opcions al núvol",
+          "description": "Gemini, OpenAI i Anthropic només s'usen si afegeixes una clau API. En aquest cas, les teves notes s'envien a aquell proveïdor."
+        },
+        "storage": {
+          "title": "Emmagatzematge local",
+          "description": "Els fitxers es desen localment. Les consultes de temps i adreça només es connecten quan hi fas clic."
+        }
+      }
+    },
+    "downloadBand": {
+      "heading": "Obtén FireForm",
+      "description": "Gratuït i de codi obert per a macOS, Windows i Linux.",
+      "ctaPlatform": "Tria la teva plataforma",
+      "ctaTutorial": "Tutorial d'instal·lació"
+    },
+    "team": {
+      "over": "L'equip",
+      "heading": "Qui construeix FireForm?",
+      "descriptionBefore": "FireForm va obtenir el primer lloc a ",
+      "rebootLink": "Reboot the Earth",
+      "descriptionAfter": ", organitzat per les Nacions Unides i UC Santa Cruz. L'equip original va incloure Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés i Jan Sans. Salesforce hi va aportar mentoria.",
+      "marc": {
+        "name": "Marc Vergés",
+        "role": "Aplicació d'escriptori i pipeline d'IA",
+        "alt": "Marc Vergés, cocreador de FireForm",
+        "linkedinAria": "Marc Vergés a LinkedIn"
+      },
+      "vincent": {
+        "name": "Vincent Harkins",
+        "role": "Benchmarks i mapatge de camps",
+        "alt": "Vincent Harkins, cocreador de FireForm",
+        "linkedinAria": "Vincent Harkins a LinkedIn"
+      },
+      "maintainers": {
+        "name": "Mantenidors",
+        "role": "Chetan R, Abhishek Kumar i Ali Usman"
+      },
+      "contributors": {
+        "name": "Col·laboradors",
+        "role": "Voluntaris i col·laboradors de Google Summer of Code"
+      }
+    },
+    "gsoc": {
+      "over": "Google Summer of Code",
+      "heading": "GSoC ’26 amb l'OICT de les Nacions Unides",
+      "description": "Sota l'Oficina de Tecnologies de la Informació i les Comunicacions de les Nacions Unides, els col·laboradors de GSoC ’26 Abhishek Kumar i Chetan R van ajudar a convertir FireForm d'un prototip inicial en un Bé Públic Digital llest per a producció, i es van quedar com a mantenidors principals.",
+      "orgsAria": "Google Summer of Code i UN OICT",
+      "gsocLogoAlt": "Logotip de Google Summer of Code",
+      "unLogoAlt": "Logotip de les Nacions Unides",
+      "orgTitle": "UN OICT · GSoC ’26",
+      "orgMentors": "Mentors: Marc Vergés i Vincent Harkins",
+      "badge": "UN OICT",
+      "chetan": {
+        "initials": "CR",
+        "name": "Chetan R",
+        "role": "Col·laborador de GSoC ’26 → Mantenidor",
+        "project": "«FireForm: un sistema de codi obert “Informa un cop, arxiva arreu” per a personal d'emergències»",
+        "quote": "«Partir d'un contracte d'API acordat abans d'escriure codi em va ensenyar com escalen els sistemes reals de codi obert. Separar el backend i el client, passar a una base de dades de producció i moure l'extracció i generació de formularis a tasques en segon pla va canviar com penso en la fiabilitat: quan els equips d'emergència depenen del programari, cada fallada compta.»",
+        "meta": "Mentors: Marc Vergés, Vincent Harkins",
+        "link": "Arxiu GSoC ’26 →",
+        "tags": ["Python", "FastAPI", "Docker", "Contracte OpenAPI", "LLM local", "DevOps"]
+      },
+      "abhishek": {
+        "initials": "AK",
+        "name": "Abhishek Kumar",
+        "role": "Col·laborador de GSoC ’26 → Mantenidor",
+        "project": "Pipelines d'extracció amb LLM locals, benchmarks i manteniment principal",
+        "quote": "«Treballar amb l'OICT de l'ONU i l'equip de FireForm em va demostrar que l'enginyeria de codi obert no consisteix només a llançar funcionalitats, sinó a dissenyar eines offline-first que funcionin sota limitacions reals de maquinari. Veure que el nostre pipeline arriba a un 99,5 % de fidelitat factual en formularis ICS i guiar nous col·laboradors va canviar completament el meu enfocament del programari d'interès públic.»",
+        "meta": "Coautor de l'article de recerca de FireForm",
+        "link": "Llegeix la publicació →",
+        "tags": ["Pipelines LLM", "Benchmarks ICS", "Python", "Recerca", "Revisió de codi"]
+      },
+      "next": {
+        "heading": "GSoC ’27?",
+        "descriptionBefore": "T'interessa contribuir a FireForm a Google Summer of Code 2027? Uneix-te al nostre Discord, explora les incidències obertes a ",
+        "descriptionMiddle": " i ",
+        "descriptionAfter": ", i ajuda a crear eines de codi obert per al personal d'emergències.",
+        "ctaDiscord": "Uneix-te a Discord",
+        "ctaContribute": "Com contribuir"
+      }
+    },
+    "join": {
+      "over": "Comunitat",
+      "heading": "Ajuda a construir FireForm.",
+      "description": "Fes servir formularis d'incidents? Explica'ns què facilitaria omplir-los o ajuda a millorar l'aplicació.",
+      "ctaGithub": "GitHub",
+      "ctaGuide": "Guia de contribució",
+      "meetingTitle": "Reunió setmanal de la comunitat",
+      "meetingDescription": "Coneix l'equip i porta les teves preguntes. Consulta Discord per veure el dia i l'hora actuals.",
+      "ctaDiscord": "Uneix-te a Discord"
+    },
+    "news": {
+      "over": "Notícies i premsa",
+      "heading": "A les notícies.",
+      "allLink": "Tota la premsa i actualitzacions a LinkedIn →",
+      "quote": "«Crea alguna cosa assolible i amb un públic objectiu concret. Quan resols una necessitat real, encara que sembli petita, pots generar un gran impacte.»",
+      "citeName": "Marc Vergés",
+      "citeRest": ", cocreador de FireForm — AMA de UN Reboot the Earth a UC Davis",
+      "items": {
+        "ucDavis": {
+          "logoAlt": "Logotip de les Nacions Unides",
+          "meta": "UC Davis Library i UN OICT · Des 2026",
+          "title": "Reboot the Earth arriba a UC Davis: estudiants creen eines obertes per a incendis i granges"
+        },
+        "ucsc": {
+          "logoAlt": "Logotip d'UC Santa Cruz",
+          "meta": "UC Santa Cruz News · Nov 2025",
+          "title": "Solucions d'IA per mitigar incendis forestals a Reboot the Earth"
+        },
+        "dpga": {
+          "logoAlt": "Logotip de Digital Public Goods Alliance",
+          "meta": "Digital Public Goods Alliance",
+          "title": "FireForm reconegut al registre oficial DPGA"
+        }
+      }
+    },
+    "contact": {
+      "over": "Contacte",
+      "heading": "Preguntes, pilots o premsa?",
+      "description": "Escriu-nos per a desplegaments en agències, paquets de formularis PDF personalitzats, premsa o col·laboracions. El teu client de correu s'obrirà amb un missatge preemplenat.",
+      "ctaDirect": "Obre el client de correu",
+      "ctaAbout": "Quant a i premsa",
+      "nameLabel": "Nom",
+      "namePlaceholder": "Cap. Dana Ortiz",
+      "orgLabel": "Departament o organització",
+      "orgPlaceholder": "Bombers de Santa Cruz / Voluntari",
+      "topicLabel": "Tema",
+      "topics": {
+        "deployment": "Desplegament en agència i pilot",
+        "general": "Consulta general",
+        "press": "Premsa i mitjans",
+        "contributor": "Contribucions i GSoC",
+        "security": "Seguretat i privadesa"
+      },
+      "messageLabel": "Missatge",
+      "messagePlaceholder": "Explica'ns els teus formularis, equip o pregunta...",
+      "submit": "Envia la consulta",
+      "statusOpened": "S'està obrint el teu client de correu amb la consulta preparada.",
+      "emailSubjectDefault": "[FireForm] General Inquiry",
+      "emailLineName": "Name: {{name}}",
+      "emailLineOrg": "Organization / Role: {{org}}",
+      "emailLineTopic": "Topic: {{topic}}"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Pàgina no trobada — FireForm",
+    "badge": "404 · Pàgina no trobada",
+    "title": "Pàgina no trobada",
+    "description": "No hem trobat la pàgina sol·licitada. Torna a la pàgina principal de FireForm per explorar la plataforma.",
+    "backHome": "Torna a l'inici",
+    "viewAllProducts": "Explora productes"
+  }
+}

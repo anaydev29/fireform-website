@@ -1,0 +1,423 @@
+{
+  "common": {
+    "brandName": "FireForm",
+    "skipToContent": "Saltar al contenido",
+    "github": "GitHub",
+    "download": "Descargar",
+    "discord": "Discord",
+    "linkedin": "LinkedIn",
+    "readArrow": "Leer →",
+    "viewArrow": "Ver →",
+    "breadcrumbAria": "Ruta de navegación"
+  },
+  "lang": {
+    "label": "Idioma",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català"
+  },
+  "nav": {
+    "mainAria": "Principal",
+    "menuAria": "Menú de navegación",
+    "products": "Productos",
+    "howItWorks": "Cómo funciona",
+    "gsoc": "GSoC",
+    "about": "Acerca de",
+    "contactUs": "Contacto"
+  },
+  "megaProducts": {
+    "title": "Plataforma FireForm",
+    "subtitle": "Abre cualquier módulo para ver cómo encaja en tu flujo de trabajo.",
+    "badge": "v1.1.3 · Local-first",
+    "groups": {
+      "intake": "Entrada y extracción",
+      "ai": "IA e infraestructura",
+      "insights": "Análisis y exportaciones",
+      "compliance": "Cumplimiento y firma"
+    },
+    "items": {
+      "voice": {
+        "title": "Reconocimiento de voz a texto",
+        "sub": "Dictado Whisper sin conexión y en tiempo real"
+      },
+      "formFilling": {
+        "title": "Rellenado automático de formularios",
+        "sub": "Una narrativa en formularios PDF completos"
+      },
+      "templateStudio": {
+        "title": "Estudio de plantillas",
+        "sub": "Espacio visual de campos PDF y esquemas"
+      },
+      "llmProviders": {
+        "title": "Proveedores y modelos LLM",
+        "sub": "llama.cpp integrado, Ollama y APIs en la nube"
+      },
+      "serviceAnalyzer": {
+        "title": "Analizador de estado del servicio",
+        "sub": "Diagnóstico de puertos, latencia y salud"
+      },
+      "languages": {
+        "title": "Soporte multilingüe",
+        "sub": "Interfaz y prompts en inglés, español y catalán"
+      },
+      "submissions": {
+        "title": "Envíos y análisis",
+        "sub": "Historial, búsqueda y tendencias de actividad"
+      },
+      "digitalSigning": {
+        "title": "Firma con certificado digital",
+        "sub": "Firmas PDF criptográficas nativas del SO"
+      },
+      "profileContext": {
+        "title": "Contexto del perfil del agente",
+        "sub": "Autorrelleno de placa, cargo y agencia"
+      },
+      "templatePacks": {
+        "title": "Paquetes de plantillas (ZIP)",
+        "sub": "Importa y exporta lotes predefinidos de formularios"
+      },
+      "periodicReports": {
+        "title": "Informes periódicos",
+        "sub": "Resúmenes mensuales, trimestrales y anuales en PDF/JSON"
+      }
+    },
+    "footText": "Todos los módulos se incluyen en la aplicación de escritorio gratuita y de código abierto.",
+    "footLink": "Explorar todos los módulos"
+  },
+  "megaAbout": {
+    "title": "Acerca de FireForm",
+    "subtitle": "Equipo, reconocimiento, cómo contribuir y gobernanza.",
+    "badge": "Bien Público Digital",
+    "groups": {
+      "organization": "Organización",
+      "community": "Comunidad y legal"
+    },
+    "items": {
+      "team": {
+        "title": "Equipo y fundadores",
+        "sub": "Fundadores, mantenedores y colaboradores"
+      },
+      "news": {
+        "title": "Noticias y prensa",
+        "sub": "UN Reboot the Earth, UC Davis y LinkedIn"
+      },
+      "dpga": {
+        "title": "Registro DPGA",
+        "sub": "Ficha oficial como Bien Público Digital"
+      },
+      "contribute": {
+        "title": "Cómo contribuir",
+        "sub": "Discord, GSoC y repositorios abiertos"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "sub": "Datos locales y cero telemetría"
+      },
+      "terms": {
+        "title": "Términos y licencia MIT",
+        "sub": "Uso de código abierto y condiciones"
+      }
+    },
+    "footText": "Bien Público Digital de código abierto · Licencia MIT",
+    "footLink": "Ver página Acerca de"
+  },
+  "footer": {
+    "products": "Productos",
+    "dpg": "Bien Público Digital",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "releaseNotes": "Notas de versión",
+    "discord": "Discord",
+    "github": "GitHub",
+    "copyright": "© 2026 FireForm. Un Bien Público Digital reconocido. Bajo licencia MIT."
+  },
+  "home": {
+    "hero": {
+      "awardText": "1.er puesto · Reboot the Earth",
+      "awardLink": "Bien Público Digital",
+      "headingLine1": "Informa una vez,",
+      "headingHighlight": "archiva en todas partes.",
+      "description": "Escribe o dicta un único parte del incidente. La IA de FireForm se ejecuta en tu ordenador por defecto y rellena tus formularios PDF a partir de esas notas para que los revises antes de presentarlos.",
+      "ctaDownload": "Descargar gratis",
+      "ctaHowItWorks": "Cómo funciona",
+      "stats": {
+        "voice": "Voz o texto",
+        "local": "Local por defecto",
+        "openSource": "Código abierto"
+      }
+    },
+    "demo": {
+      "groupAria": "Campos de ejemplo ilustrativos",
+      "sampleFieldsSuffix": "· Campos de ejemplo",
+      "prevFormAria": "Formulario anterior",
+      "nextFormAria": "Siguiente formulario",
+      "previewLeft": "Incidente de ejemplo",
+      "previewRight": "FireForm \u00a0 / \u00a0 Vista previa",
+      "animationGroupAria": "Animación del formulario de ejemplo",
+      "pauseAria": "Pausar animación",
+      "playAria": "Reproducir animación",
+      "replayAria": "Repetir animación",
+      "readyForReview": "Ejemplo rellenado · Listo para revisar",
+      "ics201": {
+        "code": "ICS 201",
+        "title": "Informe inicial del incidente (ICS 201)",
+        "f1Label": "1. Nombre del incidente",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "«Empire Grade Fire, DEMO-2026-0001.»",
+        "f2Label": "2. Número del incidente",
+        "f2Value": "DEMO-2026-0001",
+        "f3Label": "3. Fecha y hora de inicio",
+        "f3Value": "12 de diciembre, 14:05",
+        "f3Narrative": "«12 de diciembre a las 14:05.»",
+        "f7Label": "7. Objetivos actuales y previstos",
+        "f7Value": "Contener el incendio al sur de Felton Empire Road y proteger el corredor eléctrico.",
+        "f7Narrative": "«Proteger el corredor eléctrico.»",
+        "f8Heading": "8. Acciones actuales y previstas",
+        "f8Row1Time": "14:05",
+        "f8Row1Text": "Engine 14 despachado",
+        "f8Row1Narrative": "«Engine 14 despachado a las 14:05.»",
+        "f8Row2Time": "14:18",
+        "f8Row2Text": "La capitana Ortiz asumió el mando",
+        "f8Row2Narrative": "«A las 14:18, la capitana Ortiz tomó el mando.»",
+        "f6Label": "6. Preparado por",
+        "f6Value": "Dana Ortiz",
+        "f6Narrative": "«Preparado por la capitana Dana Ortiz.»",
+        "f6PosLabel": "Cargo",
+        "f6PosValue": "Capitana"
+      },
+      "ics209": {
+        "code": "ICS 209",
+        "title": "Resumen de estado del incidente (ICS 209)",
+        "f1Label": "1. Nombre del incidente",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "«Empire Grade Fire, DEMO-2026-0001.»",
+        "f2Label": "2. Número del incidente",
+        "f2Value": "DEMO-2026-0001",
+        "f4Label": "4. Comandante del incidente",
+        "f4Value": "Dana Ortiz",
+        "f4Narrative": "«La capitana Dana Ortiz asumió el mando.»",
+        "locLabel": "Ubicación",
+        "locValue": "Junto a Empire Grade Road, cerca de Bonny Doon, condado de Santa Cruz.",
+        "locNarrative": "«Junto a Empire Grade Road, Bonny Doon.»",
+        "condHeading": "Condiciones del incidente",
+        "cond1Key": "Extensión",
+        "cond1Val": "Unos 3 acres",
+        "cond1Narrative": "«Unos tres acres.»",
+        "cond2Key": "Viento",
+        "cond2Val": "Suroeste, 8 mph",
+        "cond2Narrative": "«Viento del suroeste a ocho mph.»",
+        "countyLabel": "Condado",
+        "countyValue": "Santa Cruz",
+        "countyNarrative": "«Condado de Santa Cruz, California.»",
+        "stateLabel": "Estado",
+        "stateValue": "California"
+      }
+    },
+    "partners": {
+      "un": "Naciones Unidas",
+      "ucsc": "UC Santa Cruz",
+      "calFire": "CAL FIRE",
+      "salesforce": "Salesforce",
+      "gsoc": "Google Summer of Code",
+      "dpga": "Digital Public Goods Alliance"
+    },
+    "howItWorks": {
+      "over": "Cómo funciona",
+      "heading": "Describe, rellena y revisa.",
+      "groupAria": "Recorrido por Studio",
+      "enlargeAria": "Ampliar captura",
+      "enlarge": "Ampliar",
+      "caption": "Vista previa de Studio · compilación de desarrollo v1.1.3",
+      "steps": [
+        {
+          "title": "Describe el incidente",
+          "description": "Escribe o dicta lo ocurrido. FireForm transcribe el dictado en tu ordenador.",
+          "alt": "Notas del incidente en FireForm Studio"
+        },
+        {
+          "title": "Rellena el formulario",
+          "description": "Elige una plantilla. El modelo usa tus notas para completar los campos que identifica.",
+          "alt": "FireForm Studio rellenando el formulario ICS 201 de ejemplo"
+        },
+        {
+          "title": "Revisa y exporta",
+          "description": "Comprueba el PDF rellenado, corrige cualquier error y añade los datos que falten antes de compartir.",
+          "alt": "Campos de ejemplo completados en el ICS 201 dentro de FireForm Studio"
+        }
+      ]
+    },
+    "lightbox": {
+      "dialogAria": "Ejemplo de FireForm Studio",
+      "prevAria": "Captura anterior",
+      "nextAria": "Siguiente captura",
+      "zoomAria": "Alternar zoom",
+      "closeAria": "Cerrar",
+      "screenshotAria": "Captura de pantalla",
+      "fallbackAlt": "Captura de Studio",
+      "counter": "{{label}} · {{current}} de {{total}}"
+    },
+    "features": {
+      "heading": "Qué incluye la aplicación",
+      "items": {
+        "templates": {
+          "title": "Plantillas PDF",
+          "description": "Usa los formularios ICS 201 a 213 o añade tu propio PDF rellenable."
+        },
+        "localAi": {
+          "title": "IA local",
+          "description": "Ollama con qwen2.5:3b es la opción por defecto. También puedes usar llama.cpp o tu propio servidor compatible con OpenAI."
+        },
+        "cloud": {
+          "title": "Opciones en la nube",
+          "description": "Gemini, OpenAI y Anthropic solo se usan si añades una clave API. En ese caso, tus notas se envían a ese proveedor."
+        },
+        "storage": {
+          "title": "Almacenamiento local",
+          "description": "Los archivos se guardan localmente. Las consultas de clima y dirección solo se conectan cuando haces clic en ellas."
+        }
+      }
+    },
+    "downloadBand": {
+      "heading": "Obtén FireForm",
+      "description": "Gratuito y de código abierto para macOS, Windows y Linux.",
+      "ctaPlatform": "Elige tu plataforma",
+      "ctaTutorial": "Tutorial de instalación"
+    },
+    "team": {
+      "over": "El equipo",
+      "heading": "¿Quién construye FireForm?",
+      "descriptionBefore": "FireForm obtuvo el primer puesto en ",
+      "rebootLink": "Reboot the Earth",
+      "descriptionAfter": ", organizado por las Naciones Unidas y UC Santa Cruz. El equipo original incluyó a Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés y Jan Sans. Salesforce aportó mentoría.",
+      "marc": {
+        "name": "Marc Vergés",
+        "role": "Aplicación de escritorio y pipeline de IA",
+        "alt": "Marc Vergés, cocreador de FireForm",
+        "linkedinAria": "Marc Vergés en LinkedIn"
+      },
+      "vincent": {
+        "name": "Vincent Harkins",
+        "role": "Benchmarks y mapeo de campos",
+        "alt": "Vincent Harkins, cocreador de FireForm",
+        "linkedinAria": "Vincent Harkins en LinkedIn"
+      },
+      "maintainers": {
+        "name": "Mantenedores",
+        "role": "Chetan R, Abhishek Kumar y Ali Usman"
+      },
+      "contributors": {
+        "name": "Colaboradores",
+        "role": "Voluntarios y colaboradores de Google Summer of Code"
+      }
+    },
+    "gsoc": {
+      "over": "Google Summer of Code",
+      "heading": "GSoC ’26 con la OICT de las Naciones Unidas",
+      "description": "Bajo la Oficina de Tecnologías de la Información y las Comunicaciones de las Naciones Unidas, los colaboradores de GSoC ’26 Abhishek Kumar y Chetan R ayudaron a convertir FireForm de un prototipo inicial en un Bien Público Digital listo para producción, y se quedaron como mantenedores principales.",
+      "orgsAria": "Google Summer of Code y UN OICT",
+      "gsocLogoAlt": "Logotipo de Google Summer of Code",
+      "unLogoAlt": "Logotipo de las Naciones Unidas",
+      "orgTitle": "UN OICT · GSoC ’26",
+      "orgMentors": "Mentores: Marc Vergés y Vincent Harkins",
+      "badge": "UN OICT",
+      "chetan": {
+        "initials": "CR",
+        "name": "Chetan R",
+        "role": "Colaborador de GSoC ’26 → Mantenedor",
+        "project": "«FireForm: un sistema de código abierto “Informa una vez, archiva en todas partes” para personal de emergencias»",
+        "quote": "«Partir de un contrato de API acordado antes de escribir código me enseñó cómo escalan los sistemas reales de código abierto. Separar el backend y el cliente, pasar a una base de datos de producción y mover la extracción y generación de formularios a trabajos en segundo plano cambió cómo pienso en la fiabilidad: cuando los equipos de emergencia dependen del software, cada fallo importa.»",
+        "meta": "Mentores: Marc Vergés, Vincent Harkins",
+        "link": "Archivo GSoC ’26 →",
+        "tags": ["Python", "FastAPI", "Docker", "Contrato OpenAPI", "LLM local", "DevOps"]
+      },
+      "abhishek": {
+        "initials": "AK",
+        "name": "Abhishek Kumar",
+        "role": "Colaborador de GSoC ’26 → Mantenedor",
+        "project": "Pipelines de extracción con LLM locales, benchmarks y mantenimiento principal",
+        "quote": "«Trabajar con la OICT de la ONU y el equipo de FireForm me demostró que la ingeniería de código abierto no consiste solo en lanzar funciones, sino en diseñar herramientas offline-first que funcionen bajo limitaciones reales de hardware. Ver que nuestro pipeline alcanza un 99,5 % de fidelidad factual en formularios ICS y guiar a nuevos colaboradores cambió por completo mi enfoque del software de interés público.»",
+        "meta": "Coautor del artículo de investigación de FireForm",
+        "link": "Leer publicación →",
+        "tags": ["Pipelines LLM", "Benchmarks ICS", "Python", "Investigación", "Revisión de código"]
+      },
+      "next": {
+        "heading": "¿GSoC ’27?",
+        "descriptionBefore": "¿Te interesa contribuir a FireForm en Google Summer of Code 2027? Únete a nuestro Discord, explora las incidencias abiertas en ",
+        "descriptionMiddle": " y ",
+        "descriptionAfter": ", y ayuda a crear herramientas de código abierto para el personal de emergencias.",
+        "ctaDiscord": "Unirse a Discord",
+        "ctaContribute": "Cómo contribuir"
+      }
+    },
+    "join": {
+      "over": "Comunidad",
+      "heading": "Ayuda a construir FireForm.",
+      "description": "¿Usas formularios de incidentes? Cuéntanos qué facilitaría rellenarlos o ayuda a mejorar la aplicación.",
+      "ctaGithub": "GitHub",
+      "ctaGuide": "Guía de contribución",
+      "meetingTitle": "Reunión semanal de la comunidad",
+      "meetingDescription": "Conoce al equipo y trae tus preguntas. Consulta Discord para ver el día y la hora actuales.",
+      "ctaDiscord": "Únete en Discord"
+    },
+    "news": {
+      "over": "Noticias y prensa",
+      "heading": "En las noticias.",
+      "allLink": "Toda la prensa y actualizaciones en LinkedIn →",
+      "quote": "«Crea algo alcanzable y con un público objetivo concreto. Cuando resuelves una necesidad real, aunque parezca pequeña, puedes generar un gran impacto.»",
+      "citeName": "Marc Vergés",
+      "citeRest": ", cocreador de FireForm — AMA de UN Reboot the Earth en UC Davis",
+      "items": {
+        "ucDavis": {
+          "logoAlt": "Logotipo de las Naciones Unidas",
+          "meta": "UC Davis Library y UN OICT · Dic 2026",
+          "title": "Reboot the Earth llega a UC Davis: estudiantes crean herramientas abiertas para incendios y granjas"
+        },
+        "ucsc": {
+          "logoAlt": "Logotipo de UC Santa Cruz",
+          "meta": "UC Santa Cruz News · Nov 2025",
+          "title": "Soluciones de IA para mitigar incendios forestales en Reboot the Earth"
+        },
+        "dpga": {
+          "logoAlt": "Logotipo de Digital Public Goods Alliance",
+          "meta": "Digital Public Goods Alliance",
+          "title": "FireForm reconocido en el registro oficial DPGA"
+        }
+      }
+    },
+    "contact": {
+      "over": "Contacto",
+      "heading": "¿Preguntas, pilotos o prensa?",
+      "description": "Escríbenos para despliegues en agencias, paquetes de formularios PDF personalizados, prensa o alianzas. Tu cliente de correo se abrirá con un mensaje prellenado.",
+      "ctaDirect": "Abrir cliente de correo",
+      "ctaAbout": "Acerca de y prensa",
+      "nameLabel": "Nombre",
+      "namePlaceholder": "Cap. Dana Ortiz",
+      "orgLabel": "Departamento u organización",
+      "orgPlaceholder": "Bomberos de Santa Cruz / Voluntario",
+      "topicLabel": "Tema",
+      "topics": {
+        "deployment": "Despliegue en agencia y piloto",
+        "general": "Consulta general",
+        "press": "Prensa y medios",
+        "contributor": "Contribuciones y GSoC",
+        "security": "Seguridad y privacidad"
+      },
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Cuéntanos sobre tus formularios, equipo o pregunta...",
+      "submit": "Enviar consulta",
+      "statusOpened": "Abriendo tu cliente de correo con la consulta preparada.",
+      "emailSubjectDefault": "[FireForm] General Inquiry",
+      "emailLineName": "Name: {{name}}",
+      "emailLineOrg": "Organization / Role: {{org}}",
+      "emailLineTopic": "Topic: {{topic}}"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Página no encontrada — FireForm",
+    "badge": "404 · Página no encontrada",
+    "title": "Página no encontrada",
+    "description": "No pudimos encontrar la página solicitada. Vuelve a la página principal de FireForm para explorar la plataforma.",
+    "backHome": "Volver al inicio",
+    "viewAllProducts": "Explorar productos"
+  }
+}
