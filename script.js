@@ -290,3 +290,40 @@ document.querySelectorAll("[data-tab-group]").forEach((group) => {
     });
   });
 });
+
+// Contact Us inquiry launcher (keeps recipient address out of static HTML)
+const contactForm = document.getElementById("contact-form");
+if (contactForm) {
+  const resolveRecipient = () => atob("bWFyY3Zlcmdlc3NhbnRpYWdvQGdtYWlsLmNvbQ==");
+  const statusEl = document.getElementById("contact-status");
+  const directBtn = document.getElementById("contact-direct");
+
+  if (directBtn) {
+    directBtn.addEventListener("click", () => {
+      window.location.href = `mailto:${resolveRecipient()}?subject=${encodeURIComponent("[FireForm] General Inquiry")}`;
+    });
+  }
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(contactForm);
+    const name = String(data.get("name") || "").trim();
+    const org = String(data.get("org") || "").trim();
+    const topic = String(data.get("topic") || "General Inquiry").trim();
+    const message = String(data.get("message") || "").trim();
+
+    const subject = `[FireForm] ${topic}${name ? ` — ${name}` : ""}`;
+    const lines = [
+      name ? `Name: ${name}` : null,
+      org ? `Organization / Role: ${org}` : null,
+      `Topic: ${topic}`,
+      "",
+      message,
+    ].filter((line) => line !== null);
+
+    window.location.href = `mailto:${resolveRecipient()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
+    if (statusEl) {
+      statusEl.textContent = "Opening your email client with the prepared inquiry.";
+    }
+  });
+}
