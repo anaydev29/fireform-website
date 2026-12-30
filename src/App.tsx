@@ -12,9 +12,21 @@ import { DpgPage } from './pages/DpgPage';
 import { HomePage } from './pages/HomePage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
 import { PrivacyPage } from './pages/PrivacyPage';
+import { DigitalSigningPage } from './pages/products/DigitalSigningPage';
+import { FormFillingPage } from './pages/products/FormFillingPage';
+import { LanguagesPage } from './pages/products/LanguagesPage';
+import { LlmProvidersPage } from './pages/products/LlmProvidersPage';
+import { PeriodicReportsPage } from './pages/products/PeriodicReportsPage';
+import { ProductsPage } from './pages/products/ProductsPage';
+import { ProfileContextPage } from './pages/products/ProfileContextPage';
+import { ServiceAnalyzerPage } from './pages/products/ServiceAnalyzerPage';
+import { SubmissionsAnalyticsPage } from './pages/products/SubmissionsAnalyticsPage';
+import { TemplatePacksPage } from './pages/products/TemplatePacksPage';
+import { TemplateStudioPage } from './pages/products/TemplateStudioPage';
+import { VoiceRecognitionPage } from './pages/products/VoiceRecognitionPage';
 import { TermsPage } from './pages/TermsPage';
 
-const PORTED_SUB_ROUTES: Partial<Record<RoutePath, ReactElement>> = {
+const PORTED_SUB_ROUTES: Record<Exclude<RoutePath, '/'>, ReactElement> = {
   '/download': <DownloadPage />,
   '/dpg': <DpgPage />,
   '/privacy': <PrivacyPage />,
@@ -24,6 +36,18 @@ const PORTED_SUB_ROUTES: Partial<Record<RoutePath, ReactElement>> = {
   '/about/news': <AboutNewsPage />,
   '/about/publications': <AboutPublicationsPage />,
   '/about/team': <AboutTeamPage />,
+  '/products': <ProductsPage />,
+  '/products/digital-signing': <DigitalSigningPage />,
+  '/products/form-filling': <FormFillingPage />,
+  '/products/languages': <LanguagesPage />,
+  '/products/llm-providers': <LlmProvidersPage />,
+  '/products/periodic-reports': <PeriodicReportsPage />,
+  '/products/profile-context': <ProfileContextPage />,
+  '/products/service-analyzer': <ServiceAnalyzerPage />,
+  '/products/submissions-analytics': <SubmissionsAnalyticsPage />,
+  '/products/template-packs': <TemplatePacksPage />,
+  '/products/template-studio': <TemplateStudioPage />,
+  '/products/voice-recognition': <VoiceRecognitionPage />,
 };
 
 function IndexHtmlRedirect({ to }: { to: string }) {
@@ -32,7 +56,7 @@ function IndexHtmlRedirect({ to }: { to: string }) {
 }
 
 export function AppRoutes() {
-  const subRoutes = ALL_ROUTES.filter((route) => route !== '/');
+  const subRoutes = ALL_ROUTES.filter((route): route is Exclude<RoutePath, '/'> => route !== '/');
 
   return (
     <Layout>
@@ -40,11 +64,7 @@ export function AppRoutes() {
         <Route path="/" element={<HomePage />} />
         <Route path="/index.html" element={<IndexHtmlRedirect to="/" />} />
         {subRoutes.map((route) => (
-          <Route
-            key={route}
-            path={route}
-            element={PORTED_SUB_ROUTES[route] ?? <PlaceholderPage path={route} />}
-          />
+          <Route key={route} path={route} element={PORTED_SUB_ROUTES[route]} />
         ))}
         {subRoutes.map((route) => (
           <Route

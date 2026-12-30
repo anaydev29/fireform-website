@@ -519,3 +519,52 @@ export function TerminalIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function OllamaIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M8 4v4a4 4 0 0 0 8 0V4" />
+      <path d="M7 11a5 5 0 0 0-2 4v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3a5 5 0 0 0-2-4" />
+      <circle cx="10" cy="14" r="0.8" fill="currentColor" />
+      <circle cx="14" cy="14" r="0.8" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function GeminiIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+    </svg>
+  );
+}
+
+export function OpenAIIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M12 3a4.5 4.5 0 0 1 4.2 2.9 4.5 4.5 0 0 1 3.7 6.1 4.5 4.5 0 0 1-2.1 6.7 4.5 4.5 0 0 1-5.8 2.3 4.5 4.5 0 0 1-5.8-2.3 4.5 4.5 0 0 1-2.1-6.7 4.5 4.5 0 0 1 3.7-6.1A4.5 4.5 0 0 1 12 3Z" />
+      <circle cx="12" cy="12" r="2.2" />
+    </svg>
+  );
+}
+
+export function AnthropicIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.1} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M12 3v18" />
+      <path d="M4.2 7.5 19.8 16.5" />
+      <path d="M19.8 7.5 4.2 16.5" />
+    </svg>
+  );
+}
+
+export function ServerIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+      <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+      <line x1="6" x2="6.01" y1="6" y2="6" />
+      <line x1="6" x2="6.01" y1="18" y2="18" />
+    </svg>
+  );
+}

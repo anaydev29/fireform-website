@@ -104,7 +104,19 @@ describe('FireForm website smoke tests', () => {
     ['/about/news/', 'Featured stories, quotes, and community updates.', 'Featured LinkedIn posts.'],
     ['/about/publications/', 'Publications & Articles', 'Paper highlights'],
     ['/about/team/', 'Who builds FireForm?', 'Project stewardship'],
-  ])('renders ported Batch 2A page %s without placeholder', (route, h1Text, sectionHeading) => {
+    ['/products/', 'Every tool needed to turn field notes into signed reports.', 'Built for first responders and station administrators.'],
+    ['/products/digital-signing/', 'Digital Certificate Signing', 'Zero password prompts stored in app config.'],
+    ['/products/form-filling/', 'One narrative. Every form filled.', 'From plain narrative to structured PDF fields.'],
+    ['/products/languages/', 'Multi-Language Support', 'Localized across UI, speech, and form output.'],
+    ['/products/llm-providers/', 'LLM Providers & Models', 'Choose offline privacy or opt-in cloud scale.'],
+    ['/products/periodic-reports/', 'Periodic Reports', 'Related FireForm modules'],
+    ['/products/profile-context/', 'Officer Profile Context', 'Related FireForm modules'],
+    ['/products/service-analyzer/', 'Service Status Analyzer', 'Diagnose port or model issues in seconds.'],
+    ['/products/submissions-analytics/', 'Submissions & Analytics', 'Related FireForm modules'],
+    ['/products/template-packs/', 'Template Packs (ZIP)', 'Configure once, deploy across every apparatus laptop.'],
+    ['/products/template-studio/', 'Template Studio', 'Customize every agency PDF without writing code.'],
+    ['/products/voice-recognition/', 'Voice-to-Text Recognition', 'Speak live or transcribe field recordings.'],
+  ])('renders ported page %s without placeholder', (route, h1Text, sectionHeading) => {
     renderAt(route);
     const meta = getRouteMeta(route);
     expect(meta).not.toBeNull();
@@ -119,7 +131,29 @@ describe('FireForm website smoke tests', () => {
     expect(screen.queryByRole('link', { name: 'Back to home' })).toBeNull();
   });
 
-  it('renders trailing-slash internal links across ported Batch 2A pages', () => {
+  it('switches tabs on form-filling, languages, and periodic-reports pages', () => {
+    const { unmount: unmountFill } = renderAt('/products/form-filling/');
+    const step2Tab = screen.getByRole('tab', { name: '2. Run Filling' });
+    fireEvent.click(step2Tab);
+    expect(step2Tab).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByText(/Processing locally/i)).toBeVisible();
+    unmountFill();
+
+    const { unmount: unmountLang } = renderAt('/products/languages/');
+    const caTab = screen.getByRole('tab', { name: 'Català' });
+    fireEvent.click(caTab);
+    expect(caTab).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByText('CA · Actiu')).toBeVisible();
+    unmountLang();
+
+    renderAt('/products/periodic-reports/');
+    const jsonTab = screen.getByRole('tab', { name: 'JSON Data' });
+    fireEvent.click(jsonTab);
+    expect(jsonTab).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByText(/"total_submissions": 42/)).toBeVisible();
+  });
+
+  it('renders trailing-slash internal links across ported pages', () => {
     const { unmount } = renderAt('/dpg/');
     expect(screen.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute(
       'href',
@@ -157,22 +191,6 @@ describe('FireForm website smoke tests', () => {
     }
   });
 
-  it.each([
-    '/products',
-    '/products/voice-recognition',
-    '/products/template-studio',
-  ])('renders placeholder for unported product route %s with preserved metadata', (route) => {
-    renderAt(route);
-    const meta = getRouteMeta(route);
-    expect(meta).not.toBeNull();
-    expect(document.title).toBe(meta?.title);
-    expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute(
-      'href',
-      meta?.canonical,
-    );
-    expect(screen.getByRole('link', { name: 'Back to home' })).toHaveAttribute('href', '/');
-  });
-
   it('resolves /index.html to Home and preserves query and hash', () => {
     renderAt('/index.html?ref=legacy#how-it-works');
     expect(screen.getByTestId('location')).toHaveTextContent('/?ref=legacy#how-it-works');
@@ -203,7 +221,7 @@ describe('FireForm website smoke tests', () => {
     }
   });
 
-  it('renders a 404 placeholder for unknown routes', () => {
+  it('renders a 404 page for unknown routes', () => {
     renderAt('/does-not-exist');
     expect(screen.getByRole('heading', { level: 1, name: 'Page not found' })).toBeInTheDocument();
   });

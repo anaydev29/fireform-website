@@ -5,6 +5,7 @@ import download from './locales/download.json';
 import dpg from './locales/dpg.json';
 import en from './locales/en.json';
 import privacy from './locales/privacy.json';
+import products from './locales/products.json';
 import terms from './locales/terms.json';
 
 if (!i18n.isInitialized) {
@@ -17,6 +18,7 @@ if (!i18n.isInitialized) {
         privacy,
         terms,
         about,
+        products,
       },
     },
     lng: 'en',

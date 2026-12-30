@@ -1,0 +1,581 @@
+{
+  "common": {
+    "home": "Home",
+    "products": "Products",
+    "downloadCta": "Download FireForm",
+    "tutorialCta": "Installation Tutorial",
+    "continueExploring": "Continue exploring",
+    "relatedModules": "Related FireForm modules",
+    "learnMore": "Learn more"
+  },
+  "hub": {
+    "eyebrow": "FireForm Suite",
+    "title": "Every tool needed to turn field notes into signed reports.",
+    "lead": "FireForm brings speech recognition, local AI form extraction, template management, cryptographic signing, and operational reporting into one free, open-source desktop application.",
+    "githubCta": "View on GitHub",
+    "over": "Platform modules",
+    "heading": "Built for first responders and station administrators.",
+    "cards": [
+      {
+        "key": "voice",
+        "to": "/products/voice-recognition/",
+        "cat": "Intake & Extraction",
+        "title": "Voice-to-Text Recognition",
+        "description": "Dictate field observations naturally into any microphone. FireForm transcribes spoken incident narratives locally with Whisper, turning voice notes into clean editable text ready for form extraction."
+      },
+      {
+        "key": "formFilling",
+        "to": "/products/form-filling/",
+        "cat": "Intake & Extraction",
+        "title": "Automated Form Filling",
+        "description": "Describe an incident once and let FireForm populate every matching field across your PDF forms—text fields, checkboxes, radio groups, and repeating tables—ready for officer verification."
+      },
+      {
+        "key": "templateStudio",
+        "to": "/products/template-studio/",
+        "cat": "Intake & Extraction",
+        "title": "Template Studio",
+        "description": "Upload any agency PDF, inspect or add form fields visually, attach helpful template descriptions, and save reusable forms to your department library."
+      },
+      {
+        "key": "llmProviders",
+        "to": "/products/llm-providers/",
+        "cat": "AI & Infrastructure",
+        "title": "LLM Providers & Models",
+        "description": "Choose the inference engine that fits your hardware and security policy. FireForm bundles llama.cpp out of the box for zero-setup offline AI, and also supports Ollama, custom servers, and cloud APIs."
+      },
+      {
+        "key": "serviceAnalyzer",
+        "to": "/products/service-analyzer/",
+        "cat": "AI & Infrastructure",
+        "title": "Service Status Analyzer",
+        "description": "Inspect every local and networked dependency from one diagnostic screen inside Settings—no terminal commands or log hunting required."
+      },
+      {
+        "key": "languages",
+        "to": "/products/languages/",
+        "cat": "AI & Infrastructure",
+        "title": "Multi-Language Support",
+        "description": "Serve multilingual departments seamlessly. FireForm localizes both the desktop interface and the underlying extraction prompts across English, Spanish, and Catalan."
+      },
+      {
+        "key": "digitalSigning",
+        "to": "/products/digital-signing/",
+        "cat": "Compliance & Signing",
+        "title": "Digital Certificate Signing",
+        "description": "Authenticate official incident PDFs with real cryptographic signatures backed by your operating system's certificate store—never storing private keys or passwords inside FireForm."
+      },
+      {
+        "key": "profileContext",
+        "to": "/products/profile-context/",
+        "cat": "Compliance & Signing",
+        "title": "Officer Profile Context",
+        "description": "Stop repeating your own name, rank, badge number, and station ID in every narrative. Save your Officer Profile once and opt in whenever filling a form."
+      },
+      {
+        "key": "templatePacks",
+        "to": "/products/template-packs/",
+        "cat": "Compliance & Signing",
+        "title": "Template Packs (ZIP)",
+        "description": "Standardize forms across an entire fire department. Export single templates or your entire library as a portable ZIP bundle and import them on any station laptop."
+      },
+      {
+        "key": "submissions",
+        "to": "/products/submissions-analytics/",
+        "cat": "Insights & Exports",
+        "title": "Submissions & Analytics",
+        "description": "Keep a searchable local audit trail of every filled form, review original narratives, reopen generated PDFs, and monitor incident volume over time."
+      },
+      {
+        "key": "periodicReports",
+        "to": "/products/periodic-reports/",
+        "cat": "Insights & Exports",
+        "title": "Periodic Reports",
+        "description": "Turn your stored submissions into clean command-ready summaries. Generate Monthly, Quarterly, or Annual reports in formatted PDF or machine-readable JSON."
+      }
+    ]
+  },
+  "digitalSigning": {
+    "crumb": "Digital Certificate Signing",
+    "eyebrow": "Compliance & Signing",
+    "title": "Digital Certificate Signing",
+    "lead": "Cryptographically sign filled PDFs using certificates already stored in macOS Keychain or Windows CryptoAPI/CNG. No password storage, no manual .p12 file uploads—your OS handles private-key authorization natively.",
+    "secondaryCta": "Officer Profile Context",
+    "previewAria": "OS-native cryptographic PDF signature preview",
+    "winTitle": "OS Native PDF Signer",
+    "winBadge": "SHA-256 · Valid",
+    "sigLabel": "Embedded PDF Signature",
+    "sigName": "Capt. Dana Ortiz · Station 14",
+    "sigSub": "Authorized via macOS Keychain / Windows CNG",
+    "rows": [
+      { "label": "Private key export", "value": "Never leaves OS store", "tone": "green" },
+      { "label": "Algorithms", "value": "RSA / ECDSA DER", "tone": "mono" },
+      { "label": "If signing fails", "value": "Keeps unsigned PDF + warning", "tone": "plain" }
+    ],
+    "over": "Native OS integration",
+    "heading": "Zero password prompts stored in app config.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "macOS Keychain",
+        "description": "Lists signing identities directly from your login Keychain and triggers the native macOS authorization prompt when signing."
+      },
+      {
+        "num": "2",
+        "title": "Windows CryptoAPI / CNG",
+        "description": "Signs directly with your Windows Personal certificate store (including smartcards and EC certificates) via native CNG APIs."
+      },
+      {
+        "num": "3",
+        "title": "Safe Unsigned Fallback",
+        "description": "If a certificate is unavailable or cancelled, FireForm preserves your filled PDF and submission with a clear warning instead of losing work."
+      }
+    ],
+    "related": [
+      { "label": "Officer Profile Context", "to": "/products/profile-context/" },
+      { "label": "Submissions & Analytics", "to": "/products/submissions-analytics/" },
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" }
+    ]
+  },
+  "formFilling": {
+    "crumb": "Automated Form Filling",
+    "eyebrow": "Intake & Extraction",
+    "title": "One narrative. Every form filled.",
+    "lead": "Describe the incident once by voice or text. FireForm populates all selected PDF templates simultaneously, preserves editable AcroForm fields, and lets you compare against the blank original before exporting.",
+    "secondaryCta": "Explore Template Studio",
+    "tablistAria": "Form filling workflow stages",
+    "tabs": [
+      {
+        "id": "step1",
+        "label": "1. Describe Incident",
+        "src": "/assets/screenshots/describe.png",
+        "alt": "Step 1: Entering or dictating the incident narrative in FireForm Studio",
+        "caption": "Step 1 · Enter or dictate your incident narrative alongside weather and address helpers",
+        "status": "Ready to fill"
+      },
+      {
+        "id": "step2",
+        "label": "2. Run Filling",
+        "src": "/assets/screenshots/fill.png",
+        "alt": "Step 2: FireForm running the local filling pipeline on ICS 201",
+        "caption": "Step 2 · Local model maps narrative details directly into the selected PDF schema",
+        "status": "Processing locally"
+      },
+      {
+        "id": "step3",
+        "label": "3. Review & Compare Blank",
+        "src": "/assets/screenshots/review.png",
+        "alt": "Step 3: Completed ICS 201 PDF with Compare Blank and Open External buttons",
+        "caption": "Step 3 · Inspect filled fields, toggle Compare Blank, or open externally",
+        "status": "PDF generated"
+      }
+    ],
+    "over": "What gets populated",
+    "heading": "From plain narrative to structured PDF fields.",
+    "inputTitle": "Input · Incident Narrative",
+    "inputBadge": "Plain text or voice",
+    "inputText": "“Engine 14 dispatched <hi>14:05 on December 12</hi> to a vegetation fire off Empire Grade Road. Incident name <hi>Empire Grade Fire</hi>, incident number <hi>CA-CZU-004512</hi>. Captain Dana Ortiz assumed command.”",
+    "outputTitle": "Output · ICS 201 Fields",
+    "outputBadge": "Mapped",
+    "outputRows": [
+      { "label": "1. Incident Name", "value": "Empire Grade Fire", "mono": false },
+      { "label": "2. Incident Number", "value": "CA-CZU-004512", "mono": true },
+      { "label": "3. Date / Time Initiated", "value": "12/12 · 14:05", "mono": false },
+      { "label": "6. Prepared By", "value": "Captain Dana Ortiz", "mono": false }
+    ],
+    "related": [
+      { "label": "Voice-to-Text Recognition", "to": "/products/voice-recognition/" },
+      { "label": "Officer Profile Context", "to": "/products/profile-context/" },
+      { "label": "Digital Certificate Signing", "to": "/products/digital-signing/" }
+    ]
+  },
+  "languages": {
+    "crumb": "Multi-Language Support",
+    "eyebrow": "AI & Infrastructure",
+    "title": "Multi-Language Support",
+    "lead": "Switch FireForm's interface, voice recognition, and extraction prompts seamlessly between English, Spanish, and Catalan—built for bilingual and regional emergency agencies.",
+    "secondaryCta": "Voice Recognition",
+    "previewAria": "Interactive language preview",
+    "winTitle": "Settings · Interface Language",
+    "tabs": [
+      {
+        "id": "en",
+        "label": "English",
+        "badge": "EN · Active",
+        "heading": "Incident Narrative",
+        "description": "Describe the incident or dictate a voice note to populate all selected PDF forms.",
+        "cta": "Auto-Fill & Generate PDF"
+      },
+      {
+        "id": "es",
+        "label": "Español",
+        "badge": "ES · Activo",
+        "heading": "Narrativa del Incidente",
+        "description": "Describe el incidente o dicta una nota de voz para rellenar los formularios PDF seleccionados.",
+        "cta": "Autorrellenar y Generar PDF"
+      },
+      {
+        "id": "ca",
+        "label": "Català",
+        "badge": "CA · Actiu",
+        "heading": "Narrativa de l'Incident",
+        "description": "Descriu l'incident o dicta una nota de veu per omplir els formularis PDF seleccionats.",
+        "cta": "Emplenar i Generar PDF"
+      }
+    ],
+    "over": "End-to-end localization",
+    "heading": "Localized across UI, speech, and form output.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Desktop Interface",
+        "description": "Navigation, Studio controls, Reports, and Settings update immediately in English, Spanish, or Catalan."
+      },
+      {
+        "num": "2",
+        "title": "Whisper Speech Input",
+        "description": "Transcribe spoken narratives accurately in your selected operational language without manual switching."
+      },
+      {
+        "num": "3",
+        "title": "Cross-Language Filling",
+        "description": "Dictate in Spanish or Catalan and populate standardized ICS or municipal PDF forms cleanly."
+      }
+    ],
+    "related": [
+      { "label": "Voice-to-Text Recognition", "to": "/products/voice-recognition/" },
+      { "label": "Periodic Reports", "to": "/products/periodic-reports/" },
+      { "label": "Officer Profile Context", "to": "/products/profile-context/" }
+    ]
+  },
+  "llmProviders": {
+    "crumb": "LLM Providers & Models",
+    "eyebrow": "AI & Infrastructure",
+    "title": "LLM Providers & Models",
+    "lead": "Run completely offline with bundled llama.cpp and local GGUF models, connect to a station Ollama server, or opt into cloud providers like Gemini, OpenAI, and Anthropic with explicit consent.",
+    "secondaryCta": "Check Service Analyzer",
+    "previewAria": "Configure LLM Providers modal preview",
+    "winTitle": "Settings · Configure Providers",
+    "winBadge": "llama.cpp active",
+    "rows": [
+      { "key": "llama", "name": "llama.cpp", "sub": "Qwen2.5-1.5B-Instruct · Bundled runtime", "pill": "Local · Default", "pillClass": "prod-pill ok" },
+      { "key": "ollama", "name": "Ollama", "sub": "http://127.0.0.1:11434 · Station Docker", "pill": "Local", "pillClass": "prod-pill" },
+      { "key": "gemini", "name": "Google Gemini", "sub": "Gemini 2.5 Flash / Pro · API key", "pill": "Cloud · Opt-in", "pillClass": "prod-pill off" },
+      { "key": "openai", "name": "OpenAI (ChatGPT)", "sub": "GPT-4o / GPT-4.1 · Structured outputs", "pill": "Cloud · Opt-in", "pillClass": "prod-pill off" },
+      { "key": "anthropic", "name": "Anthropic (Claude)", "sub": "Claude Sonnet / Haiku · API key", "pill": "Cloud · Opt-in", "pillClass": "prod-pill off" },
+      { "key": "custom", "name": "Custom Server", "sub": "vLLM, LM Studio, or agency endpoint", "pill": "OpenAI-compatible", "pillClass": "prod-pill off" }
+    ],
+    "over": "Every supported backend",
+    "heading": "Choose offline privacy or opt-in cloud scale.",
+    "cards": [
+      {
+        "key": "llama",
+        "name": "llama.cpp",
+        "pill": "Default · Local",
+        "pillClass": "prod-pill ok",
+        "description": "Bundled directly inside the desktop app with an in-app GGUF model downloader. Zero terminal setup and 100% offline execution."
+      },
+      {
+        "key": "ollama",
+        "name": "Ollama",
+        "pill": "Local · Docker",
+        "pillClass": "prod-pill",
+        "description": "Connect to your local Ollama daemon or station Docker container (<code>:11434</code>) and manage models from Settings."
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "pill": "Cloud · API Key",
+        "pillClass": "prod-pill off",
+        "description": "Connect Gemini Flash or Pro models with your own API key when larger context windows or faster cloud throughput are needed."
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI (ChatGPT)",
+        "pill": "Cloud · API Key",
+        "pillClass": "prod-pill off",
+        "description": "Use GPT models with native structured outputs and your organization's API key, gated by explicit external-processing consent."
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "pill": "Cloud · API Key",
+        "pillClass": "prod-pill off",
+        "description": "Run Claude models for complex multi-page narratives and dense incident briefings using your Anthropic API key."
+      },
+      {
+        "key": "custom",
+        "name": "Custom Server",
+        "pill": "Self-Hosted",
+        "pillClass": "prod-pill",
+        "description": "Point FireForm to any OpenAI-compatible URL—such as vLLM, LM Studio, or an agency GPU cluster on your station LAN."
+      }
+    ],
+    "related": [
+      { "label": "Service Status Analyzer", "to": "/products/service-analyzer/" },
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" },
+      { "label": "Multi-Language Support", "to": "/products/languages/" }
+    ]
+  },
+  "periodicReports": {
+    "crumb": "Periodic Reports",
+    "eyebrow": "Insights & Exports",
+    "title": "Periodic Reports",
+    "lead": "Generate Monthly, Quarterly, or Annual operational summaries from your local submission history—exported as polished PDF briefings for command staff or structured JSON for downstream pipelines.",
+    "secondaryCta": "Submissions & Analytics",
+    "previewAria": "Periodic report format preview",
+    "winTitle": "Reports · Q4 2026 Summary",
+    "tabPdf": "PDF Brief",
+    "tabJson": "JSON Data",
+    "pdfTitle": "FireForm Operational Summary · Q4 2026",
+    "pdfBadge": "PDF",
+    "pdfLine1": "Total Incidents: <strong>42</strong> · Completed Forms: <strong>68</strong>",
+    "pdfLine2": "Top Templates: ICS 201 (24), NFIRS-1 (19), ICS 202 (15)",
+    "pdfLine3": "Signed Filings: <strong>94%</strong>",
+    "cards": [
+      {
+        "over": "Flexible cadence",
+        "title": "Monthly, Quarterly, or Annual rollups",
+        "description": "Pick any reporting window and year right in the Reports tab. FireForm validates date ranges locally and builds the summary asynchronously without blocking Studio."
+      },
+      {
+        "over": "Built for both audiences",
+        "title": "Command-ready PDF or machine-readable JSON",
+        "description": "Send clean PDF briefings straight to chiefs and oversight boards, or export structured JSON to feed municipal dashboards and compliance archives."
+      }
+    ],
+    "related": [
+      { "label": "Submissions & Analytics", "to": "/products/submissions-analytics/" },
+      { "label": "Template Packs (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Multi-Language Support", "to": "/products/languages/" }
+    ]
+  },
+  "profileContext": {
+    "crumb": "Officer Profile Context",
+    "eyebrow": "Compliance & Signing",
+    "title": "Officer Profile Context",
+    "lead": "Save your name, rank, badge number, station, and agency details once in Settings. FireForm automatically populates preparer and responder fields on every form—even when you don't mention them in your dictation.",
+    "secondaryCta": "Digital Signing",
+    "previewAria": "Officer Profile auto-fill preview",
+    "winTitle": "Profile → Form Context",
+    "winBadge": "Auto-injected",
+    "rows": [
+      { "label": "Full Name", "value": "Captain Dana Ortiz", "mono": false },
+      { "label": "Position / Rank", "value": "Incident Commander", "mono": false },
+      { "label": "Agency / Unit", "value": "Santa Cruz Fire · Engine 14", "mono": false },
+      { "label": "Badge / ID", "value": "SCFD-4192", "mono": true }
+    ],
+    "footer": "Automatically fills <strong>Prepared By</strong>, <strong>Position/Title</strong>, and <strong>Agency</strong> across all selected PDFs.",
+    "cards": [
+      {
+        "over": "Shorter dictations",
+        "title": "Focus on the incident, not your badge number",
+        "description": "Responders shouldn't have to spell out their agency, unit, and title after every call. Set your profile once and let every form inherit accurate responder metadata."
+      },
+      {
+        "over": "Flexible overrides",
+        "title": "Narrative details always take priority",
+        "description": "If someone else prepared a report or you mention a different unit in your incident narrative, FireForm lets your spoken or typed context override the saved default."
+      }
+    ],
+    "related": [
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" },
+      { "label": "Digital Certificate Signing", "to": "/products/digital-signing/" },
+      { "label": "Multi-Language Support", "to": "/products/languages/" }
+    ]
+  },
+  "serviceAnalyzer": {
+    "crumb": "Service Status Analyzer",
+    "eyebrow": "AI & Infrastructure",
+    "title": "Service Status Analyzer",
+    "lead": "Click the status indicator in FireForm's top bar to inspect every local service—API backend, database, llama.cpp, Whisper, and Ollama—with live port reachability and millisecond latency.",
+    "secondaryCta": "LLM Providers",
+    "previewAria": "Service Status Analyzer console",
+    "winTitle": "Service Diagnostics",
+    "winBadge": "All core services healthy",
+    "rows": [
+      { "name": "Backend API", "endpoint": ":8000", "latency": "4 ms", "pill": "Connected", "ok": true },
+      { "name": "Database", "endpoint": "SQLite / 5432", "latency": "1 ms", "pill": "Connected", "ok": true },
+      { "name": "llama.cpp", "endpoint": ":8080/v1", "latency": "2 ms", "pill": "Connected", "ok": true },
+      { "name": "Whisper ASR", "endpoint": ":9000", "latency": "6 ms", "pill": "Connected", "ok": true },
+      { "name": "Ollama", "endpoint": ":11434", "latency": null, "pill": "Disabled", "ok": false }
+    ],
+    "over": "Built-in observability",
+    "heading": "Diagnose port or model issues in seconds.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Automatic Health Probes",
+        "description": "Checks <code>/health</code>, database query response, local LLM model tags, and Whisper sidecar availability simultaneously."
+      },
+      {
+        "num": "2",
+        "title": "Clear Status Badges",
+        "description": "Distinguishes between Connected, Degraded, Disabled, and Unreachable so disabled optional services never cause false alarms."
+      },
+      {
+        "num": "3",
+        "title": "Custom Port & URL Tester",
+        "description": "Enter any local port number or LAN URL right inside the modal to verify custom OpenAI-compatible endpoints before saving."
+      }
+    ],
+    "related": [
+      { "label": "LLM Providers & Models", "to": "/products/llm-providers/" },
+      { "label": "Voice-to-Text Recognition", "to": "/products/voice-recognition/" },
+      { "label": "Submissions & Analytics", "to": "/products/submissions-analytics/" }
+    ]
+  },
+  "submissionsAnalytics": {
+    "crumb": "Submissions & Analytics",
+    "eyebrow": "Insights & Exports",
+    "title": "Submissions & Analytics",
+    "lead": "Track every completed incident filing, search past submissions by incident name or template, inspect field-level history, and re-export signed PDFs or full ZIP bundles in one click.",
+    "secondaryCta": "See Periodic Reports",
+    "previewAria": "Submissions and Analytics dashboard preview",
+    "winTitle": "Submissions & Analytics",
+    "winBadge": "Local SQLite",
+    "kpis": [
+      { "label": "Submissions", "value": "148" },
+      { "label": "Signed PDFs", "value": "139" },
+      { "label": "Templates", "value": "11" },
+      { "label": "Avg Fill", "value": "32s" }
+    ],
+    "rows": [
+      { "name": "Empire Grade Fire", "template": " · ICS 201", "pill": "Signed · PDF", "ok": true },
+      { "name": "Highway 9 MVA", "template": " · NFIRS-1", "pill": "Exported · ZIP", "ok": false },
+      { "name": "Bonny Doon Brush", "template": " · ICS 202", "pill": "Signed · PDF", "ok": true }
+    ],
+    "cards": [
+      {
+        "over": "Auditability",
+        "title": "Every narrative, field value, and output preserved",
+        "description": "Open any historical submission to review the original incident narrative alongside the exact PDF generated at the time, or re-download individual forms without re-running the pipeline."
+      },
+      {
+        "over": "Data ownership",
+        "title": "100% local database with safe purge controls",
+        "description": "Analytics and submission records live in your local desktop SQLite database or station Postgres instance—never in third-party telemetry clouds."
+      }
+    ],
+    "related": [
+      { "label": "Periodic Reports", "to": "/products/periodic-reports/" },
+      { "label": "Digital Certificate Signing", "to": "/products/digital-signing/" },
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" }
+    ]
+  },
+  "templatePacks": {
+    "crumb": "Template Packs (ZIP)",
+    "eyebrow": "Compliance & Signing",
+    "title": "Template Packs (ZIP)",
+    "lead": "Bundle PDF templates and their custom field schemas into a portable .zip archive. Share standardized ICS, NFIRS, or municipal packs across stations—even completely offline.",
+    "secondaryCta": "Open Template Studio",
+    "previewAria": "Template pack ZIP bundle explorer",
+    "winTitle": "ics-wildland-pack-v1.zip",
+    "winBadge": "Portable Bundle",
+    "rows": [
+      { "file": "manifest.json", "meta": "2.1 KB", "highlight": false },
+      { "file": "templates/ICS_201_Briefing.pdf", "meta": "PDF + schema", "highlight": true },
+      { "file": "templates/ICS_202_Objectives.pdf", "meta": "PDF + schema", "highlight": true },
+      { "file": "templates/ICS_209_Status.pdf", "meta": "PDF + schema", "highlight": true },
+      { "file": "templates/NFIRS_1_Basic.pdf", "meta": "PDF + schema", "highlight": true }
+    ],
+    "over": "Station-to-station distribution",
+    "heading": "Configure once, deploy across every apparatus laptop.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Curate & Refine",
+        "description": "Prepare your agency's PDFs and field descriptions in Template Studio until every field maps cleanly."
+      },
+      {
+        "num": "2",
+        "title": "Export as .zip",
+        "description": "Download a single compressed pack containing the original PDFs and their validated metadata schemas."
+      },
+      {
+        "num": "3",
+        "title": "Import Offline",
+        "description": "Drop the .zip into any FireForm Templates Library on air-gapped laptops—no internet or registry required."
+      }
+    ],
+    "related": [
+      { "label": "Template Studio", "to": "/products/template-studio/" },
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" },
+      { "label": "Periodic Reports", "to": "/products/periodic-reports/" }
+    ]
+  },
+  "templateStudio": {
+    "crumb": "Template Studio",
+    "eyebrow": "Intake & Extraction",
+    "title": "Template Studio",
+    "lead": "Upload any fillable agency PDF and inspect every field visually. Rename labels, add extraction hints, group checkboxes, and verify schemas before your team fills a single report.",
+    "secondaryCta": "Explore Template Packs",
+    "previewAria": "Template Studio visual field inspector",
+    "winTitle": "Template Builder · ICS_201.pdf",
+    "winBadge": "42 fields detected",
+    "fields": [
+      { "tag": "text · incident_name", "label": "1. Incident Name" },
+      { "tag": "date_time · initiated_at", "label": "3. Date / Time Initiated" },
+      { "tag": "signature · prepared_sig", "label": "6. Prepared By Signature" }
+    ],
+    "inspectorTitle": "Schema Inspector",
+    "inspectorFormat": "JSON",
+    "inspectorRows": [
+      { "label": "Field ID", "value": "incident_name", "kind": "mono" },
+      { "label": "Type", "value": "Text", "kind": "pill" },
+      { "label": "Required", "value": "Yes", "kind": "plain" },
+      { "label": "Hint", "value": "Official incident title", "kind": "muted" }
+    ],
+    "over": "Built for local forms",
+    "heading": "Customize every agency PDF without writing code.",
+    "bentoOver": "Automatic AcroForm parsing",
+    "bentoTitle": "Instant field discovery from any standard PDF",
+    "bentoDescription": "Drop in ICS, NFIRS, municipal inspection, or regional emergency PDFs. Template Studio reads existing AcroForm widgets, coordinates, and types into an editable schema.",
+    "badges": ["Text", "Checkbox", "Radio Group", "Signature", "Dropdown"],
+    "sideCards": [
+      {
+        "title": "Human-Readable Field Hints",
+        "description": "Give cryptic PDF widget names like <code>txt_14a</code> clear descriptions so extraction stays accurate across teams."
+      },
+      {
+        "title": "One-Click Toggle to AI Form Filler",
+        "description": "Switch seamlessly between Template Builder and AI Form Filler inside Studio & Workspace to test changes immediately."
+      }
+    ],
+    "related": [
+      { "label": "Template Packs (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" },
+      { "label": "Digital Certificate Signing", "to": "/products/digital-signing/" }
+    ]
+  },
+  "voiceRecognition": {
+    "crumb": "Voice-to-Text Recognition",
+    "eyebrow": "Intake & Extraction",
+    "title": "Voice-to-Text Recognition",
+    "lead": "Dictate incident notes straight into FireForm or drop in recorded radio audio. Local Whisper transcription converts speech into clean editable text on your device without sending audio to external clouds.",
+    "secondaryCta": "See Form Filling",
+    "badges": [".wav", ".mp3", ".m4a", ".ogg", ".webm", "Local Whisper Sidecar"],
+    "previewAria": "Live dictation preview",
+    "winTitle": "Whisper Local · Stream",
+    "winBadge": "Recording · EN",
+    "transcript": "“Engine 14 dispatched 14:05 on December 12 to a vegetation fire off Empire Grade Road near Bonny Doon. Incident name Empire Grade Fire, CA-CZU-004512. Captain Dana Ortiz assumed command...”",
+    "privacyLeft": "Audio processed 100% locally",
+    "privacyRight": "0 bytes sent externally",
+    "shotAlt": "FireForm Studio showing Dictate button inside the Incident Narrative panel alongside ICS 201",
+    "shotCaption": "Studio & Workspace · Dictate directly beside your PDF",
+    "shotTag": "ICS 201",
+    "over": "Two intake modes",
+    "heading": "Speak live or transcribe field recordings.",
+    "description": "Whether you are dictating immediately after returning to the station or importing a post-incident voice memo, Whisper feeds directly into the Incident Narrative editor so you can verify every word before filling.",
+    "items": [
+      "<strong>Real-time streaming:</strong> Words appear as you speak with live microphone feedback.",
+      "<strong>Multilingual recognition:</strong> Understands English, Spanish, and Catalan without switching tools.",
+      "<strong>Station-ready privacy:</strong> Runs via the bundled desktop Whisper sidecar or local Docker service."
+    ],
+    "related": [
+      { "label": "Automated Form Filling", "to": "/products/form-filling/" },
+      { "label": "Multi-Language Support", "to": "/products/languages/" },
+      { "label": "Service Status Analyzer", "to": "/products/service-analyzer/" }
+    ]
+  }
+}
