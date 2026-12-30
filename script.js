@@ -26,6 +26,51 @@ document.addEventListener("keydown", (event) => {
 document.addEventListener("focusin", (event) => {
   if (!event.target.closest("header")) showMenu(false);
 });
+
+const productsDropdown = document.querySelector(".nav-dropdown");
+const productsToggle = document.querySelector("#products-toggle");
+const productsMenu = document.querySelector("#products-menu");
+if (productsDropdown && productsToggle && productsMenu) {
+  let closeTimer = null;
+  const setProductsOpen = (open) => {
+    clearTimeout(closeTimer);
+    productsToggle.setAttribute("aria-expanded", String(open));
+    productsMenu.hidden = !open;
+  };
+  const scheduleClose = () => {
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(() => setProductsOpen(false), 140);
+  };
+
+  productsDropdown.addEventListener("mouseenter", () => {
+    if (window.innerWidth > 900) setProductsOpen(true);
+  });
+  productsDropdown.addEventListener("mouseleave", () => {
+    if (window.innerWidth > 900) scheduleClose();
+  });
+  productsMenu.addEventListener("mouseenter", () => {
+    if (window.innerWidth > 900) clearTimeout(closeTimer);
+  });
+  productsMenu.addEventListener("mouseleave", () => {
+    if (window.innerWidth > 900) scheduleClose();
+  });
+
+  productsToggle.addEventListener("click", (event) => {
+    event.stopPropagation();
+    setProductsOpen(productsMenu.hidden);
+  });
+  document.addEventListener("click", (event) => {
+    if (!productsMenu.hidden && !event.target.closest(".nav-dropdown")) {
+      setProductsOpen(false);
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !productsMenu.hidden) {
+      setProductsOpen(false);
+      productsToggle.focus();
+    }
+  });
+}
 document.documentElement.classList.add("js");
 
 const lightbox = document.querySelector("#lightbox");
@@ -230,3 +275,18 @@ function setupDemo(hero, modal) {
   new ResizeObserver(measure).observe(paper);
   document.fonts.ready.then(measure);
 }
+
+// Product subpage interactive tab & preview switchers
+document.querySelectorAll("[data-tab-group]").forEach((group) => {
+  const tabs = group.querySelectorAll("[role='tab'][data-tab-target]");
+  const panels = group.querySelectorAll("[data-tab-panel]");
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.dataset.tabTarget;
+      tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+      panels.forEach((p) => {
+        p.hidden = p.dataset.tabPanel !== target;
+      });
+    });
+  });
+});
