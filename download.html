@@ -323,6 +323,9 @@
           Free and open source. No account and no subscription. FireForm runs on your computer with a
           local AI model by default.
         </p>
+        <div style="margin-top:20px;display:flex;justify-content:center;">
+          <a href="#tutorial" class="btn gold">Installation Tutorial ↓</a>
+        </div>
       </div>
     </section>
 
@@ -399,71 +402,97 @@
           <a href="https://github.com/fireform-core/fireform-frontend/releases/tag/v1.1.3" target="_blank"
             rel="noopener noreferrer">Release notes and all files on GitHub</a>
         </div>
+        <div style="margin-top:18px;display:flex;justify-content:center;">
+          <a href="#tutorial" class="btn gold">Installation Tutorial ↓</a>
+        </div>
       </div>
     </section>
 
     <section class="download-details-section">
       <div class="wrap">
-        <div class="setup-card" style="margin-top:0;margin-bottom:44px;">
-          <div class="setup-card-head">
-            <h2>First-time setup</h2>
-            <span>6 steps from download to your first filled PDF</span>
+        <div class="setup-flow" id="tutorial">
+          <div class="setup-flow-head">
+            <span class="over">Step-by-step tutorial</span>
+            <h2>Installation &amp; first-launch tutorial.</h2>
+            <p>Follow these 6 steps to install FireForm, set up your local AI model, and fill your first incident PDF.</p>
           </div>
 
-          <div class="setup-timeline">
-            <div class="setup-step">
-              <span class="setup-step-num">1</span>
-              <h3>Download</h3>
-              <p>Grab the installer above for macOS (<code>.dmg</code>), Windows (<code>.exe</code>), or Linux (<code>.AppImage</code>).</p>
+          <div class="setup-rail" data-scroll-steps>
+            <div class="setup-row is-visible">
+              <div class="setup-num" aria-hidden="true">01</div>
+              <div class="setup-copy">
+                <h3>Download the installer</h3>
+                <p>Choose the build for your computer above: macOS Apple Silicon (<code>.dmg</code>), Windows 64-bit (<code>.exe</code>), or Linux (<code>.AppImage</code>).</p>
+              </div>
             </div>
-            <div class="setup-step">
-              <span class="setup-step-num">2</span>
-              <h3>Install</h3>
-              <p>Drag to Applications, run the Windows setup, or make the Linux AppImage executable.</p>
+
+            <div class="setup-row">
+              <div class="setup-num" aria-hidden="true">02</div>
+              <div class="setup-copy">
+                <h3>Install FireForm</h3>
+                <p>Drag FireForm into Applications on macOS, run the Windows setup wizard, or make the Linux AppImage executable.</p>
+              </div>
             </div>
-            <div class="setup-step">
-              <span class="setup-step-num">3</span>
-              <h3>Wait for <code>llama.cpp</code></h3>
-              <p>FireForm initializes its bundled <code>llama.cpp</code> runtime and Whisper sidecar automatically.</p>
+
+            <div class="setup-row">
+              <div class="setup-num" aria-hidden="true">03</div>
+              <div class="setup-copy">
+                <h3>Wait for <code>llama.cpp</code> to initialize</h3>
+                <p>On launch, FireForm automatically prepares its bundled <code>llama.cpp</code> inference runtime and Whisper speech-to-text sidecar in the background.</p>
+              </div>
             </div>
-            <div class="setup-step highlight">
-              <span class="setup-step-num">4</span>
-              <h3>Choose model</h3>
-              <p>A startup popup asks you to pull a model, load a <code>.gguf</code> file, or add an API key. We recommend starting the default download.</p>
+
+            <div class="setup-row">
+              <div class="setup-num" aria-hidden="true">04</div>
+              <div class="setup-copy">
+                <h3>Choose your model in the startup popup</h3>
+                <p>A setup prompt asks how you want to run AI: pull a local model (recommended: start the default <code>Qwen2.5-1.5B-Instruct</code> download), load an existing <code>.gguf</code> file, or connect an API key.</p>
+              </div>
             </div>
-            <div class="setup-step">
-              <span class="setup-step-num">5</span>
-              <h3>Check analyzer</h3>
-              <p>Open the <strong>Service Status Analyzer</strong> in the top bar to verify services are connected and your model is selected.</p>
+
+            <div class="setup-row">
+              <div class="setup-num" aria-hidden="true">05</div>
+              <div class="setup-copy">
+                <h3>Verify in the Service Status Analyzer</h3>
+                <p>Click the status indicator in the top bar to confirm core services show <strong>Connected</strong> and your chosen model is active.</p>
+              </div>
             </div>
-            <div class="setup-step highlight">
-              <span class="setup-step-num">6</span>
-              <h3>Record &amp; fill</h3>
-              <p>Start recording or typing in the main tab, then generate your filled PDFs.</p>
+
+            <div class="setup-row">
+              <div class="setup-num" aria-hidden="true">06</div>
+              <div class="setup-copy">
+                <h3>Start recording and fill your forms</h3>
+                <p>Open Studio &amp; Workspace, dictate or type your incident narrative, and generate filled PDFs across every selected template.</p>
+              </div>
             </div>
           </div>
 
-          <div class="setup-os-notes">
-            <div class="setup-os-note">
-              <strong>macOS</strong>
-              Open <code>FireForm-1.1.3-arm64.dmg</code> and drag to <code>Applications</code>. Unsigned build: right-click → <strong>Open</strong> on first launch.
+          <div class="setup-os-strip">
+            <div class="setup-os-item">
+              <div class="setup-os-head">
+                <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+                <strong>macOS note</strong>
+              </div>
+              Unsigned build: right-click FireForm in <code>Applications</code> and choose <strong>Open</strong> on first launch.
             </div>
-            <div class="setup-os-note">
-              <strong>Windows</strong>
-              Run <code>FireForm-Setup-1.1.3.exe</code>. If SmartScreen appears, click <strong>More info</strong> → <strong>Run anyway</strong>.
+            <div class="setup-os-item">
+              <div class="setup-os-head">
+                <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></svg>
+                <strong>Windows note</strong>
+              </div>
+              If SmartScreen appears on <code>FireForm-Setup-1.1.3.exe</code>, click <strong>More info</strong> → <strong>Run anyway</strong>.
             </div>
-            <div class="setup-os-note">
-              <strong>Linux</strong>
-              Make executable and launch: <code>chmod +x FireForm-1.1.3.AppImage &amp;&amp; ./FireForm-1.1.3.AppImage</code>
+            <div class="setup-os-item">
+              <div class="setup-os-head">
+                <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                <strong>Linux note</strong>
+              </div>
+              Make the AppImage executable and run:
+              <code>chmod +x FireForm-1.1.3.AppImage &amp;&amp; ./FireForm-1.1.3.AppImage</code>
             </div>
           </div>
-
-          <p style="margin:18px 0 0;font-size:13.5px;color:var(--muted);">
-            Something not working? Ask on
-            <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer">Discord</a>
-            or open an issue on
-            <a href="https://github.com/fireform-core/fireform-frontend/issues" target="_blank"
-              rel="noopener noreferrer">GitHub</a>.
+          <p class="setup-os-help">
+            Need help with installation? Ask on <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer">Discord</a> or open an issue on <a href="https://github.com/fireform-core/fireform-frontend/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.
           </p>
         </div>
       </div>

@@ -343,3 +343,17 @@ if (contactForm) {
     }
   });
 }
+
+// Scroll reveal for First-time setup steps
+const scrollSteps = document.querySelectorAll("[data-scroll-steps] .setup-row");
+if (scrollSteps.length && "IntersectionObserver" in window) {
+  const stepObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      });
+    },
+    { rootMargin: "-12% 0px -12% 0px", threshold: 0.2 },
+  );
+  scrollSteps.forEach((row) => stepObserver.observe(row));
+}
