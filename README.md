@@ -13,7 +13,7 @@ This repository contains the website built with **Vite + React + TypeScript** (a
 - **Vite** (`base: '/'` for custom domain `thefireform.org`)
 - **React 19** + **TypeScript**
 - **React Router** (`BrowserRouter` with all 22 routes)
-- **i18next / react-i18next** (`src/i18n/`, English default & `fallbackLng: 'en'`, ready for `es`/`ca` in #891)
+- **i18next / react-i18next** (`src/i18n/`, `en` default & `fallbackLng: 'en'`, with `es` and `ca` translations)
 - **Vitest + React Testing Library**
 - Post-build prerender script (`scripts/prerender.mjs`) emitting `dist/<route>/index.html` with route-specific SEO tags and `dist/404.html`
 
@@ -28,7 +28,7 @@ This repository contains the website built with **Vite + React + TypeScript** (a
 | `src/styles.css` | Shared stylesheet preserved from the static site |
 | `src/data/route-meta.json` | Source-of-truth SEO metadata (`title`, meta, canonical, Open Graph, Twitter, JSON-LD) for all 22 routes |
 | `src/data/routes.ts` | Route list and metadata helpers |
-| `src/i18n/` | `i18next` configuration and `locales/en.json` |
+| `src/i18n/` | `i18next` configuration and `locales/{en,es,ca}/*.json` namespaces |
 | `src/components/` | `Layout`, `Navbar`, `Footer`, `SeoHead`, `HeroDemo`, `StudioWalkthrough`, `ContactSection`, `Icons` |
 | `src/pages/` | Page components for all 22 routes (`HomePage`, `DownloadPage`, `DpgPage`, `PrivacyPage`, `TermsPage`, `About*`, `products/*`) plus `NotFoundPage` |
 | `scripts/prerender.mjs` | Emits `dist/<route>/index.html` for all 22 routes and copies `dist/index.html` to `dist/404.html` |
@@ -66,6 +66,32 @@ npm run build
 # Preview production build locally
 npm run preview
 ```
+
+---
+
+## Translations (i18n)
+
+The site supports English (`en`, default and fallback), Spanish (`es`), and Catalan (`ca`). Translations live under `src/i18n/locales/<lang>/<namespace>.json` with 8 namespaces: `translation`, `download`, `dpg`, `privacy`, `terms`, `about`, `products`, and `seo`.
+
+### Updating existing copy
+
+1. Edit the corresponding JSON file(s) in `src/i18n/locales/en/` first when changing English source text, then update `es` and `ca` to match.
+2. Preserve all key names, array lengths, `{{placeholder}}` interpolation tokens, and inline tags (e.g. `<0>...</0>`).
+3. Keep contact form `<option value>` identifiers and `mailto:` subject/body in English; only the visible labels are translated.
+4. Run `npm test` — `src/i18n.test.tsx` verifies key, array length, placeholder, and tag parity across `en`, `es`, and `ca`.
+
+### Adding a new language
+
+1. Copy `src/i18n/locales/en/` to `src/i18n/locales/<code>/` and translate each namespace JSON file.
+2. Import and register the new namespace bundles in `src/i18n/index.ts`, and add `<code>` to `SUPPORTED_LANGUAGES`.
+3. Add the language option (native name and compact `<code>` label for narrower desktop widths) in `src/components/LanguageSwitcher.tsx`.
+4. Extend the parity loop in `src/i18n.test.tsx` to include `<code>` and run `npm test && npm run build`.
+
+### How the `en` fallback works
+
+- `fallbackLng` is set to `'en'` in `src/i18n/index.ts`. If any key is missing in `es` or `ca`, `i18next` automatically renders the English value for that key.
+- The selected language is persisted in `localStorage` under `fireform-lang` and synced to `<html lang>`. Missing, unreadable, or unsupported stored values fall back to `'en'`.
+- Prerendered static HTML files in `dist/` remain in English for crawlers; after hydration, `SeoHead` applies localized `<title>`, `<meta>`, Open Graph, and Twitter tags from the `seo` namespace while leaving `canonical` and `og:url` unchanged.
 
 ---
 
