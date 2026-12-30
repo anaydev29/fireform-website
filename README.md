@@ -4,7 +4,7 @@
 
 The public website for **FireForm**, a recognized Digital Public Good and 1st place winner of the Reboot the Earth hackathon, hosted by the United Nations and UC Santa Cruz. Salesforce provided project mentorship.
 
-This repository contains the website built with **Vite + React + TypeScript** (currently migrating from static HTML — **Phase 1**: scaffold, shared layout, i18n wiring, and Home `/` are complete; remaining 21 routes render placeholders pending subsequent phases). For the app, see the [backend](https://github.com/fireform-core/fireform-backend) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
+This repository contains the website built with **Vite + React + TypeScript** (all 22 routes migrated from static HTML). For the app, see the [backend](https://github.com/fireform-core/fireform-backend) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
 
 ---
 
@@ -30,7 +30,7 @@ This repository contains the website built with **Vite + React + TypeScript** (c
 | `src/data/routes.ts` | Route list and metadata helpers |
 | `src/i18n/` | `i18next` configuration and `locales/en.json` |
 | `src/components/` | `Layout`, `Navbar`, `Footer`, `SeoHead`, `HeroDemo`, `StudioWalkthrough`, `ContactSection`, `Icons` |
-| `src/pages/` | `HomePage` (ported) and `PlaceholderPage` (temporary for unported routes) |
+| `src/pages/` | Page components for all 22 routes (`HomePage`, `DownloadPage`, `DpgPage`, `PrivacyPage`, `TermsPage`, `About*`, `products/*`) plus `NotFoundPage` |
 | `scripts/prerender.mjs` | Emits `dist/<route>/index.html` for all 22 routes and copies `dist/index.html` to `dist/404.html` |
 | `.github/workflows/deploy.yml` | GitHub Pages workflow (runs only on push to `main`) |
 

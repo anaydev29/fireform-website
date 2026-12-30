@@ -10,7 +10,7 @@ import { AboutTeamPage } from './pages/AboutTeamPage';
 import { DownloadPage } from './pages/DownloadPage';
 import { DpgPage } from './pages/DpgPage';
 import { HomePage } from './pages/HomePage';
-import { PlaceholderPage } from './pages/PlaceholderPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { DigitalSigningPage } from './pages/products/DigitalSigningPage';
 import { FormFillingPage } from './pages/products/FormFillingPage';
@@ -73,7 +73,7 @@ export function AppRoutes() {
             element={<IndexHtmlRedirect to={`${route}/`} />}
           />
         ))}
-        <Route path="*" element={<PlaceholderPage notFound />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Layout>
   );

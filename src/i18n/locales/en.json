@@ -403,12 +403,10 @@
       "emailLineTopic": "Topic: {{topic}}"
     }
   },
-  "placeholder": {
-    "badge": "Migration in progress · Phase 1",
-    "description": "This route is registered and its SEO metadata is preserved. Full page content will be ported in the next migration phase.",
-    "notFoundBadge": "404 · Page not found",
-    "notFoundTitle": "Page not found",
-    "notFoundDescription": "We couldn’t find the page you requested. Return to the FireForm homepage to explore the platform.",
+  "notFound": {
+    "badge": "404 · Page not found",
+    "title": "Page not found",
+    "description": "We couldn’t find the page you requested. Return to the FireForm homepage to explore the platform.",
     "backHome": "Back to home",
     "viewAllProducts": "Explore Products"
   }
