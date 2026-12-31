@@ -1,0 +1,239 @@
+{
+  "breadcrumb": {
+    "home": "Início",
+    "about": "Sobre"
+  },
+  "hub": {
+    "eyebrow": "Bem Público Digital · Licença MIT",
+    "title": "Sobre o FireForm",
+    "lead": "Criado para devolver tempo aos bombeiros e socorristas após cada ocorrência. O FireForm é um projeto de código aberto e local por padrão, reconhecido pela Digital Public Goods Alliance.",
+    "ctaTeam": "Conheça a Equipe",
+    "ctaContact": "Fale conosco",
+    "summaryAria": "Seções de Sobre",
+    "summaryHeading": "Explore a seção Sobre",
+    "summaryItems": {
+      "team": "<teamLink>Equipe e Fundadores</teamLink> — Fundadores, mantenedores e colaboradores",
+      "news": "<newsLink>Notícias e Imprensa</newsLink> — Atualizações da UC Davis, UCSC e LinkedIn",
+      "contribute": "<contributeLink>Como Contribuir</contributeLink> — Discord, GSoC e repositórios",
+      "legal": "<privacyLink>Privacidade</privacyLink>, <termsLink>Termos</termsLink> e <dpgLink>DPG</dpgLink>"
+    },
+    "dirOver": "Diretório",
+    "dirHeading": "Tudo o que existe por trás do FireForm.",
+    "cards": [
+      {
+        "cat": "Organização",
+        "title": "Equipe e Fundadores",
+        "description": "Conheça os 5 fundadores do Reboot the Earth, os mantenedores principais e os colaboradores de código aberto.",
+        "link": "Abrir página →",
+        "to": "/about/team/"
+      },
+      {
+        "cat": "Mídia e Atualizações",
+        "title": "Notícias e Imprensa",
+        "description": "Leia os artigos da UC Davis e UC Santa Cruz, citações, o registro na DPGA e publicações do LinkedIn.",
+        "link": "Abrir página →",
+        "to": "/about/news/"
+      },
+      {
+        "cat": "Pesquisa",
+        "title": "Publicações e Artigos",
+        "description": "Leia nosso artigo de benchmark de preenchimento de formulários de emergência com LLM local no Zenodo e citações de software.",
+        "link": "Abrir página →",
+        "to": "/about/publications/"
+      },
+      {
+        "cat": "Código Aberto",
+        "title": "Como Contribuir",
+        "description": "Participe da nossa reunião semanal no Discord, explore os repositórios ou escolha uma good first issue.",
+        "link": "Abrir página →",
+        "to": "/about/contribute/"
+      },
+      {
+        "cat": "Reconhecimento",
+        "title": "Registro DPGA",
+        "description": "Veja a listagem oficial do FireForm no registro da Digital Public Goods Alliance.",
+        "link": "Ver na DPGA →",
+        "href": "https://www.digitalpublicgoods.net/r/fireform"
+      },
+      {
+        "cat": "Jurídico",
+        "title": "Política de Privacidade",
+        "description": "Tratamento de dados local por padrão, zero telemetria e controles explícitos para uso opcional da nuvem.",
+        "link": "Ler política →",
+        "to": "/privacy/"
+      },
+      {
+        "cat": "Jurídico",
+        "title": "Termos e Licença MIT",
+        "description": "Termos da licença MIT de código aberto e responsabilidades de revisão pelos socorristas.",
+        "link": "Ler termos →",
+        "to": "/terms/"
+      }
+    ]
+  },
+  "contribute": {
+    "crumb": "Como Contribuir",
+    "eyebrow": "Comunidade e Código Aberto",
+    "title": "Construa com a comunidade FireForm.",
+    "lead": "Recebemos de braços abertos bombeiros que compartilham modelos de formulários reais, engenheiros que trabalham com Python, Electron ou ferramentas de PDF, e colaboradores do Google Summer of Code.",
+    "ctaDiscord": "Entrar no Discord",
+    "ctaGuide": "Guia de Contribuição",
+    "winTitle": "Repositórios · github.com/fireform-core",
+    "winBadge": "MIT",
+    "repos": [
+      {
+        "name": "fireform-backend",
+        "desc": " · FastAPI, extração e assinatura",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-backend"
+      },
+      {
+        "name": "fireform-frontend",
+        "desc": " · Aplicativo desktop em Electron e React",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-frontend"
+      },
+      {
+        "name": "fireform-assets",
+        "desc": " · Ícones de marca, logos e tokens",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-assets"
+      },
+      {
+        "name": "Issues abertas",
+        "desc": " · Good first issues e trilha GSoC",
+        "action": "Explorar →",
+        "href": "https://github.com/fireform-core/fireform-backend/issues"
+      }
+    ],
+    "stepsOver": "Formas de ajudar",
+    "stepsHeading": "Três maneiras de começar.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Compartilhe formulários de incidente",
+        "description": "Envie PDFs em branco usados pelo seu departamento para que possamos testar a precisão da extração e expandir os pacotes de modelos da comunidade."
+      },
+      {
+        "num": "2",
+        "title": "Escolha uma issue aberta",
+        "description": "Explore as issues em <code>fireform-backend</code> ou <code>fireform-frontend</code> e abra um PR para <code>development</code>."
+      },
+      {
+        "num": "3",
+        "title": "Reunião semanal da comunidade",
+        "description": "Entre no nosso Discord para participar da reunião semanal, tirar dúvidas de configuração e coordenar tarefas do GSoC ou novos recursos."
+      }
+    ]
+  },
+  "news": {
+    "crumb": "Notícias e Imprensa",
+    "eyebrow": "Notícias e Imprensa",
+    "title": "Matérias em destaque, citações e novidades da comunidade.",
+    "lead": "Cobertura da UC Davis, UC Santa Cruz, da série Reboot the Earth das Nações Unidas e da Digital Public Goods Alliance.",
+    "quote": "“Faça algo alcançável e com um público-alvo específico. Quando você resolve uma necessidade real, mesmo que pareça pequena, pode gerar um grande impacto.”",
+    "quoteMeta": "<strong>Marc Vergés</strong>, cocriador do FireForm — falando no AMA do UN Reboot the Earth na UC Davis (8 de dez. de 2026)",
+    "quoteStoryLink": "Matéria da UC Davis Library →",
+    "quoteReelLink": "Vídeo do hackathon →",
+    "cards": [
+      {
+        "cat": "UC Davis OSPO & DataLab · dez. 2026",
+        "title": "Reboot the Earth chega à UC Davis",
+        "description": "O FireForm se uniu ao Escritório de Tecnologia da Informação e Comunicação da ONU e ao UC Davis OSPO/DataLab para orientar 67 estudantes na criação de ferramentas de código aberto para incêndios e agricultura.",
+        "link": "Ler matéria da UC Davis →",
+        "href": "https://library.ucdavis.edu/news/students-design-software-to-tackle-climate-change-at-uc-davis-library/"
+      },
+      {
+        "cat": "UC Santa Cruz News · nov. 2025",
+        "title": "Primeiro lugar no Reboot the Earth",
+        "description": "Como o FireForm venceu em primeiro lugar o hackathon da ONU e da UC Santa Cruz ao transformar relatos falados por socorristas em PDFs de emergência preenchidos.",
+        "link": "Ler artigo da UCSC →",
+        "href": "https://news.ucsc.edu/2025/11/ai-solutions-wildfire-mitigation-reboot-the-earth-hackathon/"
+      },
+      {
+        "cat": "Digital Public Goods Alliance",
+        "title": "Listagem oficial no registro da DPGA",
+        "description": "Verificado como um Bem Público Digital de código aberto que impulsiona a resposta a emergências e padrões abertos sem dependência de fornecedor.",
+        "link": "Ver registro na DPGA →",
+        "href": "https://www.digitalpublicgoods.net/r/fireform"
+      }
+    ],
+    "embedsOver": "Atualizações da comunidade",
+    "embedsHeading": "Publicações em destaque no LinkedIn.",
+    "embedsAria": "Publicações em destaque no LinkedIn",
+    "embedTitle": "Publicação incorporada"
+  },
+  "publications": {
+    "crumb": "Publicações e Artigos",
+    "eyebrow": "Pesquisa e Ciência Aberta",
+    "title": "Publicações e Artigos",
+    "lead": "Pesquisas de acesso aberto, benchmarks e citações de software que documentam como o FireForm executa extração offline com LLM no hardware local dos socorristas.",
+    "ctaZenodo": "Ver no Zenodo",
+    "ctaPdf": "Ler PDF no GitHub",
+    "summaryAria": "Destaques do benchmark",
+    "summaryHeading": "Destaques do artigo",
+    "summaryItems": [
+      "<strong>5 arquiteturas de pipeline</strong> avaliadas em formulários do Sistema de Comando de Incidentes (ICS)",
+      "<strong>99,5% de fidelidade factual dos dados</strong> com geração guiada em passagem única",
+      "<strong>15,4 s de latência por formulário</strong> em hardware local, sem dependências da nuvem"
+    ],
+    "paperOver": "Artigo de Pesquisa · Registro Zenodo 25206857",
+    "paperTitle": "Benchmarking Local LLM Extraction Pipelines for Automated Emergency Form Filling: From Monolithic Schemas to Single-Pass Guided Generation",
+    "paperAuthorsLabel": "Autores:",
+    "paperAuthors": " Marc Vergés Santiago (University of Barcelona), Vincent Harkins (UC Santa Cruz), Abhishek Kumar, Chetan R",
+    "paperAbstract": "Apresenta a arquitetura offline-first de extração com LLM do FireForm, avaliando 5 arquiteturas de pipeline em formulários do Sistema de Comando de Incidentes (ICS), alcançando 99,5% de fidelidade factual dos dados e 15,4 s de latência por formulário em hardware local, sem dependências da nuvem nem exposição de dados pessoais (PII).",
+    "paperZenodoCta": "Registro no Zenodo →",
+    "paperPdfCta": "Baixar PDF →",
+    "citationWinTitle": "CITATION.cff · Citação do Software",
+    "citationBadge": "MIT",
+    "relatedOver": "Relacionados",
+    "relatedHeading": "Continue explorando",
+    "related": [
+      { "label": "Notícias e Imprensa", "to": "/about/news/" },
+      { "label": "Equipe e Fundadores", "to": "/about/team/" },
+      { "label": "GSoC ’26 com o UN OICT", "to": "/#gsoc" }
+    ]
+  },
+  "team": {
+    "crumb": "Equipe e Fundadores",
+    "eyebrow": "Organização",
+    "title": "Quem constrói o FireForm?",
+    "lead": "O FireForm conquistou o primeiro lugar no <rebootLink>Reboot the Earth</rebootLink>, organizado pelas Nações Unidas e pela UC Santa Cruz com mentoria da Salesforce. Hoje, é mantido por seus fundadores e colaboradores de código aberto em todo o mundo.",
+    "ctaContribute": "Participar como colaborador",
+    "ctaNews": "Ler Notícias e Imprensa",
+    "summaryAria": "Resumo da equipe",
+    "summaryHeading": "Gestão do projeto",
+    "summaryItems": [
+      "<strong>5 Fundadores Originais:</strong> Marc Vergés, Vincent Harkins, Juan Álvarez Sánchez, Manuel Carriedo Garrido e Jan Sans",
+      "<strong>5 Mantenedores:</strong> Marc Vergés, Vincent Harkins, Ali Usman, Chetan R e Abhishek Kumar",
+      "<strong>Colaboradores Abertos:</strong> Voluntários e colaboradores do Google Summer of Code"
+    ],
+    "marc": {
+      "alt": "Marc Vergés, cofundador do FireForm",
+      "name": "Marc Vergés",
+      "role": "Cofundador · Aplicativo desktop e pipeline de IA",
+      "link": "LinkedIn"
+    },
+    "vincent": {
+      "alt": "Vincent Harkins, cofundador do FireForm",
+      "name": "Vincent Harkins",
+      "role": "Cofundador · Benchmarks e mapeamento de campos",
+      "link": "LinkedIn"
+    },
+    "maintainers": {
+      "name": "Mantenedores",
+      "role": "Marc Vergés, Vincent Harkins, Chetan R, Abhishek Kumar e Ali Usman"
+    },
+    "contributors": {
+      "name": "Colaboradores",
+      "role": "Voluntários e colaboradores do Google Summer of Code"
+    },
+    "relatedOver": "Explore a seção Sobre",
+    "relatedHeading": "Mais sobre o FireForm",
+    "related": [
+      { "label": "Notícias e Imprensa", "to": "/about/news/" },
+      { "label": "Como Contribuir", "to": "/about/contribute/" },
+      { "label": "Bem Público Digital", "to": "/dpg/" }
+    ]
+  }
+}

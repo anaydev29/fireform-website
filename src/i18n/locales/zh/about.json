@@ -1,0 +1,239 @@
+{
+  "breadcrumb": {
+    "home": "首页",
+    "about": "关于"
+  },
+  "hub": {
+    "eyebrow": "数字公共产品 · MIT 许可证",
+    "title": "关于 FireForm",
+    "lead": "致力于帮助消防员和应急响应人员在出警后节省文书时间。FireForm 是一个经数字公共产品联盟（DPGA）认证的开源、本地优先项目。",
+    "ctaTeam": "认识团队",
+    "ctaContact": "联系我们",
+    "summaryAria": "“关于”栏目导航",
+    "summaryHeading": "探索“关于”",
+    "summaryItems": {
+      "team": "<teamLink>团队与创始人</teamLink> — 创始人、维护者与贡献者",
+      "news": "<newsLink>新闻与媒体</newsLink> — UC Davis、UCSC 与 LinkedIn 动态",
+      "contribute": "<contributeLink>如何贡献</contributeLink> — Discord、GSoC 与代码仓库",
+      "legal": "<privacyLink>隐私</privacyLink>、<termsLink>条款</termsLink>与 <dpgLink>DPG</dpgLink>"
+    },
+    "dirOver": "目录",
+    "dirHeading": "了解 FireForm 的方方面面。",
+    "cards": [
+      {
+        "cat": "组织",
+        "title": "团队与创始人",
+        "description": "认识 5 位 Reboot the Earth 创始人、核心维护者与开源贡献者。",
+        "link": "打开页面 →",
+        "to": "/about/team/"
+      },
+      {
+        "cat": "媒体与动态",
+        "title": "新闻与媒体",
+        "description": "阅读 UC Davis 与 UC Santa Cruz 报道、精彩引言、DPGA 名录及 LinkedIn 帖子。",
+        "link": "打开页面 →",
+        "to": "/about/news/"
+      },
+      {
+        "cat": "研究",
+        "title": "论文与文章",
+        "description": "阅读我们在 Zenodo 上发布的本地 LLM 应急表单填写基准测试论文及软件引用信息。",
+        "link": "打开页面 →",
+        "to": "/about/publications/"
+      },
+      {
+        "cat": "开源",
+        "title": "如何贡献",
+        "description": "加入每周 Discord 例会、浏览代码仓库，或认领适合新手的 Issue。",
+        "link": "打开页面 →",
+        "to": "/about/contribute/"
+      },
+      {
+        "cat": "荣誉认证",
+        "title": "DPGA 注册库",
+        "description": "查看 FireForm 在数字公共产品联盟注册库中的官方页面。",
+        "link": "查看 DPGA →",
+        "href": "https://www.digitalpublicgoods.net/r/fireform"
+      },
+      {
+        "cat": "法律",
+        "title": "隐私政策",
+        "description": "本地优先数据处理、零遥测以及显式的云端授权控制。",
+        "link": "阅读政策 →",
+        "to": "/privacy/"
+      },
+      {
+        "cat": "法律",
+        "title": "条款与 MIT 许可证",
+        "description": "开源 MIT 许可证条款及应急人员的复核责任说明。",
+        "link": "阅读条款 →",
+        "to": "/terms/"
+      }
+    ]
+  },
+  "contribute": {
+    "crumb": "如何贡献",
+    "eyebrow": "社区与开源",
+    "title": "与 FireForm 社区共同构建。",
+    "lead": "我们欢迎消防员分享实际工作中的表单模板，欢迎工程师参与 Python、Electron 或 PDF 工具开发，也欢迎 Google Summer of Code 贡献者加入。",
+    "ctaDiscord": "加入 Discord",
+    "ctaGuide": "贡献指南",
+    "winTitle": "代码仓库 · github.com/fireform-core",
+    "winBadge": "MIT",
+    "repos": [
+      {
+        "name": "fireform-backend",
+        "desc": " · FastAPI、信息提取与数字签名",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-backend"
+      },
+      {
+        "name": "fireform-frontend",
+        "desc": " · Electron 与 React 桌面应用",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-frontend"
+      },
+      {
+        "name": "fireform-assets",
+        "desc": " · 品牌图标、徽标与设计令牌",
+        "action": "GitHub →",
+        "href": "https://github.com/fireform-core/fireform-assets"
+      },
+      {
+        "name": "开放 Issue",
+        "desc": " · 适合新手的 Issue 与 GSoC 方向",
+        "action": "浏览 →",
+        "href": "https://github.com/fireform-core/fireform-backend/issues"
+      }
+    ],
+    "stepsOver": "参与方式",
+    "stepsHeading": "三种轻松上手的方式。",
+    "steps": [
+      {
+        "num": "1",
+        "title": "分享事件表单",
+        "description": "将您所在部门使用的空白 PDF 发送给我们，以便我们测试提取准确率并扩充社区模板包。"
+      },
+      {
+        "num": "2",
+        "title": "认领开放 Issue",
+        "description": "浏览 <code>fireform-backend</code> 或 <code>fireform-frontend</code> 的 Issue，并向 <code>development</code> 分支提交 PR。"
+      },
+      {
+        "num": "3",
+        "title": "参加每周社区例会",
+        "description": "加入我们的 Discord 参加每周社区会议，咨询环境配置问题，或协作推进 GSoC 与新功能开发。"
+      }
+    ]
+  },
+  "news": {
+    "crumb": "新闻与媒体",
+    "eyebrow": "新闻与媒体",
+    "title": "精选报道、观点引言与社区动态。",
+    "lead": "来自 UC Davis、UC Santa Cruz、联合国 Reboot the Earth 系列赛事及数字公共产品联盟（DPGA）的报道。",
+    "quote": "“去做一件切实可行、且有明确目标受众的产品。当你解决了一个真实的需求，哪怕它看起来很小，也能产生巨大的影响。”",
+    "quoteMeta": "<strong>Marc Vergés</strong>，FireForm 联合创始人 — 联合国 Reboot the Earth UC Davis AMA 问答环节（2026 年 12 月 8 日）",
+    "quoteStoryLink": "UC Davis 图书馆报道 →",
+    "quoteReelLink": "黑客松短视频 →",
+    "cards": [
+      {
+        "cat": "UC Davis OSPO 与 DataLab · 2026 年 12 月",
+        "title": "Reboot the Earth 走进 UC Davis",
+        "description": "FireForm 携手联合国信息和通信技术办公室（OICT）以及 UC Davis OSPO/DataLab，共同指导 67 名学生开发用于防灾和农业的开源工具。",
+        "link": "阅读 UC Davis 报道 →",
+        "href": "https://library.ucdavis.edu/news/students-design-software-to-tackle-climate-change-at-uc-davis-library/"
+      },
+      {
+        "cat": "UC Santa Cruz 新闻 · 2025 年 11 月",
+        "title": "Reboot the Earth 一等奖",
+        "description": "FireForm 如何通过将应急人员的口述叙述转化为已填写的应急 PDF 表单，在联合国与 UC Santa Cruz 联合黑客松中摘得桂冠。",
+        "link": "阅读 UCSC 文章 →",
+        "href": "https://news.ucsc.edu/2025/11/ai-solutions-wildfire-mitigation-reboot-the-earth-hackathon/"
+      },
+      {
+        "cat": "数字公共产品联盟（DPGA）",
+        "title": "官方 DPGA 注册库认证",
+        "description": "被认证为推动应急响应与开放标准、且无厂商锁定的开源数字公共产品。",
+        "link": "查看 DPGA 记录 →",
+        "href": "https://www.digitalpublicgoods.net/r/fireform"
+      }
+    ],
+    "embedsOver": "社区动态",
+    "embedsHeading": "精选 LinkedIn 帖子。",
+    "embedsAria": "精选 LinkedIn 帖子",
+    "embedTitle": "嵌入的帖子"
+  },
+  "publications": {
+    "crumb": "论文与文章",
+    "eyebrow": "研究与开放科学",
+    "title": "论文与文章",
+    "lead": "面向公众的研究成果、基准测试与软件引用信息，记录 FireForm 如何在应急人员的本地硬件上运行离线 LLM 提取。",
+    "ctaZenodo": "在 Zenodo 查看",
+    "ctaPdf": "在 GitHub 阅读 PDF",
+    "summaryAria": "基准测试亮点",
+    "summaryHeading": "论文亮点",
+    "summaryItems": [
+      "在事件指挥系统（ICS）表单上评估了 <strong>5 种流水线设计</strong>",
+      "采用单遍引导式生成实现 <strong>99.5% 的事实数据保真度</strong>",
+      "在无云端依赖的本地硬件上实现 <strong>每份表单 15.4 秒延迟</strong>"
+    ],
+    "paperOver": "研究论文 · Zenodo 记录 25206857",
+    "paperTitle": "Benchmarking Local LLM Extraction Pipelines for Automated Emergency Form Filling: From Monolithic Schemas to Single-Pass Guided Generation",
+    "paperAuthorsLabel": "作者：",
+    "paperAuthors": " Marc Vergés Santiago（巴塞罗那大学）、Vincent Harkins（UC Santa Cruz）、Abhishek Kumar、Chetan R",
+    "paperAbstract": "介绍了 FireForm 的离线优先 LLM 提取架构，在事件指挥系统（ICS）表单上评估了 5 种流水线设计，在本地硬件上实现了 99.5% 的事实数据保真度和每份表单 15.4 秒的延迟，全程零云端依赖、无 PII 外泄。",
+    "paperZenodoCta": "Zenodo 记录 →",
+    "paperPdfCta": "下载 PDF →",
+    "citationWinTitle": "CITATION.cff · 软件引用",
+    "citationBadge": "MIT",
+    "relatedOver": "相关内容",
+    "relatedHeading": "继续探索",
+    "related": [
+      { "label": "新闻与媒体", "to": "/about/news/" },
+      { "label": "团队与创始人", "to": "/about/team/" },
+      { "label": "与联合国 OICT 合作的 GSoC ’26", "to": "/#gsoc" }
+    ]
+  },
+  "team": {
+    "crumb": "团队与创始人",
+    "eyebrow": "组织",
+    "title": "是谁在打造 FireForm？",
+    "lead": "FireForm 荣获由联合国和 UC Santa Cruz 联合主办、Salesforce 提供导师指导的 <rebootLink>Reboot the Earth</rebootLink> 黑客松一等奖。如今，项目由其创始团队与全球开源贡献者共同维护。",
+    "ctaContribute": "作为贡献者加入",
+    "ctaNews": "阅读新闻与媒体",
+    "summaryAria": "团队概览",
+    "summaryHeading": "项目治理",
+    "summaryItems": [
+      "<strong>5 位联合创始人：</strong>Marc Vergés、Vincent Harkins、Juan Álvarez Sánchez、Manuel Carriedo Garrido 和 Jan Sans",
+      "<strong>5 位维护者：</strong>Marc Vergés、Vincent Harkins、Ali Usman、Chetan R 和 Abhishek Kumar",
+      "<strong>开源贡献者：</strong>志愿者与 Google Summer of Code 贡献者"
+    ],
+    "marc": {
+      "alt": "Marc Vergés，FireForm 联合创始人",
+      "name": "Marc Vergés",
+      "role": "联合创始人 · 桌面应用与 AI 流水线",
+      "link": "LinkedIn"
+    },
+    "vincent": {
+      "alt": "Vincent Harkins，FireForm 联合创始人",
+      "name": "Vincent Harkins",
+      "role": "联合创始人 · 基准测试与字段映射",
+      "link": "LinkedIn"
+    },
+    "maintainers": {
+      "name": "维护者",
+      "role": "Marc Vergés、Vincent Harkins、Chetan R、Abhishek Kumar 和 Ali Usman"
+    },
+    "contributors": {
+      "name": "贡献者",
+      "role": "志愿者与 Google Summer of Code 贡献者"
+    },
+    "relatedOver": "探索“关于”",
+    "relatedHeading": "了解更多关于 FireForm 的信息",
+    "related": [
+      { "label": "新闻与媒体", "to": "/about/news/" },
+      { "label": "如何贡献", "to": "/about/contribute/" },
+      { "label": "数字公共产品", "to": "/dpg/" }
+    ]
+  }
+}

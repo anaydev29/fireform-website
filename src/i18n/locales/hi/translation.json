@@ -1,0 +1,427 @@
+{
+  "common": {
+    "brandName": "FireForm",
+    "skipToContent": "मुख्य सामग्री पर जाएं",
+    "github": "GitHub",
+    "download": "डाउनलोड करें",
+    "discord": "Discord",
+    "linkedin": "LinkedIn",
+    "readArrow": "पढ़ें →",
+    "viewArrow": "देखें →",
+    "breadcrumbAria": "ब्रेडक्रंब"
+  },
+  "lang": {
+    "label": "भाषा",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català",
+    "zh": "简体中文",
+    "pt": "Português",
+    "hi": "हिन्दी",
+    "fr": "Français"
+  },
+  "nav": {
+    "mainAria": "मुख्य",
+    "menuAria": "नेविगेशन मेनू",
+    "products": "उत्पाद",
+    "howItWorks": "यह कैसे काम करता है",
+    "gsoc": "GSoC",
+    "about": "परिचय",
+    "contactUs": "संपर्क करें"
+  },
+  "megaProducts": {
+    "title": "FireForm प्लेटफ़ॉर्म",
+    "subtitle": "किसी भी मॉड्यूल को खोलकर देखें कि वह आपके कार्यप्रवाह में कैसे फ़िट बैठता है।",
+    "badge": "v1.1.3 · लोकल-फ़र्स्ट",
+    "groups": {
+      "intake": "इनटेक और निष्कर्षण",
+      "ai": "AI और अवसंरचना",
+      "insights": "विश्लेषण और निर्यात",
+      "compliance": "अनुपालन और हस्ताक्षर"
+    },
+    "items": {
+      "voice": {
+        "title": "वॉइस-टू-टेक्स्ट पहचान",
+        "sub": "ऑफ़लाइन Whisper डिक्टेशन और लाइव स्ट्रीमिंग"
+      },
+      "formFilling": {
+        "title": "स्वचालित फ़ॉर्म भरना",
+        "sub": "एक विवरण से संपूर्ण PDF तैयार करें"
+      },
+      "templateStudio": {
+        "title": "टेम्पलेट स्टूडियो",
+        "sub": "विज़ुअल PDF फ़ील्ड और स्कीमा कार्यस्थल"
+      },
+      "llmProviders": {
+        "title": "LLM प्रदाता और मॉडल",
+        "sub": "बंडल किया गया llama.cpp, Ollama और क्लाउड API"
+      },
+      "serviceAnalyzer": {
+        "title": "सेवा स्थिति विश्लेषक",
+        "sub": "लाइव पोर्ट, लेटेंसी और स्वास्थ्य निदान"
+      },
+      "languages": {
+        "title": "बहुभाषी समर्थन",
+        "sub": "अंग्रेज़ी, स्पेनिश और कैटलन UI व प्रॉम्प्ट"
+      },
+      "submissions": {
+        "title": "सबमिशन और विश्लेषण",
+        "sub": "ऑडिट इतिहास, खोज और गतिविधि रुझान"
+      },
+      "digitalSigning": {
+        "title": "डिजिटल प्रमाणपत्र हस्ताक्षर",
+        "sub": "OS-नेटिव क्रिप्टोग्राफ़िक PDF हस्ताक्षर"
+      },
+      "profileContext": {
+        "title": "अधिकारी प्रोफ़ाइल संदर्भ",
+        "sub": "बैज, भूमिका और एजेंसी जानकारी अपने आप भरें"
+      },
+      "templatePacks": {
+        "title": "टेम्पलेट पैक (ZIP)",
+        "sub": "पूर्व-निर्धारित फ़ॉर्म बंडल आयात और निर्यात करें"
+      },
+      "periodicReports": {
+        "title": "आवधिक रिपोर्ट",
+        "sub": "मासिक, त्रैमासिक और वार्षिक PDF/JSON सारांश"
+      }
+    },
+    "footText": "सभी मॉड्यूल मुफ़्त ओपन-सोर्स डेस्कटॉप ऐप में एक साथ आते हैं।",
+    "footLink": "सभी मॉड्यूल देखें"
+  },
+  "megaAbout": {
+    "title": "FireForm के बारे में",
+    "subtitle": "टीम, मान्यता, योगदान और शासन।",
+    "badge": "डिजिटल सार्वजनिक वस्तु",
+    "groups": {
+      "organization": "संगठन",
+      "community": "समुदाय और कानूनी"
+    },
+    "items": {
+      "team": {
+        "title": "टीम और संस्थापक",
+        "sub": "संस्थापक, मेंटेनर और योगदानकर्ता"
+      },
+      "news": {
+        "title": "समाचार और प्रेस",
+        "sub": "UN Reboot the Earth, UC Davis और LinkedIn"
+      },
+      "dpga": {
+        "title": "DPGA रजिस्ट्री",
+        "sub": "आधिकारिक डिजिटल सार्वजनिक वस्तु सूची"
+      },
+      "contribute": {
+        "title": "योगदान कैसे करें",
+        "sub": "Discord, GSoC और ओपन रिपॉज़िटरी"
+      },
+      "privacy": {
+        "title": "गोपनीयता नीति",
+        "sub": "लोकल-फ़र्स्ट डेटा और शून्य टेलीमेट्री"
+      },
+      "terms": {
+        "title": "शर्तें और MIT लाइसेंस",
+        "sub": "ओपन-सोर्स उपयोग और शर्तें"
+      }
+    },
+    "footText": "ओपन-सोर्स डिजिटल सार्वजनिक वस्तु · MIT लाइसेंस",
+    "footLink": "पूरा परिचय पृष्ठ देखें"
+  },
+  "footer": {
+    "products": "उत्पाद",
+    "dpg": "डिजिटल सार्वजनिक वस्तु",
+    "privacy": "गोपनीयता",
+    "terms": "शर्तें",
+    "releaseNotes": "रिलीज़ नोट्स",
+    "discord": "Discord",
+    "github": "GitHub",
+    "copyright": "© 2026 FireForm. एक मान्यता प्राप्त डिजिटल सार्वजनिक वस्तु। MIT के अंतर्गत लाइसेंस प्राप्त।"
+  },
+  "home": {
+    "hero": {
+      "awardText": "प्रथम स्थान · Reboot the Earth",
+      "awardLink": "डिजिटल सार्वजनिक वस्तु",
+      "headingLine1": "एक बार रिपोर्ट करें,",
+      "headingHighlight": "हर जगह दाखिल करें।",
+      "description": "एक घटना रिपोर्ट टाइप करें या बोलकर दर्ज करें। FireForm का AI डिफ़ॉल्ट रूप से आपके कंप्यूटर पर चलता है और उन नोट्स से आपके PDF फ़ॉर्म भरता है, ताकि आप दाखिल करने से पहले उनकी समीक्षा कर सकें।",
+      "ctaDownload": "मुफ़्त डाउनलोड करें",
+      "ctaHowItWorks": "यह कैसे काम करता है",
+      "stats": {
+        "voice": "आवाज़ या टेक्स्ट",
+        "local": "डिफ़ॉल्ट रूप से लोकल",
+        "openSource": "ओपन सोर्स"
+      }
+    },
+    "demo": {
+      "groupAria": "उदाहरणार्थ नमूना फ़ील्ड",
+      "sampleFieldsSuffix": "· नमूना फ़ील्ड",
+      "prevFormAria": "पिछला फ़ॉर्म",
+      "nextFormAria": "अगला फ़ॉर्म",
+      "previewLeft": "नमूना घटना",
+      "previewRight": "FireForm \u00a0 / \u00a0 पूर्वावलोकन",
+      "animationGroupAria": "नमूना फ़ॉर्म एनीमेशन",
+      "pauseAria": "एनीमेशन रोकें",
+      "playAria": "एनीमेशन चलाएं",
+      "replayAria": "एनीमेशन फिर से चलाएं",
+      "readyForReview": "नमूना भरा हुआ · समीक्षा के लिए तैयार",
+      "ics201": {
+        "code": "ICS 201",
+        "title": "घटना ब्रीफिंग (ICS 201)",
+        "f1Label": "1. घटना का नाम",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "“Empire Grade Fire, DEMO-2026-0001।”",
+        "f2Label": "2. घटना संख्या",
+        "f2Value": "DEMO-2026-0001",
+        "f3Label": "3. आरंभ तिथि और समय",
+        "f3Value": "12 दिसंबर, 14:05",
+        "f3Narrative": "“12 दिसंबर को 14:05 बजे।”",
+        "f7Label": "7. वर्तमान और नियोजित उद्देश्य",
+        "f7Value": "आग को Felton Empire Road के दक्षिण में रोकें और पावर लाइन कॉरिडोर की रक्षा करें।",
+        "f7Narrative": "“पावर लाइन कॉरिडोर की रक्षा करें।”",
+        "f8Heading": "8. वर्तमान और नियोजित कार्रवाइयाँ",
+        "f8Row1Time": "14:05",
+        "f8Row1Text": "Engine 14 को भेजा गया",
+        "f8Row1Narrative": "“Engine 14 को 14:05 बजे भेजा गया।”",
+        "f8Row2Time": "14:18",
+        "f8Row2Text": "कैप्टन Ortiz ने कमान संभाली",
+        "f8Row2Narrative": "“14:18 बजे कैप्टन Ortiz ने कमान संभाली।”",
+        "f6Label": "6. तैयारकर्ता",
+        "f6Value": "Dana Ortiz",
+        "f6Narrative": "“कैप्टन Dana Ortiz द्वारा तैयार।”",
+        "f6PosLabel": "पद",
+        "f6PosValue": "कैप्टन"
+      },
+      "ics209": {
+        "code": "ICS 209",
+        "title": "घटना स्थिति सारांश (ICS 209)",
+        "f1Label": "1. घटना का नाम",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "“Empire Grade Fire, DEMO-2026-0001।”",
+        "f2Label": "2. घटना संख्या",
+        "f2Value": "DEMO-2026-0001",
+        "f4Label": "4. घटना कमांडर",
+        "f4Value": "Dana Ortiz",
+        "f4Narrative": "“कैप्टन Dana Ortiz ने कमान संभाली।”",
+        "locLabel": "स्थान",
+        "locValue": "Bonny Doon के पास Empire Grade Road से सटा क्षेत्र, Santa Cruz County।",
+        "locNarrative": "“Empire Grade Road के पास, Bonny Doon।”",
+        "condHeading": "घटना की स्थितियाँ",
+        "cond1Key": "आकार",
+        "cond1Val": "लगभग 3 एकड़",
+        "cond1Narrative": "“लगभग तीन एकड़।”",
+        "cond2Key": "हवा",
+        "cond2Val": "दक्षिण-पश्चिम, 8 mph",
+        "cond2Narrative": "“आठ mph की गति से दक्षिण-पश्चिमी हवा।”",
+        "countyLabel": "काउंटी",
+        "countyValue": "Santa Cruz",
+        "countyNarrative": "“Santa Cruz County, कैलिफ़ोर्निया।”",
+        "stateLabel": "राज्य",
+        "stateValue": "कैलिफ़ोर्निया"
+      }
+    },
+    "partners": {
+      "un": "संयुक्त राष्ट्र",
+      "ucsc": "UC Santa Cruz",
+      "calFire": "CAL FIRE",
+      "salesforce": "Salesforce",
+      "gsoc": "Google Summer of Code",
+      "dpga": "Digital Public Goods Alliance"
+    },
+    "howItWorks": {
+      "over": "यह कैसे काम करता है",
+      "heading": "विवरण दें, भरें, समीक्षा करें।",
+      "groupAria": "स्टूडियो वॉकथ्रू",
+      "enlargeAria": "स्क्रीनशॉट बड़ा करें",
+      "enlarge": "बड़ा करें",
+      "caption": "स्टूडियो पूर्वावलोकन · v1.1.3 डेवलपमेंट बिल्ड",
+      "steps": [
+        {
+          "title": "घटना का विवरण दें",
+          "description": "जो हुआ उसे टाइप करें या बोलकर दर्ज करें। FireForm आपके कंप्यूटर पर ही डिक्टेशन को ट्रांसक्राइब करता है।",
+          "alt": "FireForm स्टूडियो में घटना के नोट्स"
+        },
+        {
+          "title": "फ़ॉर्म भरें",
+          "description": "एक टेम्पलेट चुनें। मॉडल आपके नोट्स का उपयोग करके वे सभी फ़ील्ड भरता है जिन्हें वह पहचान सकता है।",
+          "alt": "FireForm स्टूडियो में उदाहरण ICS 201 भरना"
+        },
+        {
+          "title": "समीक्षा और निर्यात करें",
+          "description": "साझा करने से पहले भरे हुए PDF की जाँच करें, किसी भी त्रुटि को सुधारें और छूटे हुए विवरण जोड़ें।",
+          "alt": "FireForm स्टूडियो में ICS 201 के पूर्ण नमूना फ़ील्ड"
+        }
+      ]
+    },
+    "lightbox": {
+      "dialogAria": "FireForm स्टूडियो उदाहरण",
+      "prevAria": "पिछला स्क्रीनशॉट",
+      "nextAria": "अगला स्क्रीनशॉट",
+      "zoomAria": "ज़ूम टॉगल करें",
+      "closeAria": "बंद करें",
+      "screenshotAria": "स्क्रीनशॉट",
+      "fallbackAlt": "स्टूडियो स्क्रीनशॉट",
+      "counter": "{{label}} · {{total}} में से {{current}}"
+    },
+    "features": {
+      "heading": "ऐप में क्या है",
+      "items": {
+        "templates": {
+          "title": "PDF टेम्पलेट",
+          "description": "ICS फ़ॉर्म 201 से 213 का उपयोग करें या अपना खुद का भरने योग्य PDF जोड़ें।"
+        },
+        "localAi": {
+          "title": "लोकल AI",
+          "description": "qwen2.5:3b के साथ Ollama डिफ़ॉल्ट है। आप llama.cpp या अपने OpenAI-संगत सर्वर का भी उपयोग कर सकते हैं।"
+        },
+        "cloud": {
+          "title": "क्लाउड विकल्प",
+          "description": "Gemini, OpenAI और Anthropic का उपयोग तभी किया जाता है जब आप API कुंजी जोड़ते हैं। तब आपके नोट्स उस प्रदाता को भेजे जाते हैं।"
+        },
+        "storage": {
+          "title": "लोकल स्टोरेज",
+          "description": "फ़ाइलें लोकल रूप से सहेजी जाती हैं। मौसम और पता खोज केवल तभी ऑनलाइन जाती हैं जब आप उन पर क्लिक करते हैं।"
+        }
+      }
+    },
+    "downloadBand": {
+      "heading": "FireForm प्राप्त करें",
+      "description": "macOS, Windows और Linux के लिए मुफ़्त और ओपन सोर्स।",
+      "ctaPlatform": "अपना प्लेटफ़ॉर्म चुनें",
+      "ctaTutorial": "इंस्टॉलेशन ट्यूटोरियल"
+    },
+    "team": {
+      "over": "टीम",
+      "heading": "FireForm कौन बनाता है?",
+      "descriptionBefore": "FireForm ने ",
+      "rebootLink": "Reboot the Earth",
+      "descriptionAfter": " में प्रथम स्थान जीता, जिसकी मेज़बानी संयुक्त राष्ट्र और UC Santa Cruz ने की थी। मूल टीम में Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés और Jan Sans शामिल थे। Salesforce ने मेंटरशिप प्रदान की।",
+      "marc": {
+        "name": "Marc Vergés",
+        "role": "डेस्कटॉप ऐप और AI पाइपलाइन",
+        "alt": "Marc Vergés, FireForm सह-निर्माता",
+        "linkedinAria": "LinkedIn पर Marc Vergés"
+      },
+      "vincent": {
+        "name": "Vincent Harkins",
+        "role": "बेंचमार्क और फ़ील्ड मैपिंग",
+        "alt": "Vincent Harkins, FireForm सह-निर्माता",
+        "linkedinAria": "LinkedIn पर Vincent Harkins"
+      },
+      "maintainers": {
+        "name": "मेंटेनर",
+        "role": "Chetan R, Abhishek Kumar और Ali Usman"
+      },
+      "contributors": {
+        "name": "योगदानकर्ता",
+        "role": "स्वयंसेवक और Google Summer of Code योगदानकर्ता"
+      }
+    },
+    "gsoc": {
+      "over": "Google Summer of Code",
+      "heading": "संयुक्त राष्ट्र OICT के साथ GSoC ’26",
+      "description": "संयुक्त राष्ट्र के सूचना और संचार प्रौद्योगिकी कार्यालय (OICT) के अंतर्गत, GSoC ’26 योगदानकर्ताओं Abhishek Kumar और Chetan R ने FireForm को एक प्रारंभिक प्रोटोटाइप से प्रोडक्शन-रेडी डिजिटल सार्वजनिक वस्तु में बदलने में मदद की—और मुख्य मेंटेनर के रूप में बने रहे।",
+      "orgsAria": "Google Summer of Code और संयुक्त राष्ट्र OICT",
+      "gsocLogoAlt": "Google Summer of Code लोगो",
+      "unLogoAlt": "संयुक्त राष्ट्र लोगो",
+      "orgTitle": "UN OICT · GSoC ’26",
+      "orgMentors": "मेंटर: Marc Vergés और Vincent Harkins",
+      "badge": "UN OICT",
+      "chetan": {
+        "initials": "CR",
+        "name": "Chetan R",
+        "role": "GSoC ’26 योगदानकर्ता → मेंटेनर",
+        "project": "“FireForm: प्राथमिक उत्तरदाताओं के लिए एक ओपन सोर्स ‘एक बार रिपोर्ट करें, हर जगह दाखिल करें’ प्रणाली”",
+        "quote": "“कोई भी कोड लिखने से पहले सहमत एक API कॉन्ट्रैक्ट से शुरुआत करने ने मुझे सिखाया कि वास्तविक ओपन-सोर्स सिस्टम कैसे स्केल करते हैं। बैकएंड और क्लाइंट रिपॉज़िटरी को अलग करने, प्रोडक्शन-ग्रेड डेटाबेस पर जाने, और निष्कर्षण व फ़ॉर्म जेनरेशन को बैकग्राउंड जॉब्स में ले जाने से विश्वसनीयता के बारे में मेरी सोच बदल गई—जब प्राथमिक उत्तरदाता सॉफ़्टवेयर पर निर्भर होते हैं, तो हर विफलता स्थिति मायने रखती है।”",
+        "meta": "मेंटर: Marc Vergés, Vincent Harkins",
+        "link": "GSoC ’26 संग्रह →",
+        "tags": ["Python", "FastAPI", "Docker", "OpenAPI Contract", "Local LLM", "DevOps"]
+      },
+      "abhishek": {
+        "initials": "AK",
+        "name": "Abhishek Kumar",
+        "role": "GSoC ’26 योगदानकर्ता → मेंटेनर",
+        "project": "लोकल LLM निष्कर्षण पाइपलाइन, बेंचमार्किंग और मुख्य मेंटेनरशिप",
+        "quote": "“संयुक्त राष्ट्र OICT और FireForm टीम के साथ काम करने से मुझे यह समझ आया कि ओपन-सोर्स इंजीनियरिंग केवल फ़ीचर शिप करने के बारे में नहीं है—यह वास्तविक हार्डवेयर सीमाओं के भीतर काम करने वाले ऑफ़लाइन-फ़र्स्ट टूल डिज़ाइन करने के बारे में है। हमारी पाइपलाइन को ICS फ़ॉर्म पर 99.5% तथ्यात्मक सटीकता तक पहुँचते देखना और नए योगदानकर्ताओं का मार्गदर्शन करना, इसने लोक-हित सॉफ़्टवेयर के प्रति मेरा दृष्टिकोण पूरी तरह बदल दिया।”",
+        "meta": "FireForm शोध पत्र के सह-लेखक",
+        "link": "प्रकाशन पढ़ें →",
+        "tags": ["LLM Pipelines", "ICS Benchmarks", "Python", "शोध", "कोड समीक्षा"]
+      },
+      "next": {
+        "heading": "GSoC ’27?",
+        "descriptionBefore": "Google Summer of Code 2027 में FireForm में योगदान करने में रुचि रखते हैं? हमारे Discord से जुड़ें, ",
+        "descriptionMiddle": " और ",
+        "descriptionAfter": " में खुले इश्यू देखें, और प्राथमिक उत्तरदाताओं के लिए ओपन-सोर्स टूल बनाने में मदद करें।",
+        "ctaDiscord": "Discord से जुड़ें",
+        "ctaContribute": "योगदान कैसे करें"
+      }
+    },
+    "join": {
+      "over": "समुदाय",
+      "heading": "FireForm बनाने में मदद करें।",
+      "description": "क्या आप घटना फ़ॉर्म का उपयोग करते हैं? हमें बताएं कि उन्हें भरना और आसान कैसे बनाया जा सकता है, या ऐप को बेहतर बनाने में मदद करें।",
+      "ctaGithub": "GitHub",
+      "ctaGuide": "योगदान मार्गदर्शिका",
+      "meetingTitle": "साप्ताहिक सामुदायिक बैठक",
+      "meetingDescription": "टीम से मिलें और अपने प्रश्न लाएं। वर्तमान दिन और समय के लिए Discord देखें।",
+      "ctaDiscord": "Discord पर हमसे जुड़ें"
+    },
+    "news": {
+      "over": "समाचार और प्रेस",
+      "heading": "समाचारों में।",
+      "allLink": "सभी प्रेस और LinkedIn अपडेट →",
+      "quote": "“कुछ ऐसा बनाएं जो प्राप्त करने योग्य हो और जिसका एक विशिष्ट लक्षित दर्शक वर्ग हो। जब आप किसी वास्तविक ज़रूरत को पूरा करते हैं, भले ही वह छोटी लगे, आप बड़ा प्रभाव डाल सकते हैं।”",
+      "citeName": "Marc Vergés",
+      "citeRest": ", FireForm सह-निर्माता — UC Davis में UN Reboot the Earth AMA",
+      "items": {
+        "ucDavis": {
+          "logoAlt": "संयुक्त राष्ट्र लोगो",
+          "meta": "UC Davis Library और UN OICT · दिसंबर 2026",
+          "title": "Reboot the Earth आया UC Davis: छात्रों ने आग और खेती के लिए बनाए ओपन सोर्स टूल"
+        },
+        "ucsc": {
+          "logoAlt": "UC Santa Cruz लोगो",
+          "meta": "UC Santa Cruz News · नवंबर 2025",
+          "title": "Reboot the Earth में जंगल की आग की रोकथाम के लिए AI समाधान"
+        },
+        "dpga": {
+          "logoAlt": "Digital Public Goods Alliance लोगो",
+          "meta": "Digital Public Goods Alliance",
+          "title": "आधिकारिक DPGA रजिस्ट्री में FireForm को मिली मान्यता"
+        }
+      }
+    },
+    "contact": {
+      "over": "संपर्क करें",
+      "heading": "प्रश्न, पायलट प्रोजेक्ट या प्रेस?",
+      "description": "एजेंसी परिनियोजन, कस्टम PDF फ़ॉर्म पैक, मीडिया पूछताछ या साझेदारी चर्चा के लिए संपर्क करें। आपका ईमेल क्लाइंट सीधे एक पूर्व-भरे हुए संदेश के साथ खुलेगा।",
+      "ctaDirect": "ईमेल क्लाइंट खोलें",
+      "ctaAbout": "परिचय और प्रेस",
+      "nameLabel": "नाम",
+      "namePlaceholder": "कैप्टन Dana Ortiz",
+      "orgLabel": "विभाग या संगठन",
+      "orgPlaceholder": "Santa Cruz Fire / स्वयंसेवक",
+      "topicLabel": "विषय",
+      "topics": {
+        "deployment": "एजेंसी परिनियोजन और पायलट",
+        "general": "सामान्य प्रश्न",
+        "press": "प्रेस और मीडिया",
+        "contributor": "योगदान और GSoC",
+        "security": "सुरक्षा और गोपनीयता"
+      },
+      "messageLabel": "संदेश",
+      "messagePlaceholder": "हमें अपने फ़ॉर्म, हार्डवेयर सेटअप या प्रश्न के बारे में बताएं...",
+      "submit": "पूछताछ भेजें",
+      "statusOpened": "तैयार की गई पूछताछ के साथ आपका ईमेल क्लाइंट खुल रहा है।",
+      "emailSubjectDefault": "[FireForm] General Inquiry",
+      "emailLineName": "Name: {{name}}",
+      "emailLineOrg": "Organization / Role: {{org}}",
+      "emailLineTopic": "Topic: {{topic}}"
+    }
+  },
+  "notFound": {
+    "metaTitle": "पृष्ठ नहीं मिला — FireForm",
+    "badge": "404 · पृष्ठ नहीं मिला",
+    "title": "पृष्ठ नहीं मिला",
+    "description": "हम आपके द्वारा मांगा गया पृष्ठ नहीं खोज सके। प्लेटफ़ॉर्म देखने के लिए FireForm होमपेज पर लौटें।",
+    "backHome": "होम पर वापस जाएं",
+    "viewAllProducts": "उत्पाद देखें"
+  }
+}

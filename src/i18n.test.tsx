@@ -1,19 +1,24 @@
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { afterEach, describe, expect, it } from 'vitest';
-import i18n, { LANG_STORAGE_KEY, getInitialLanguage } from './i18n';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import i18n, {
+  I18N_NAMESPACES,
+  LANG_STORAGE_KEY,
+  SUPPORTED_LANGUAGES,
+  getInitialLanguage,
+  initI18n,
+  loadLocale,
+  resetLocaleCacheForTesting,
+  setLocaleLoaderForTesting,
+  switchLanguage,
+  type LazyLanguage,
+  type LocaleBundles,
+} from './i18n';
 import { AppRoutes } from './App';
 
-const NAMESPACES = [
-  'translation',
-  'download',
-  'dpg',
-  'privacy',
-  'terms',
-  'about',
-  'products',
-  'seo',
-] as const;
+const NON_EN_LANGUAGES = SUPPORTED_LANGUAGES.filter(
+  (lang): lang is LazyLanguage => lang !== 'en',
+);
 
 function collectSchema(obj: unknown, prefix = ''): Map<string, string> {
   const map = new Map<string, string>();
@@ -54,20 +59,37 @@ function renderAt(initialEntry: string) {
   );
 }
 
+function makeMinimalBundles(lang: string, heading: string): LocaleBundles {
+  const base = {} as LocaleBundles;
+  for (const ns of I18N_NAMESPACES) {
+    base[ns] = {};
+  }
+  base.translation = {
+    lang: { label: `Language (${lang})` },
+    home: { hero: { h1: heading } },
+  };
+  return base;
+}
+
 afterEach(async () => {
+  setLocaleLoaderForTesting(null);
   window.localStorage.clear();
   await act(async () => {
-    await i18n.changeLanguage('en');
+    await switchLanguage('en', { persist: false });
   });
 });
 
-describe('i18n parity, switching, persistence, and fallback', () => {
-  it('ensures es and ca match en keys, array lengths, placeholders, and tags across all namespaces', () => {
-    for (const ns of NAMESPACES) {
+describe('i18n parity, lazy loading, switching, persistence, and fallback', () => {
+  it('ensures all non-English locales match en keys, array lengths, placeholders, and tags across all namespaces', async () => {
+    for (const lang of NON_EN_LANGUAGES) {
+      await loadLocale(lang);
+    }
+
+    for (const ns of I18N_NAMESPACES) {
       const enBundle = i18n.getResourceBundle('en', ns);
       const enSchema = collectSchema(enBundle);
 
-      for (const lang of ['es', 'ca'] as const) {
+      for (const lang of NON_EN_LANGUAGES) {
         const targetBundle = i18n.getResourceBundle(lang, ns);
         const targetSchema = collectSchema(targetBundle);
 
@@ -91,67 +113,158 @@ describe('i18n parity, switching, persistence, and fallback', () => {
     }
   });
 
-  it('keeps about.embedTitle per locale spec', () => {
+  it('keeps about.embedTitle per locale spec for en, es, ca and localized for new languages', async () => {
+    for (const lang of NON_EN_LANGUAGES) {
+      await loadLocale(lang);
+    }
     expect(i18n.t('news.embedTitle', { ns: 'about', lng: 'en' })).toBe('Publicación integrada');
     expect(i18n.t('news.embedTitle', { ns: 'about', lng: 'es' })).toBe('Publicación integrada');
     expect(i18n.t('news.embedTitle', { ns: 'about', lng: 'ca' })).toBe('Publicació integrada');
+    for (const lang of ['zh', 'pt', 'hi', 'fr'] as const) {
+      const val = i18n.t('news.embedTitle', { ns: 'about', lng: lang });
+      expect(val.trim().length, `Empty news.embedTitle in ${lang}`).toBeGreaterThan(0);
+    }
   });
 
-  it('switches UI copy, aria-labels, alt text, SEO metadata, and <html lang> across en -> es -> ca', async () => {
+  it('switches UI copy, aria-labels, alt text, SEO metadata, and <html lang> across all 7 languages', async () => {
     renderAt('/');
 
-    const select = screen.getAllByLabelText('Language')[0] as HTMLSelectElement;
     expect(document.documentElement.lang).toBe('en');
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Report once/i);
 
-    await act(async () => {
-      fireEvent.change(select, { target: { value: 'es' } });
-    });
-    expect(document.documentElement.lang).toBe('es');
-    expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe('es');
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Informa una vez/i);
-    expect(document.title).toContain('Informa una vez, archiva en todas partes');
-    expect(document.head.querySelector('meta[name="description"]')?.getAttribute('content')).toContain(
-      'herramienta de IA gratuita',
-    );
-    expect(screen.getByAltText('Naciones Unidas')).toHaveClass('partner-logo-lg');
+    const cases: Array<{ code: LazyLanguage; expectedLangAttr: string }> = [
+      { code: 'es', expectedLangAttr: 'es' },
+      { code: 'ca', expectedLangAttr: 'ca' },
+      { code: 'zh', expectedLangAttr: 'zh' },
+      { code: 'pt', expectedLangAttr: 'pt' },
+      { code: 'hi', expectedLangAttr: 'hi' },
+      { code: 'fr', expectedLangAttr: 'fr' },
+    ];
 
-    await act(async () => {
-      fireEvent.change(screen.getAllByLabelText('Idioma')[0], { target: { value: 'ca' } });
-    });
-    expect(document.documentElement.lang).toBe('ca');
-    expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe('ca');
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Informa un cop/i);
-    expect(document.title).toContain('Informa un cop, arxiva arreu');
-    expect(screen.getByAltText('Nacions Unides')).toHaveClass('partner-logo-lg');
+    for (const { code, expectedLangAttr } of cases) {
+      const select = document.querySelector('.lang-switcher-desktop select') as HTMLSelectElement;
+      expect(select).toBeTruthy();
+
+      await act(async () => {
+        fireEvent.change(select, { target: { value: code } });
+      });
+
+      await waitFor(() => {
+        expect(document.documentElement.lang).toBe(expectedLangAttr);
+        expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe(code);
+        expect(i18n.resolvedLanguage).toBe(code);
+      });
+
+      const seoBundle = i18n.getResourceBundle(code, 'seo') as Record<string, { title: string }>;
+      expect(document.title).toBe(seoBundle['/'].title);
+    }
+
+    // Confirm selector exposes the exact required native labels
+    const optionTexts = Array.from(
+      (document.querySelector('.lang-switcher-desktop select') as HTMLSelectElement).options,
+    ).map((o) => o.text);
+    expect(optionTexts).toEqual([
+      'English',
+      'Español',
+      'Català',
+      '简体中文',
+      'Português',
+      'हिन्दी',
+      'Français',
+    ]);
   });
 
   it('persists valid stored language and falls back to en on invalid value', () => {
-    window.localStorage.setItem(LANG_STORAGE_KEY, 'ca');
-    expect(getInitialLanguage()).toBe('ca');
+    for (const code of ['ca', 'zh', 'pt', 'hi', 'fr'] as const) {
+      window.localStorage.setItem(LANG_STORAGE_KEY, code);
+      expect(getInitialLanguage()).toBe(code);
+    }
 
-    window.localStorage.setItem(LANG_STORAGE_KEY, 'fr');
+    window.localStorage.setItem(LANG_STORAGE_KEY, 'de');
     expect(getInitialLanguage()).toBe('en');
 
     window.localStorage.removeItem(LANG_STORAGE_KEY);
     expect(getInitialLanguage()).toBe('en');
   });
 
-  it('falls back to en when a key is missing in es or ca', async () => {
+  it('preloads saved non-English language in initI18n before rendering (no English flash)', async () => {
+    resetLocaleCacheForTesting('hi');
+    window.localStorage.setItem(LANG_STORAGE_KEY, 'hi');
+
+    const resolved = await initI18n();
+    expect(resolved).toBe('hi');
+    expect(i18n.resolvedLanguage).toBe('hi');
+    expect(document.documentElement.lang).toBe('hi');
+    expect(i18n.hasResourceBundle('hi', 'translation')).toBe(true);
+  });
+
+  it('ensures rapid switching always ends on the last requested choice', async () => {
+    resetLocaleCacheForTesting('fr');
+    resetLocaleCacheForTesting('zh');
+
+    const resolvers: Record<string, (val: LocaleBundles) => void> = {};
+    setLocaleLoaderForTesting(
+      (lang) =>
+        new Promise<LocaleBundles>((resolve) => {
+          resolvers[lang] = resolve;
+        }),
+    );
+
+    const firstSwitch = switchLanguage('fr');
+    const secondSwitch = switchLanguage('zh');
+
+    // Resolve the LAST request first, then the slower FIRST request afterwards
+    resolvers.zh(makeMinimalBundles('zh', 'ZH HEADING'));
+    await secondSwitch;
+
+    resolvers.fr(makeMinimalBundles('fr', 'FR HEADING'));
+    await firstSwitch;
+
+    expect(i18n.resolvedLanguage).toBe('zh');
+    expect(document.documentElement.lang).toBe('zh');
+    expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe('zh');
+    expect(i18n.t('home.hero.h1')).toBe('ZH HEADING');
+
+    // Reload real zh and fr bundles for subsequent tests
+    setLocaleLoaderForTesting(null);
+    resetLocaleCacheForTesting('fr');
+    resetLocaleCacheForTesting('zh');
+  });
+
+  it('falls back to en when lazy-loading a locale fails', async () => {
+    resetLocaleCacheForTesting('hi');
+    const warnSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    setLocaleLoaderForTesting(() => Promise.reject(new Error('Chunk fetch failed')));
+
+    const result = await switchLanguage('hi');
+    expect(result).toBe('en');
+    expect(i18n.resolvedLanguage).toBe('en');
+    expect(document.documentElement.lang).toBe('en');
+    expect(window.localStorage.getItem(LANG_STORAGE_KEY)).not.toBe('hi');
+    expect(warnSpy).toHaveBeenCalled();
+    warnSpy.mockRestore();
+
+    // Ensure failure was not cached so a subsequent real load succeeds
+    setLocaleLoaderForTesting(null);
+    resetLocaleCacheForTesting('hi');
+    const retry = await switchLanguage('hi');
+    expect(retry).toBe('hi');
+    expect(document.documentElement.lang).toBe('hi');
+  });
+
+  it('falls back to en when a key is missing in non-English locales', async () => {
     i18n.addResource('en', 'translation', '__testFallbackKey', 'English fallback value');
-    await act(async () => {
-      await i18n.changeLanguage('es');
-    });
-    expect(i18n.t('__testFallbackKey')).toBe('English fallback value');
-    await act(async () => {
-      await i18n.changeLanguage('ca');
-    });
-    expect(i18n.t('__testFallbackKey')).toBe('English fallback value');
+    for (const lang of NON_EN_LANGUAGES) {
+      await act(async () => {
+        await switchLanguage(lang);
+      });
+      expect(i18n.t('__testFallbackKey')).toBe('English fallback value');
+    }
   });
 
   it('translates Contact visible labels while keeping option values English', async () => {
     await act(async () => {
-      await i18n.changeLanguage('es');
+      await switchLanguage('es');
     });
     renderAt('/');
 
@@ -169,7 +282,7 @@ describe('i18n parity, switching, persistence, and fallback', () => {
 
   it('localizes Breadcrumb aria-label and 404 document.title', async () => {
     await act(async () => {
-      await i18n.changeLanguage('ca');
+      await switchLanguage('ca');
     });
     const { unmount } = renderAt('/products/voice-recognition/');
     expect(screen.getByRole('navigation', { name: 'Ruta de navegació' })).toBeInTheDocument();

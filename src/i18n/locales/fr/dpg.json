@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "Bien public numérique reconnu",
+    "badgeText": "Digital Public Goods Alliance",
+    "title": "Bien public numérique et pertinence ODD",
+    "subtitleBefore": "La Digital Public Goods Alliance ",
+    "subtitleLink": "reconnaît FireForm comme un Bien public numérique",
+    "subtitleAfter": ". Cette page explique son alignement avec les Objectifs de développement durable (ODD) de l’ONU et sa conformité à la norme DPG."
+  },
+  "sdgs": {
+    "heading": "Objectifs de développement durable concernés",
+    "targetLabel": "Cible",
+    "contributionLabel": "Comment FireForm contribue :",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "ODD 16 : Paix, justice et institutions efficaces",
+        "target": "Cible 16.6 :",
+        "targetText": "Mettre en place des institutions efficaces, responsables et transparentes à tous les niveaux.",
+        "contribution": "Les intervenants déclarent souvent le même incident sur les formulaires de plusieurs organismes. FireForm remplit ces formulaires à partir d’une seule description : les mêmes faits sont saisis une fois et apparaissent de façon cohérente partout."
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "ODD 11 : Villes et communautés durables",
+        "target": "Cible 11.b :",
+        "targetText": "Accroître le nombre de villes mettant en œuvre des politiques intégrées en faveur de la résilience face aux catastrophes.",
+        "contribution": "Passer moins de temps à ressaisir le même rapport laisse davantage de temps aux premiers secours pour la formation, la prévention et l’intervention."
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "ODD 9 : Industrie, innovation et infrastructure",
+        "target": "Cible 9.4 :",
+        "targetText": "Moderniser les infrastructures pour rendre les systèmes plus sobres en ressources et respectueux de l’environnement.",
+        "contribution": "FireForm est un logiciel gratuit et open source qui fonctionne sur un ordinateur ordinaire avec des modèles d’IA à poids ouverts, permettant aux services de moderniser leurs démarches sans nouvelle infrastructure ni licences."
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "Propriété et responsabilité clairement définies",
+    "p1": "Conformément aux exigences de la Digital Public Goods Alliance pour les logiciels libres, la propriété et la responsabilité du projet FireForm ainsi que de l’ensemble de ses actifs sont clairement établies.",
+    "p2Label": "Entité responsable :",
+    "p2Text": "La propriété intellectuelle et les droits d’auteur du code logiciel et du contenu appartiennent aux créateurs fondateurs : Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés et Jan Sans.",
+    "p3": "Cette propriété est publiquement documentée et vérifiable à travers les ressources de notre projet :",
+    "li1Label": "Licence logicielle :",
+    "li1Before": "Détaillée dans notre ",
+    "li1Link": "licence MIT",
+    "li1After": " publique.",
+    "li2Label": "Dépôt source :",
+    "li2Before": "Indiquée explicitement dans notre ",
+    "li2Link": "page README sur GitHub",
+    "li2After": ".",
+    "li3Label": "Site web public :",
+    "li3Text": "Documentée ici sur le site officiel du projet."
+  },
+  "independence": {
+    "heading": "Indépendance vis-à-vis des plateformes et standards ouverts",
+    "p1": "FireForm ne comporte aucune dépendance propriétaire obligatoire ni composant fermé susceptible de restreindre sa licence MIT.",
+    "items": {
+      "frontend": "<strong>Frontend :</strong> React, Electron, Node.js (déclarés dans <code>package.json</code>).",
+      "backend": "<strong>Backend :</strong> Python et FastAPI, avec SQLite par défaut ou PostgreSQL (déclarés dans <code>requirements.txt</code>).",
+      "ai": "<strong>Système IA :</strong> Ollama avec des modèles à poids ouverts (par défaut <code>qwen2.5:3b</code>), llama.cpp ou tout serveur compatible OpenAI dont l’adresse est définie par l’utilisateur. Les fournisseurs cloud (Gemini, OpenAI, Anthropic) sont facultatifs et utilisés uniquement si l’utilisateur ajoute une clé API.",
+      "voice": "<strong>Transcription vocale :</strong> faster-whisper, exécuté localement."
+    },
+    "sbomLabel": "Graphe de dépendances (SBOM) :",
+    "sbomBefore": "Vous pouvez consulter le graphe complet des dépendances sur notre ",
+    "sbomLink": "dépôt GitHub",
+    "sbomAfter": "."
+  },
+  "extraction": {
+    "heading": "Mécanisme d’extraction des données",
+    "p1": "Les Biens publics numériques doivent permettre d’extraire ou d’importer des données et contenus dans un format non propriétaire. Dans FireForm :",
+    "items": [
+      {
+        "label": "JSON :",
+        "text": "Les valeurs extraites par le modèle sont structurées au format JSON."
+      },
+      {
+        "label": "PDF :",
+        "text": "Les formulaires remplis sont des fichiers PDF standard enregistrés sur votre ordinateur."
+      },
+      {
+        "label": "Stockage ouvert :",
+        "text": "Les modèles et les soumissions sont stockés par défaut dans une base SQLite (PostgreSQL est également pris en charge), tous deux lisibles avec des outils standard."
+      },
+      {
+        "label": "Accès API :",
+        "text": "Le backend FastAPI local expose des points de terminaison REST pour un accès programmatique."
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "Confidentialité dès la conception et principe de non-nuisance",
+    "p1": "Les rapports d’incident contiennent souvent des informations personnelles et médicales. FireForm fonctionne localement par défaut : avec un modèle local, les récits, modèles et formulaires remplis restent sur votre ordinateur.",
+    "p2": "Si l’utilisateur choisit un fournisseur cloud ou un serveur de modèle distant, FireForm transmet le texte de l’incident et les champs du formulaire à ce service. Les recherches météo et d’adresse envoient les données de localisation. Le premier lancement télécharge le modèle d’IA. FireForm n’a ni serveur central ni télémétrie. Conserver le traitement en local peut aider les organisations à respecter leurs propres obligations réglementaires (HIPAA, CCPA, RGPD, etc.) ; FireForm n’est toutefois certifié au titre d’aucune d’entre elles.",
+    "cta": "Politique de confidentialité"
+  }
+}

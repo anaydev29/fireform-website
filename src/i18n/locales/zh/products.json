@@ -1,0 +1,581 @@
+{
+  "common": {
+    "home": "首页",
+    "products": "产品",
+    "downloadCta": "下载 FireForm",
+    "tutorialCta": "安装教程",
+    "continueExploring": "继续探索",
+    "relatedModules": "相关 FireForm 模块",
+    "learnMore": "了解更多"
+  },
+  "hub": {
+    "eyebrow": "FireForm 套件",
+    "title": "将现场记录转化为签署报告所需的一切工具。",
+    "lead": "FireForm 将语音识别、本地 AI 表单提取、模板管理、加密签名与运行报告整合进一款免费、开源的桌面应用中。",
+    "githubCta": "在 GitHub 上查看",
+    "over": "平台模块",
+    "heading": "专为一线应急人员与站队管理员打造。",
+    "cards": [
+      {
+        "key": "voice",
+        "to": "/products/voice-recognition/",
+        "cat": "采集与提取",
+        "title": "语音转文字识别",
+        "description": "通过任意麦克风自然口述现场观察记录。FireForm 使用本地 Whisper 转写口述的事件叙述，将语音记录变为清晰、可编辑且便于表单提取的文本。"
+      },
+      {
+        "key": "formFilling",
+        "to": "/products/form-filling/",
+        "cat": "采集与提取",
+        "title": "自动化表单填写",
+        "description": "只需描述一次事件，FireForm 即可在所有选定 PDF 表单中填充匹配字段——包括文本框、复选框、单选按钮组和重复表格——供值班人员复核。"
+      },
+      {
+        "key": "templateStudio",
+        "to": "/products/template-studio/",
+        "cat": "采集与提取",
+        "title": "模板工作室",
+        "description": "上传任意机构 PDF，可视化查看或添加表单字段，补充有助于识别的模板说明，并将可复用表单保存到部门模板库。"
+      },
+      {
+        "key": "llmProviders",
+        "to": "/products/llm-providers/",
+        "cat": "AI 与基础设施",
+        "title": "LLM 提供商与模型",
+        "description": "选择符合您硬件条件与安全策略的推理引擎。FireForm 开箱即内置 llama.cpp 以实现零配置离线 AI，同时也支持 Ollama、自定义服务器和云端 API。"
+      },
+      {
+        "key": "serviceAnalyzer",
+        "to": "/products/service-analyzer/",
+        "cat": "AI 与基础设施",
+        "title": "服务状态分析器",
+        "description": "在“设置”内的单一诊断页面检查所有本地及网络依赖项，无需运行终端命令或翻查日志。"
+      },
+      {
+        "key": "languages",
+        "to": "/products/languages/",
+        "cat": "AI 与基础设施",
+        "title": "多语言支持",
+        "description": "顺畅服务多语言部门。FireForm 对桌面界面与底层提取提示词均提供英语、西班牙语和加泰罗尼亚语本地化支持。"
+      },
+      {
+        "key": "digitalSigning",
+        "to": "/products/digital-signing/",
+        "cat": "合规与签名",
+        "title": "数字证书签名",
+        "description": "使用操作系统证书库中托管的真实加密签名来认证正式事件 PDF——FireForm 内部绝不存储私钥或密码。"
+      },
+      {
+        "key": "profileContext",
+        "to": "/products/profile-context/",
+        "cat": "合规与签名",
+        "title": "人员档案上下文",
+        "description": "不必在每次叙述中重复自己的姓名、职级、警号/编号和站队 ID。只需保存一次人员档案，即可在填写任意表单时按需自动填入。"
+      },
+      {
+        "key": "templatePacks",
+        "to": "/products/template-packs/",
+        "cat": "合规与签名",
+        "title": "模板包（ZIP）",
+        "description": "在整个消防部门统一表单标准。将单个模板或整个模板库导出为便携的 ZIP 压缩包，并导入到任意站队笔记本电脑。"
+      },
+      {
+        "key": "submissions",
+        "to": "/products/submissions-analytics/",
+        "cat": "洞察与导出",
+        "title": "提交记录与分析",
+        "description": "保留每份已填写表单的可搜索本地审计轨迹，查阅原始叙述，重新打开生成的 PDF，并持续监测事件数量变化。"
+      },
+      {
+        "key": "periodicReports",
+        "to": "/products/periodic-reports/",
+        "cat": "洞察与导出",
+        "title": "周期性报告",
+        "description": "将已存储的提交记录转化为清晰的指挥级汇总。生成排版精美的 PDF 或机器可读的 JSON 格式月度、季度与年度报告。"
+      }
+    ]
+  },
+  "digitalSigning": {
+    "crumb": "数字证书签名",
+    "eyebrow": "合规与签名",
+    "title": "数字证书签名",
+    "lead": "使用已存储在 macOS 钥匙串或 Windows CryptoAPI/CNG 中的证书对已填写的 PDF 进行加密签名。无需存储密码，无需手动上传 .p12 文件——私钥授权完全由操作系统原生处理。",
+    "secondaryCta": "人员档案上下文",
+    "previewAria": "系统原生加密 PDF 签名预览",
+    "winTitle": "系统原生 PDF 签名器",
+    "winBadge": "SHA-256 · 有效",
+    "sigLabel": "内嵌 PDF 签名",
+    "sigName": "Dana Ortiz 队长 · 第 14 消防站",
+    "sigSub": "通过 macOS 钥匙串 / Windows CNG 授权",
+    "rows": [
+      { "label": "私钥导出", "value": "永不离开系统证书库", "tone": "green" },
+      { "label": "算法", "value": "RSA / ECDSA DER", "tone": "mono" },
+      { "label": "若签名失败", "value": "保留未签名 PDF 并给出警告", "tone": "plain" }
+    ],
+    "over": "操作系统原生集成",
+    "heading": "不在应用配置中保存任何密码提示。",
+    "steps": [
+      {
+        "num": "1",
+        "title": "macOS 钥匙串",
+        "description": "直接从登录钥匙串列出签名身份，并在签名时触发原生 macOS 授权弹窗。"
+      },
+      {
+        "num": "2",
+        "title": "Windows CryptoAPI / CNG",
+        "description": "通过原生 CNG API 直接使用 Windows“个人”证书库（包括智能卡与 EC 证书）完成签名。"
+      },
+      {
+        "num": "3",
+        "title": "安全的未签名回退",
+        "description": "如果证书不可用或操作被取消，FireForm 会保留已填写的 PDF 和提交记录并给出明确警告，避免丢失工作成果。"
+      }
+    ],
+    "related": [
+      { "label": "人员档案上下文", "to": "/products/profile-context/" },
+      { "label": "提交记录与分析", "to": "/products/submissions-analytics/" },
+      { "label": "自动化表单填写", "to": "/products/form-filling/" }
+    ]
+  },
+  "formFilling": {
+    "crumb": "自动化表单填写",
+    "eyebrow": "采集与提取",
+    "title": "一段叙述，填妥每份表单。",
+    "lead": "通过语音或文字描述一次事件。FireForm 会同时填充所有选定的 PDF 模板，保留可编辑的 AcroForm 字段，并支持在导出前与空白原表进行对比。",
+    "secondaryCta": "探索模板工作室",
+    "tablistAria": "表单填写工作流阶段",
+    "tabs": [
+      {
+        "id": "step1",
+        "label": "1. 描述事件",
+        "src": "/assets/screenshots/describe.png",
+        "alt": "步骤 1：在 FireForm 工作室中输入或口述事件叙述",
+        "caption": "步骤 1 · 借助天气和地址辅助工具输入或口述您的事件叙述",
+        "status": "准备填写"
+      },
+      {
+        "id": "step2",
+        "label": "2. 执行填写",
+        "src": "/assets/screenshots/fill.png",
+        "alt": "步骤 2：FireForm 正在对 ICS 201 运行本地填写流水线",
+        "caption": "步骤 2 · 本地模型将叙述细节直接映射至选定的 PDF 结构",
+        "status": "正在本地处理"
+      },
+      {
+        "id": "step3",
+        "label": "3. 复核与对比空白表",
+        "src": "/assets/screenshots/review.png",
+        "alt": "步骤 3：已完成的 ICS 201 PDF，带有“对比空白表”和“外部打开”按钮",
+        "caption": "步骤 3 · 检查已填字段，切换“对比空白表”，或在外部程序中打开",
+        "status": "PDF 已生成"
+      }
+    ],
+    "over": "自动填充内容",
+    "heading": "从自然叙述到结构化 PDF 字段。",
+    "inputTitle": "输入 · 事件叙述",
+    "inputBadge": "纯文本或语音",
+    "inputText": "“<hi>12 月 12 日 14:05</hi> 派出 14 号消防车前往 Empire Grade Road 旁处理植被火灾。事件名称 <hi>Empire Grade 山火</hi>，事件编号 <hi>CA-CZU-004512</hi>。Dana Ortiz 队长接管指挥。”",
+    "outputTitle": "输出 · ICS 201 字段",
+    "outputBadge": "已映射",
+    "outputRows": [
+      { "label": "1. 事件名称", "value": "Empire Grade 山火", "mono": false },
+      { "label": "2. 事件编号", "value": "CA-CZU-004512", "mono": true },
+      { "label": "3. 启动日期 / 时间", "value": "12/12 · 14:05", "mono": false },
+      { "label": "6. 编制人", "value": "Dana Ortiz 队长", "mono": false }
+    ],
+    "related": [
+      { "label": "语音转文字识别", "to": "/products/voice-recognition/" },
+      { "label": "人员档案上下文", "to": "/products/profile-context/" },
+      { "label": "数字证书签名", "to": "/products/digital-signing/" }
+    ]
+  },
+  "languages": {
+    "crumb": "多语言支持",
+    "eyebrow": "AI 与基础设施",
+    "title": "多语言支持",
+    "lead": "在英语、西班牙语和加泰罗尼亚语之间无缝切换 FireForm 的界面、语音识别与提取提示词——专为双语及区域性应急机构打造。",
+    "secondaryCta": "语音识别",
+    "previewAria": "交互式语言预览",
+    "winTitle": "设置 · 界面语言",
+    "tabs": [
+      {
+        "id": "en",
+        "label": "English",
+        "badge": "EN · Active",
+        "heading": "Incident Narrative",
+        "description": "Describe the incident or dictate a voice note to populate all selected PDF forms.",
+        "cta": "Auto-Fill & Generate PDF"
+      },
+      {
+        "id": "es",
+        "label": "Español",
+        "badge": "ES · Activo",
+        "heading": "Narrativa del Incidente",
+        "description": "Describe el incidente o dicta una nota de voz para rellenar los formularios PDF seleccionados.",
+        "cta": "Autorrellenar y Generar PDF"
+      },
+      {
+        "id": "ca",
+        "label": "Català",
+        "badge": "CA · Actiu",
+        "heading": "Narrativa de l'Incident",
+        "description": "Descriu l'incident o dicta una nota de veu per omplir els formularis PDF seleccionats.",
+        "cta": "Emplenar i Generar PDF"
+      }
+    ],
+    "over": "端到端本地化",
+    "heading": "覆盖界面、语音与表单输出的全面本地化。",
+    "steps": [
+      {
+        "num": "1",
+        "title": "桌面界面",
+        "description": "导航栏、工作室控件、报告与设置会立即切换为英语、西班牙语或加泰罗尼亚语。"
+      },
+      {
+        "num": "2",
+        "title": "Whisper 语音输入",
+        "description": "无需手动切换，即可按照所选工作语言准确转写口述叙述。"
+      },
+      {
+        "num": "3",
+        "title": "跨语言表单填写",
+        "description": "使用西班牙语或加泰罗尼亚语口述，即可准确填充标准 ICS 或市政 PDF 表单。"
+      }
+    ],
+    "related": [
+      { "label": "语音转文字识别", "to": "/products/voice-recognition/" },
+      { "label": "周期性报告", "to": "/products/periodic-reports/" },
+      { "label": "人员档案上下文", "to": "/products/profile-context/" }
+    ]
+  },
+  "llmProviders": {
+    "crumb": "LLM 提供商与模型",
+    "eyebrow": "AI 与基础设施",
+    "title": "LLM 提供商与模型",
+    "lead": "使用内置的 llama.cpp 和本地 GGUF 模型完全离线运行，连接站队 Ollama 服务器，或在获得明确同意后按需启用 Gemini、OpenAI 和 Anthropic 等云端提供商。",
+    "secondaryCta": "查看服务分析器",
+    "previewAria": "配置 LLM 提供商弹窗预览",
+    "winTitle": "设置 · 配置提供商",
+    "winBadge": "llama.cpp 运行中",
+    "rows": [
+      { "key": "llama", "name": "llama.cpp", "sub": "Qwen2.5-1.5B-Instruct · 内置运行时", "pill": "本地 · 默认", "pillClass": "prod-pill ok" },
+      { "key": "ollama", "name": "Ollama", "sub": "http://127.0.0.1:11434 · 站队 Docker", "pill": "本地", "pillClass": "prod-pill" },
+      { "key": "gemini", "name": "Google Gemini", "sub": "Gemini 2.5 Flash / Pro · API 密钥", "pill": "云端 · 按需启用", "pillClass": "prod-pill off" },
+      { "key": "openai", "name": "OpenAI (ChatGPT)", "sub": "GPT-4o / GPT-4.1 · 结构化输出", "pill": "云端 · 按需启用", "pillClass": "prod-pill off" },
+      { "key": "anthropic", "name": "Anthropic (Claude)", "sub": "Claude Sonnet / Haiku · API 密钥", "pill": "云端 · 按需启用", "pillClass": "prod-pill off" },
+      { "key": "custom", "name": "自定义服务器", "sub": "vLLM、LM Studio 或机构接口", "pill": "OpenAI 兼容", "pillClass": "prod-pill off" }
+    ],
+    "over": "支持的所有后端",
+    "heading": "自由选择离线隐私或按需云端算力。",
+    "cards": [
+      {
+        "key": "llama",
+        "name": "llama.cpp",
+        "pill": "默认 · 本地",
+        "pillClass": "prod-pill ok",
+        "description": "直接内置于桌面应用并附带应用内 GGUF 模型下载器。无需终端配置，100% 离线执行。"
+      },
+      {
+        "key": "ollama",
+        "name": "Ollama",
+        "pill": "本地 · Docker",
+        "pillClass": "prod-pill",
+        "description": "连接至本地 Ollama 守护进程或站队 Docker 容器（<code>:11434</code>），并在“设置”中直接管理模型。"
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "pill": "云端 · API 密钥",
+        "pillClass": "prod-pill off",
+        "description": "当需要更大上下文窗口或更高云端吞吐量时，可通过自有 API 密钥连接 Gemini Flash 或 Pro 模型。"
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI (ChatGPT)",
+        "pill": "云端 · API 密钥",
+        "pillClass": "prod-pill off",
+        "description": "借助您机构的 API 密钥使用支持原生结构化输出的 GPT 模型，并在显式外部处理同意机制下受控运行。"
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "pill": "云端 · API 密钥",
+        "pillClass": "prod-pill off",
+        "description": "使用您的 Anthropic API 密钥调用 Claude 模型，处理复杂的多页叙述与高密度事件简报。"
+      },
+      {
+        "key": "custom",
+        "name": "自定义服务器",
+        "pill": "自托管",
+        "pillClass": "prod-pill",
+        "description": "将 FireForm 指向任意 OpenAI 兼容 URL——例如 vLLM、LM Studio 或站队局域网中的机构 GPU 集群。"
+      }
+    ],
+    "related": [
+      { "label": "服务状态分析器", "to": "/products/service-analyzer/" },
+      { "label": "自动化表单填写", "to": "/products/form-filling/" },
+      { "label": "多语言支持", "to": "/products/languages/" }
+    ]
+  },
+  "periodicReports": {
+    "crumb": "周期性报告",
+    "eyebrow": "洞察与导出",
+    "title": "周期性报告",
+    "lead": "基于本地提交记录生成月度、季度或年度运行汇总——可导出为面向指挥人员的精美 PDF 简报，或供下游流水线使用的结构化 JSON。",
+    "secondaryCta": "提交记录与分析",
+    "previewAria": "周期性报告格式预览",
+    "winTitle": "报告 · 2026 年第 4 季度汇总",
+    "tabPdf": "PDF 简报",
+    "tabJson": "JSON 数据",
+    "pdfTitle": "FireForm 运行汇总 · 2026 年第 4 季度",
+    "pdfBadge": "PDF",
+    "pdfLine1": "事件总数：<strong>42</strong> · 已完成表单：<strong>68</strong>",
+    "pdfLine2": "常用模板：ICS 201 (24)、NFIRS-1 (19)、ICS 202 (15)",
+    "pdfLine3": "已签名归档比例：<strong>94%</strong>",
+    "cards": [
+      {
+        "over": "灵活周期",
+        "title": "月度、季度或年度汇总",
+        "description": "直接在“报告”选项卡中选择任意统计窗口与年份。FireForm 会在本地校验日期范围并异步生成汇总，绝不阻塞工作室操作。"
+      },
+      {
+        "over": "兼顾两类受众",
+        "title": "指挥级 PDF 或机器可读 JSON",
+        "description": "既可将清晰的 PDF 简报直接发送给队长与监管委员会，也可导出结构化 JSON 以对接市政仪表盘和合规档案库。"
+      }
+    ],
+    "related": [
+      { "label": "提交记录与分析", "to": "/products/submissions-analytics/" },
+      { "label": "模板包（ZIP）", "to": "/products/template-packs/" },
+      { "label": "多语言支持", "to": "/products/languages/" }
+    ]
+  },
+  "profileContext": {
+    "crumb": "人员档案上下文",
+    "eyebrow": "合规与签名",
+    "title": "人员档案上下文",
+    "lead": "在“设置”中一次性保存您的姓名、职级、警号/编号、站队与机构信息。即使您在口述中未提及这些内容，FireForm 也会自动在每份表单上填入编制人和响应人员字段。",
+    "secondaryCta": "数字签名",
+    "previewAria": "人员档案自动填充预览",
+    "winTitle": "档案 → 表单上下文",
+    "winBadge": "自动注入",
+    "rows": [
+      { "label": "全名", "value": "Dana Ortiz 队长", "mono": false },
+      { "label": "职位 / 职级", "value": "事件指挥官", "mono": false },
+      { "label": "机构 / 单位", "value": "圣克鲁斯消防局 · 14 号消防车", "mono": false },
+      { "label": "编号 / ID", "value": "SCFD-4192", "mono": true }
+    ],
+    "footer": "在所有选定的 PDF 中自动填写<strong>编制人</strong>、<strong>职位/头衔</strong>及<strong>机构</strong>。",
+    "cards": [
+      {
+        "over": "更简短的口述",
+        "title": "专注于事件本身，而非重复您的编号",
+        "description": "应急人员不必在每次出警后都重复拼写机构、单位和职务。设置一次档案，即可让每份表单准确继承您的身份元数据。"
+      },
+      {
+        "over": "灵活覆盖",
+        "title": "叙述中的细节始终优先",
+        "description": "如果报告由他人编制，或者您在事件叙述中提到了不同单位，FireForm 会优先采用您口述或输入的内容覆盖默认档案。"
+      }
+    ],
+    "related": [
+      { "label": "自动化表单填写", "to": "/products/form-filling/" },
+      { "label": "数字证书签名", "to": "/products/digital-signing/" },
+      { "label": "多语言支持", "to": "/products/languages/" }
+    ]
+  },
+  "serviceAnalyzer": {
+    "crumb": "服务状态分析器",
+    "eyebrow": "AI 与基础设施",
+    "title": "服务状态分析器",
+    "lead": "点击 FireForm 顶部栏的状态指示器，即可检查每项本地服务——API 后端、数据库、llama.cpp、Whisper 和 Ollama——并实时查看端口可达性与毫秒级延迟。",
+    "secondaryCta": "LLM 提供商",
+    "previewAria": "服务状态分析器控制台",
+    "winTitle": "服务诊断",
+    "winBadge": "所有核心服务运行正常",
+    "rows": [
+      { "name": "后端 API", "endpoint": ":8000", "latency": "4 ms", "pill": "已连接", "ok": true },
+      { "name": "数据库", "endpoint": "SQLite / 5432", "latency": "1 ms", "pill": "已连接", "ok": true },
+      { "name": "llama.cpp", "endpoint": ":8080/v1", "latency": "2 ms", "pill": "已连接", "ok": true },
+      { "name": "Whisper ASR", "endpoint": ":9000", "latency": "6 ms", "pill": "已连接", "ok": true },
+      { "name": "Ollama", "endpoint": ":11434", "latency": null, "pill": "已禁用", "ok": false }
+    ],
+    "over": "内置可观测性",
+    "heading": "数秒内排查端口或模型问题。",
+    "steps": [
+      {
+        "num": "1",
+        "title": "自动健康探测",
+        "description": "同步检查 <code>/health</code>、数据库查询响应、本地 LLM 模型标签及 Whisper 伴生服务的可用性。"
+      },
+      {
+        "num": "2",
+        "title": "清晰的状态标签",
+        "description": "明确区分“已连接”、“已降级”、“已禁用”和“不可达”，避免未启用的可选服务触发误报。"
+      },
+      {
+        "num": "3",
+        "title": "自定义端口与 URL 测试器",
+        "description": "直接在弹窗中输入任意本地端口号或局域网 URL，在保存前即可验证自定义的 OpenAI 兼容接口。"
+      }
+    ],
+    "related": [
+      { "label": "LLM 提供商与模型", "to": "/products/llm-providers/" },
+      { "label": "语音转文字识别", "to": "/products/voice-recognition/" },
+      { "label": "提交记录与分析", "to": "/products/submissions-analytics/" }
+    ]
+  },
+  "submissionsAnalytics": {
+    "crumb": "提交记录与分析",
+    "eyebrow": "洞察与导出",
+    "title": "提交记录与分析",
+    "lead": "追踪每份已完成的事件归档，按事件名称或模板搜索历史记录，查阅字段级变更历史，并一键重新导出已签名 PDF 或完整 ZIP 合集包。",
+    "secondaryCta": "查看周期性报告",
+    "previewAria": "提交记录与分析仪表盘预览",
+    "winTitle": "提交记录与分析",
+    "winBadge": "本地 SQLite",
+    "kpis": [
+      { "label": "提交数", "value": "148" },
+      { "label": "已签名 PDF", "value": "139" },
+      { "label": "模板数", "value": "11" },
+      { "label": "平均耗时", "value": "32s" }
+    ],
+    "rows": [
+      { "name": "Empire Grade 山火", "template": " · ICS 201", "pill": "已签名 · PDF", "ok": true },
+      { "name": "9 号公路交通事故", "template": " · NFIRS-1", "pill": "已导出 · ZIP", "ok": false },
+      { "name": "Bonny Doon 灌木火灾", "template": " · ICS 202", "pill": "已签名 · PDF", "ok": true }
+    ],
+    "cards": [
+      {
+        "over": "可审计性",
+        "title": "完整保留每段叙述、字段值与输出文件",
+        "description": "打开任意历史提交记录，即可对照当时生成的精确 PDF 查阅原始事件叙述，或无需重跑流水线直接重新下载单个表单。"
+      },
+      {
+        "over": "数据所有权",
+        "title": "100% 本地数据库与安全清理控制",
+        "description": "分析指标与提交记录仅保存在您的本地桌面 SQLite 数据库或站队 PostgreSQL 实例中——绝不上传至第三方遥测云。"
+      }
+    ],
+    "related": [
+      { "label": "周期性报告", "to": "/products/periodic-reports/" },
+      { "label": "数字证书签名", "to": "/products/digital-signing/" },
+      { "label": "自动化表单填写", "to": "/products/form-filling/" }
+    ]
+  },
+  "templatePacks": {
+    "crumb": "模板包（ZIP）",
+    "eyebrow": "合规与签名",
+    "title": "模板包（ZIP）",
+    "lead": "将 PDF 模板及其自定义字段结构打包为便携的 .zip 归档文件。在各消防站之间轻松共享标准化的 ICS、NFIRS 或市政表单包——即便在完全离线环境下亦可完成。",
+    "secondaryCta": "打开模板工作室",
+    "previewAria": "模板包 ZIP 内容浏览器",
+    "winTitle": "ics-wildland-pack-v1.zip",
+    "winBadge": "便携合集包",
+    "rows": [
+      { "file": "manifest.json", "meta": "2.1 KB", "highlight": false },
+      { "file": "templates/ICS_201_Briefing.pdf", "meta": "PDF + 结构", "highlight": true },
+      { "file": "templates/ICS_202_Objectives.pdf", "meta": "PDF + 结构", "highlight": true },
+      { "file": "templates/ICS_209_Status.pdf", "meta": "PDF + 结构", "highlight": true },
+      { "file": "templates/NFIRS_1_Basic.pdf", "meta": "PDF + 结构", "highlight": true }
+    ],
+    "over": "跨站队分发",
+    "heading": "一次配置，部署至每台出警笔记本电脑。",
+    "steps": [
+      {
+        "num": "1",
+        "title": "整理与调优",
+        "description": "在模板工作室中准备好机构 PDF 及字段说明，直至每个字段都能准确映射。"
+      },
+      {
+        "num": "2",
+        "title": "导出为 .zip",
+        "description": "下载包含原始 PDF 与已校验元数据结构（schema）的单个压缩包。"
+      },
+      {
+        "num": "3",
+        "title": "离线导入",
+        "description": "将 .zip 拖入任何隔离网络的笔记本电脑的 FireForm 模板库——无需互联网或中心注册服务。"
+      }
+    ],
+    "related": [
+      { "label": "模板工作室", "to": "/products/template-studio/" },
+      { "label": "自动化表单填写", "to": "/products/form-filling/" },
+      { "label": "周期性报告", "to": "/products/periodic-reports/" }
+    ]
+  },
+  "templateStudio": {
+    "crumb": "模板工作室",
+    "eyebrow": "采集与提取",
+    "title": "模板工作室",
+    "lead": "上传任意可填写的机构 PDF，可视化检查每个字段。在团队正式填写任何报告前，即可重命名标签、添加提取提示、分组复选框并校验字段结构。",
+    "secondaryCta": "探索模板包",
+    "previewAria": "模板工作室可视化字段检查器",
+    "winTitle": "模板构建器 · ICS_201.pdf",
+    "winBadge": "已检测到 42 个字段",
+    "fields": [
+      { "tag": "text · incident_name", "label": "1. 事件名称" },
+      { "tag": "date_time · initiated_at", "label": "3. 启动日期 / 时间" },
+      { "tag": "signature · prepared_sig", "label": "6. 编制人签名" }
+    ],
+    "inspectorTitle": "结构检查器",
+    "inspectorFormat": "JSON",
+    "inspectorRows": [
+      { "label": "字段 ID", "value": "incident_name", "kind": "mono" },
+      { "label": "类型", "value": "文本", "kind": "pill" },
+      { "label": "必填", "value": "是", "kind": "plain" },
+      { "label": "提示", "value": "正式事件标题", "kind": "muted" }
+    ],
+    "over": "专为本地表单打造",
+    "heading": "无需编写代码即可自定义每一份机构 PDF。",
+    "bentoOver": "自动 AcroForm 解析",
+    "bentoTitle": "从任意标准 PDF 中即时发现字段",
+    "bentoDescription": "拖入 ICS、NFIRS、市政检查或区域应急 PDF。模板工作室会自动读取现有的 AcroForm 控件、坐标与类型，生成可编辑的结构。",
+    "badges": ["文本", "复选框", "单选按钮组", "签名", "下拉菜单"],
+    "sideCards": [
+      {
+        "title": "可读性强的字段提示",
+        "description": "为诸如 <code>txt_14a</code> 等晦涩的 PDF 控件名添加清晰说明，确保不同团队的提取结果始终准确。"
+      },
+      {
+        "title": "一键切换至 AI 表单填写器",
+        "description": "在工作室与工作区内无缝切换“模板构建器”和“AI 表单填写器”，即时测试修改效果。"
+      }
+    ],
+    "related": [
+      { "label": "模板包（ZIP）", "to": "/products/template-packs/" },
+      { "label": "自动化表单填写", "to": "/products/form-filling/" },
+      { "label": "数字证书签名", "to": "/products/digital-signing/" }
+    ]
+  },
+  "voiceRecognition": {
+    "crumb": "语音转文字识别",
+    "eyebrow": "采集与提取",
+    "title": "语音转文字识别",
+    "lead": "直接向 FireForm 口述事件记录，或拖入录制的电台音频。本地 Whisper 转写会在您的设备上将语音转化为清晰的可编辑文本，无需将音频发送至外部云端。",
+    "secondaryCta": "查看表单填写",
+    "badges": [".wav", ".mp3", ".m4a", ".ogg", ".webm", "本地 Whisper 伴生服务"],
+    "previewAria": "实时听写预览",
+    "winTitle": "Whisper 本地 · 实时流",
+    "winBadge": "正在录音 · EN",
+    "transcript": "“12 月 12 日 14:05，派出 14 号消防车前往 Bonny Doon 附近 Empire Grade Road 旁处理植被火灾。事件名称 Empire Grade 山火，编号 CA-CZU-004512。Dana Ortiz 队长接管指挥……”",
+    "privacyLeft": "音频 100% 本地处理",
+    "privacyRight": "0 字节发送至外部",
+    "shotAlt": "FireForm 工作室界面：事件叙述面板中的“听写”按钮与右侧 ICS 201 并排显示",
+    "shotCaption": "工作室与工作区 · 在您的 PDF 旁直接听写",
+    "shotTag": "ICS 201",
+    "over": "两种采集模式",
+    "heading": "实时口述或转写现场录音。",
+    "description": "无论您是在返回站队后立即口述，还是导入事后语音备忘录，Whisper 都会将结果直接填入事件叙述编辑器，以便您在填写表单前逐字核对。",
+    "items": [
+      "<strong>实时流式转写：</strong>随着您的发言实时显示文字，并提供麦克风状态反馈。",
+      "<strong>多语言识别：</strong>无需切换工具即可识别英语、西班牙语和加泰罗尼亚语。",
+      "<strong>站队级隐私保护：</strong>通过桌面应用内置的 Whisper 伴生服务或本地 Docker 服务运行。"
+    ],
+    "related": [
+      { "label": "自动化表单填写", "to": "/products/form-filling/" },
+      { "label": "多语言支持", "to": "/products/languages/" },
+      { "label": "服务状态分析器", "to": "/products/service-analyzer/" }
+    ]
+  }
+}

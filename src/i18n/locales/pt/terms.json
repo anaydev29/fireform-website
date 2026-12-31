@@ -1,0 +1,53 @@
+{
+  "header": {
+    "badgeStars": "Código aberto, MIT",
+    "badgeText": "Software de Serviço Público",
+    "title": "Termos de Serviço",
+    "subtitle": "Ao baixar, instalar ou usar o FireForm, você concorda com os termos a seguir. Leia-os com atenção.",
+    "updated": "Última atualização: outubro de 2026"
+  },
+  "s1": {
+    "heading": "1. Aceitação dos Termos",
+    "p1": "Estes Termos de Serviço (\"Termos\") regem seu acesso e uso do aplicativo FireForm, do código-fonte, da documentação e dos materiais relacionados (coletivamente, o \"Software\"). Ao usar o Software, você confirma que tem pelo menos 18 anos de idade (ou a maioridade legal na sua jurisdição) e possui autoridade legal para aceitar estes Termos em seu próprio nome ou em nome da organização que representa."
+  },
+  "s2": {
+    "heading": "2. Licença de Código Aberto",
+    "p1": "O FireForm é disponibilizado sob a <strong>Licença MIT</strong>. Você tem liberdade para usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do Software, sujeito às condições estabelecidas no arquivo LICENSE incluído em todas as distribuições e disponível em nosso <licenseLink>repositório no GitHub</licenseLink>.",
+    "p2": "Nada nestes Termos restringe os direitos concedidos a você pela Licença MIT; eles têm como objetivo apenas esclarecer responsabilidades e limitações não abordadas por essa licença."
+  },
+  "s3": {
+    "heading": "3. Uso Permitido",
+    "p1": "Você pode usar o FireForm para qualquer finalidade lícita, incluindo:",
+    "items": [
+      "Uso interno por serviços de emergência, órgãos de segurança pública e corpos de bombeiros.",
+      "Projetos de pesquisa, acadêmicos e não comerciais.",
+      "Implantações comerciais, desde que você cumpra os requisitos de atribuição da Licença MIT.",
+      "Desenvolvimento de obras derivadas ou integrações, sujeito aos termos da Licença MIT."
+    ]
+  },
+  "s4": {
+    "heading": "4. Uso Proibido",
+    "p1": "Você não deve usar o FireForm para:",
+    "items": [
+      "Violar qualquer lei ou regulamento aplicável, incluindo, entre outros, leis de proteção de dados, privacidade e registro de ocorrências de segurança pública.",
+      "Gerar intencionalmente relatórios de incidentes falsos, fraudulentos ou enganosos.",
+      "Violar direitos de propriedade intelectual de terceiros.",
+      "Introduzir malware, exploits ou outro código malicioso no Software ou em suas dependências.",
+      "Usar o Software de maneira que coloque em risco a saúde ou a segurança de qualquer pessoa."
+    ]
+  },
+  "s5": {
+    "heading": "5. Ausência de Garantia e Limitação de Responsabilidade",
+    "p1": "O SOFTWARE É FORNECIDO <strong>\"NO ESTADO EM QUE SE ENCONTRA\"</strong>, SEM GARANTIA DE QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, ENTRE OUTRAS, GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UM PROPÓSITO ESPECÍFICO E NÃO VIOLAÇÃO.",
+    "p2": "NA EXTENSÃO MÁXIMA PERMITIDA PELA LEI APLICÁVEL, EM NENHUMA HIPÓTESE OS COLABORADORES, MANTENEDORES, PATROCINADORES OU ORGANIZAÇÕES AFILIADAS DO FIREFORM SERÃO RESPONSÁVEIS POR QUAISQUER DANOS INDIRETOS, INCIDENTAIS, ESPECIAIS, CONSEQUENCIAIS OU PUNITIVOS DECORRENTES DE OU RELACIONADOS AO USO OU À INCAPACIDADE DE USO DO SOFTWARE."
+  },
+  "s6": {
+    "heading": "6. Conteúdo Gerado pelo Usuário e Componentes de Terceiros",
+    "p1": "Por padrão, o FireForm processa os dados no seu dispositivo local. Você mantém total propriedade sobre todos os relatórios de incidentes, modelos, gravações de voz e quaisquer outros dados que criar ou importar. Não acessamos nem armazenamos seus dados. Se você escolher um provedor opcional de IA na nuvem ou utilizar consultas de clima ou endereço, os dados necessários para essa solicitação serão enviados a esse terceiro (consulte a <privacyLink>Política de Privacidade</privacyLink>).",
+    "p2": "O FireForm se integra a softwares de terceiros, incluindo o Ollama para inferência local de LLM e o faster-whisper para transcrição local de voz. O uso desses componentes é regido por suas respectivas licenças."
+  },
+  "s7": {
+    "heading": "7. Contato",
+    "p1": "Se você tiver dúvidas sobre estes Termos, entre em contato com os mantenedores principais pelo nosso <repoLink>Repositório no GitHub</repoLink>."
+  }
+}

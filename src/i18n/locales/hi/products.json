@@ -1,0 +1,581 @@
+{
+  "common": {
+    "home": "होम",
+    "products": "उत्पाद",
+    "downloadCta": "FireForm डाउनलोड करें",
+    "tutorialCta": "इंस्टॉलेशन ट्यूटोरियल",
+    "continueExploring": "अन्वेषण जारी रखें",
+    "relatedModules": "संबंधित FireForm मॉड्यूल",
+    "learnMore": "और जानें"
+  },
+  "hub": {
+    "eyebrow": "FireForm सुइट",
+    "title": "फ़ील्ड नोट्स को हस्ताक्षरित रिपोर्टों में बदलने के लिए हर आवश्यक टूल।",
+    "lead": "FireForm एक ही मुफ़्त, ओपन-सोर्स डेस्कटॉप एप्लिकेशन में स्पीच रिकग्निशन, लोकल AI फ़ॉर्म निष्कर्षण, टेम्पलेट प्रबंधन, क्रिप्टोग्राफ़िक हस्ताक्षर और परिचालन रिपोर्टिंग लाता है।",
+    "githubCta": "GitHub पर देखें",
+    "over": "प्लेटफ़ॉर्म मॉड्यूल",
+    "heading": "प्राथमिक उत्तरदाताओं और स्टेशन प्रशासकों के लिए निर्मित।",
+    "cards": [
+      {
+        "key": "voice",
+        "to": "/products/voice-recognition/",
+        "cat": "इनटेक और निष्कर्षण",
+        "title": "वॉइस-टू-टेक्स्ट पहचान",
+        "description": "किसी भी माइक्रोफ़ोन में स्वाभाविक रूप से फ़ील्ड अवलोकन बोलकर दर्ज करें। FireForm Whisper के साथ बोले गए घटना विवरणों को लोकल रूप से ट्रांसक्राइब करता है और वॉइस नोट्स को फ़ॉर्म निष्कर्षण के लिए तैयार साफ़, संपादन योग्य टेक्स्ट में बदलता है।"
+      },
+      {
+        "key": "formFilling",
+        "to": "/products/form-filling/",
+        "cat": "इनटेक और निष्कर्षण",
+        "title": "स्वचालित फ़ॉर्म भरना",
+        "description": "किसी घटना का एक बार विवरण दें और FireForm को अपने PDF फ़ॉर्म में प्रत्येक मिलते-जुलते फ़ील्ड—टेक्स्ट फ़ील्ड, चेकबॉक्स, रेडियो ग्रुप और दोहराई जाने वाली तालिकाओं—को अधिकारी सत्यापन के लिए तैयार करने दें।"
+      },
+      {
+        "key": "templateStudio",
+        "to": "/products/template-studio/",
+        "cat": "इनटेक और निष्कर्षण",
+        "title": "टेम्पलेट स्टूडियो",
+        "description": "कोई भी एजेंसी PDF अपलोड करें, फ़ॉर्म फ़ील्ड को विज़ुअल रूप से जाँचें या जोड़ें, उपयोगी टेम्पलेट विवरण संलग्न करें और अपनी विभाग लाइब्रेरी में पुनः प्रयोज्य फ़ॉर्म सहेजें।"
+      },
+      {
+        "key": "llmProviders",
+        "to": "/products/llm-providers/",
+        "cat": "AI और अवसंरचना",
+        "title": "LLM प्रदाता और मॉडल",
+        "description": "वह इन्फ़रेंस इंजन चुनें जो आपके हार्डवेयर और सुरक्षा नीति के अनुकूल हो। FireForm ज़ीरो-सेटअप ऑफ़लाइन AI के लिए llama.cpp को पहले से बंडल करता है, और Ollama, कस्टम सर्वर तथा क्लाउड API का भी समर्थन करता है।"
+      },
+      {
+        "key": "serviceAnalyzer",
+        "to": "/products/service-analyzer/",
+        "cat": "AI और अवसंरचना",
+        "title": "सेवा स्थिति विश्लेषक",
+        "description": "सेटिंग्स के अंदर एक ही डायग्नोस्टिक स्क्रीन से हर लोकल और नेटवर्क निर्भरता की जाँच करें—किसी टर्मिनल कमांड या लॉग खोजने की आवश्यकता नहीं।"
+      },
+      {
+        "key": "languages",
+        "to": "/products/languages/",
+        "cat": "AI और अवसंरचना",
+        "title": "बहुभाषी समर्थन",
+        "description": "बहुभाषी विभागों की सुगमता से सेवा करें। FireForm डेस्कटॉप इंटरफ़ेस और अंतर्निहित निष्कर्षण प्रॉम्प्ट दोनों को अंग्रेज़ी, स्पेनिश और कैटलन में स्थानीयकृत करता है।"
+      },
+      {
+        "key": "digitalSigning",
+        "to": "/products/digital-signing/",
+        "cat": "अनुपालन और हस्ताक्षर",
+        "title": "डिजिटल प्रमाणपत्र हस्ताक्षर",
+        "description": "अपने ऑपरेटिंग सिस्टम के प्रमाणपत्र स्टोर द्वारा समर्थित वास्तविक क्रिप्टोग्राफ़िक हस्ताक्षरों के साथ आधिकारिक घटना PDF प्रमाणित करें—FireForm के अंदर कभी भी निजी कुंजियाँ या पासवर्ड संग्रहीत किए बिना।"
+      },
+      {
+        "key": "profileContext",
+        "to": "/products/profile-context/",
+        "cat": "अनुपालन और हस्ताक्षर",
+        "title": "अधिकारी प्रोफ़ाइल संदर्भ",
+        "description": "हर विवरण में अपना नाम, रैंक, बैज नंबर और स्टेशन ID दोहराना बंद करें। अपनी अधिकारी प्रोफ़ाइल एक बार सहेजें और फ़ॉर्म भरते समय कभी भी शामिल करें।"
+      },
+      {
+        "key": "templatePacks",
+        "to": "/products/template-packs/",
+        "cat": "अनुपालन और हस्ताक्षर",
+        "title": "टेम्पलेट पैक (ZIP)",
+        "description": "पूरे अग्निशमन विभाग में फ़ॉर्म का मानकीकरण करें। एकल टेम्पलेट या अपनी पूरी लाइब्रेरी को पोर्टेबल ZIP बंडल के रूप में निर्यात करें और उन्हें किसी भी स्टेशन लैपटॉप पर आयात करें।"
+      },
+      {
+        "key": "submissions",
+        "to": "/products/submissions-analytics/",
+        "cat": "विश्लेषण और निर्यात",
+        "title": "सबमिशन और विश्लेषण",
+        "description": "हर भरे हुए फ़ॉर्म का खोजने योग्य लोकल ऑडिट ट्रेल रखें, मूल विवरणों की समीक्षा करें, जेनरेट की गई PDF फिर से खोलें और समय के साथ घटना की संख्या पर नज़र रखें।"
+      },
+      {
+        "key": "periodicReports",
+        "to": "/products/periodic-reports/",
+        "cat": "विश्लेषण और निर्यात",
+        "title": "आवधिक रिपोर्ट",
+        "description": "अपने संग्रहीत सबमिशन को साफ़ और कमांड-रेडी सारांश में बदलें। फ़ॉर्मेट की गई PDF या मशीन-पठनीय JSON में मासिक, त्रैमासिक या वार्षिक रिपोर्ट तैयार करें।"
+      }
+    ]
+  },
+  "digitalSigning": {
+    "crumb": "डिजिटल प्रमाणपत्र हस्ताक्षर",
+    "eyebrow": "अनुपालन और हस्ताक्षर",
+    "title": "डिजिटल प्रमाणपत्र हस्ताक्षर",
+    "lead": "macOS Keychain या Windows CryptoAPI/CNG में पहले से संग्रहीत प्रमाणपत्रों का उपयोग करके भरी हुई PDF पर क्रिप्टोग्राफ़िक हस्ताक्षर करें। न कोई पासवर्ड स्टोरेज, न मैन्युअल .p12 फ़ाइल अपलोड—आपका OS निजी कुंजी प्राधिकरण को मूल रूप से संभालता है।",
+    "secondaryCta": "अधिकारी प्रोफ़ाइल संदर्भ",
+    "previewAria": "OS-नेटिव क्रिप्टोग्राफ़िक PDF हस्ताक्षर पूर्वावलोकन",
+    "winTitle": "OS नेटिव PDF साइनर",
+    "winBadge": "SHA-256 · मान्य",
+    "sigLabel": "एम्बेड किया गया PDF हस्ताक्षर",
+    "sigName": "कैप्टन Dana Ortiz · स्टेशन 14",
+    "sigSub": "macOS Keychain / Windows CNG द्वारा अधिकृत",
+    "rows": [
+      { "label": "निजी कुंजी निर्यात", "value": "OS स्टोर से कभी बाहर नहीं जाती", "tone": "green" },
+      { "label": "एल्गोरिदम", "value": "RSA / ECDSA DER", "tone": "mono" },
+      { "label": "यदि हस्ताक्षर विफल हो", "value": "अहस्ताक्षरित PDF और चेतावनी रखता है", "tone": "plain" }
+    ],
+    "over": "नेटिव OS एकीकरण",
+    "heading": "ऐप कॉन्फ़िग में कोई पासवर्ड प्रॉम्प्ट संग्रहीत नहीं।",
+    "steps": [
+      {
+        "num": "1",
+        "title": "macOS Keychain",
+        "description": "आपके लॉगिन Keychain से सीधे हस्ताक्षर पहचान सूचीबद्ध करता है और हस्ताक्षर करते समय नेटिव macOS प्राधिकरण प्रॉम्प्ट ट्रिगर करता है।"
+      },
+      {
+        "num": "2",
+        "title": "Windows CryptoAPI / CNG",
+        "description": "नेटिव CNG API के माध्यम से सीधे आपके Windows Personal प्रमाणपत्र स्टोर (स्मार्टकार्ड और EC प्रमाणपत्र सहित) से हस्ताक्षर करता है।"
+      },
+      {
+        "num": "3",
+        "title": "सुरक्षित अहस्ताक्षरित फ़ॉलबैक",
+        "description": "यदि कोई प्रमाणपत्र अनुपलब्ध है या रद्द कर दिया गया है, तो FireForm कार्य खोने के बजाय स्पष्ट चेतावनी के साथ आपका भरा हुआ PDF और सबमिशन सुरक्षित रखता है।"
+      }
+    ],
+    "related": [
+      { "label": "अधिकारी प्रोफ़ाइल संदर्भ", "to": "/products/profile-context/" },
+      { "label": "सबमिशन और विश्लेषण", "to": "/products/submissions-analytics/" },
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" }
+    ]
+  },
+  "formFilling": {
+    "crumb": "स्वचालित फ़ॉर्म भरना",
+    "eyebrow": "इनटेक और निष्कर्षण",
+    "title": "एक विवरण। हर फ़ॉर्म भरा हुआ।",
+    "lead": "आवाज़ या टेक्स्ट से एक बार घटना का विवरण दें। FireForm सभी चयनित PDF टेम्पलेटों को एक साथ भरता है, संपादन योग्य AcroForm फ़ील्ड को सुरक्षित रखता है, और निर्यात करने से पहले आपको खाली मूल फ़ॉर्म से तुलना करने देता है।",
+    "secondaryCta": "टेम्पलेट स्टूडियो देखें",
+    "tablistAria": "फ़ॉर्म भरने के कार्यप्रवाह चरण",
+    "tabs": [
+      {
+        "id": "step1",
+        "label": "1. घटना का विवरण दें",
+        "src": "/assets/screenshots/describe.png",
+        "alt": "चरण 1: FireForm स्टूडियो में घटना विवरण दर्ज करना या बोलकर लिखवाना",
+        "caption": "चरण 1 · मौसम और पता सहायकों के साथ अपनी घटना का विवरण दर्ज करें या बोलकर लिखवाएं",
+        "status": "भरने के लिए तैयार"
+      },
+      {
+        "id": "step2",
+        "label": "2. भरना शुरू करें",
+        "src": "/assets/screenshots/fill.png",
+        "alt": "चरण 2: ICS 201 पर लोकल फ़िलिंग पाइपलाइन चलाता FireForm",
+        "caption": "चरण 2 · लोकल मॉडल विवरणों को सीधे चयनित PDF स्कीमा में मैप करता है",
+        "status": "लोकल रूप से प्रोसेस हो रहा है"
+      },
+      {
+        "id": "step3",
+        "label": "3. समीक्षा और खाली से तुलना",
+        "src": "/assets/screenshots/review.png",
+        "alt": "चरण 3: खाली से तुलना और बाहर खोलें बटन के साथ पूर्ण ICS 201 PDF",
+        "caption": "चरण 3 · भरे हुए फ़ील्ड जाँचें, खाली से तुलना टॉगल करें, या बाहर खोलें",
+        "status": "PDF तैयार"
+      }
+    ],
+    "over": "क्या भरा जाता है",
+    "heading": "साधारण विवरण से संरचित PDF फ़ील्ड तक।",
+    "inputTitle": "इनपुट · घटना विवरण",
+    "inputBadge": "सादा टेक्स्ट या आवाज़",
+    "inputText": "“Engine 14 को <hi>12 दिसंबर को 14:05 बजे</hi> Empire Grade Road के पास वनस्पति में लगी आग के लिए भेजा गया। घटना का नाम <hi>Empire Grade Fire</hi>, घटना संख्या <hi>CA-CZU-004512</hi>। कैप्टन Dana Ortiz ने कमान संभाली।”",
+    "outputTitle": "आउटपुट · ICS 201 फ़ील्ड",
+    "outputBadge": "मैप किया गया",
+    "outputRows": [
+      { "label": "1. घटना का नाम", "value": "Empire Grade Fire", "mono": false },
+      { "label": "2. घटना संख्या", "value": "CA-CZU-004512", "mono": true },
+      { "label": "3. आरंभ तिथि / समय", "value": "12/12 · 14:05", "mono": false },
+      { "label": "6. तैयारकर्ता", "value": "कैप्टन Dana Ortiz", "mono": false }
+    ],
+    "related": [
+      { "label": "वॉइस-टू-टेक्स्ट पहचान", "to": "/products/voice-recognition/" },
+      { "label": "अधिकारी प्रोफ़ाइल संदर्भ", "to": "/products/profile-context/" },
+      { "label": "डिजिटल प्रमाणपत्र हस्ताक्षर", "to": "/products/digital-signing/" }
+    ]
+  },
+  "languages": {
+    "crumb": "बहुभाषी समर्थन",
+    "eyebrow": "AI और अवसंरचना",
+    "title": "बहुभाषी समर्थन",
+    "lead": "FireForm के इंटरफ़ेस, वॉइस रिकग्निशन और निष्कर्षण प्रॉम्प्ट को अंग्रेज़ी, स्पेनिश और कैटलन के बीच आसानी से बदलें—द्विभाषी और क्षेत्रीय आपातकालीन एजेंसियों के लिए निर्मित।",
+    "secondaryCta": "वॉइस पहचान",
+    "previewAria": "इंटरैक्टिव भाषा पूर्वावलोकन",
+    "winTitle": "सेटिंग्स · इंटरफ़ेस भाषा",
+    "tabs": [
+      {
+        "id": "en",
+        "label": "English",
+        "badge": "EN · Active",
+        "heading": "Incident Narrative",
+        "description": "Describe the incident or dictate a voice note to populate all selected PDF forms.",
+        "cta": "Auto-Fill & Generate PDF"
+      },
+      {
+        "id": "es",
+        "label": "Español",
+        "badge": "ES · Activo",
+        "heading": "Narrativa del Incidente",
+        "description": "Describe el incidente o dicta una nota de voz para rellenar los formularios PDF seleccionados.",
+        "cta": "Autorrellenar y Generar PDF"
+      },
+      {
+        "id": "ca",
+        "label": "Català",
+        "badge": "CA · Actiu",
+        "heading": "Narrativa de l'Incident",
+        "description": "Descriu l'incident o dicta una nota de veu per omplir els formularis PDF seleccionats.",
+        "cta": "Emplenar i Generar PDF"
+      }
+    ],
+    "over": "संपूर्ण स्थानीयकरण",
+    "heading": "UI, आवाज़ और फ़ॉर्म आउटपुट में स्थानीयकृत।",
+    "steps": [
+      {
+        "num": "1",
+        "title": "डेस्कटॉप इंटरफ़ेस",
+        "description": "नेविगेशन, स्टूडियो नियंत्रण, रिपोर्ट और सेटिंग्स तुरंत अंग्रेज़ी, स्पेनिश या कैटलन में अपडेट हो जाती हैं।"
+      },
+      {
+        "num": "2",
+        "title": "Whisper स्पीच इनपुट",
+        "description": "मैन्युअल स्विचिंग के बिना अपनी चुनी हुई परिचालन भाषा में बोले गए विवरणों को सटीक रूप से ट्रांसक्राइब करें।"
+      },
+      {
+        "num": "3",
+        "title": "क्रॉस-लैंग्वेज फ़ॉर्म भरना",
+        "description": "स्पेनिश या कैटलन में बोलकर दर्ज करें और मानकीकृत ICS या नगरपालिका PDF फ़ॉर्म साफ़-सुथरे ढंग से भरें।"
+      }
+    ],
+    "related": [
+      { "label": "वॉइस-टू-टेक्स्ट पहचान", "to": "/products/voice-recognition/" },
+      { "label": "आवधिक रिपोर्ट", "to": "/products/periodic-reports/" },
+      { "label": "अधिकारी प्रोफ़ाइल संदर्भ", "to": "/products/profile-context/" }
+    ]
+  },
+  "llmProviders": {
+    "crumb": "LLM प्रदाता और मॉडल",
+    "eyebrow": "AI और अवसंरचना",
+    "title": "LLM प्रदाता और मॉडल",
+    "lead": "बंडल किए गए llama.cpp और लोकल GGUF मॉडलों के साथ पूरी तरह ऑफ़लाइन चलाएं, स्टेशन Ollama सर्वर से कनेक्ट करें, या स्पष्ट सहमति के साथ Gemini, OpenAI और Anthropic जैसे क्लाउड प्रदाताओं को चुनें।",
+    "secondaryCta": "सेवा विश्लेषक जाँचें",
+    "previewAria": "LLM प्रदाता कॉन्फ़िगरेशन मॉडल पूर्वावलोकन",
+    "winTitle": "सेटिंग्स · प्रदाता कॉन्फ़िगर करें",
+    "winBadge": "llama.cpp सक्रिय",
+    "rows": [
+      { "key": "llama", "name": "llama.cpp", "sub": "Qwen2.5-1.5B-Instruct · बंडल किया गया रनटाइम", "pill": "लोकल · डिफ़ॉल्ट", "pillClass": "prod-pill ok" },
+      { "key": "ollama", "name": "Ollama", "sub": "http://127.0.0.1:11434 · स्टेशन Docker", "pill": "लोकल", "pillClass": "prod-pill" },
+      { "key": "gemini", "name": "Google Gemini", "sub": "Gemini 2.5 Flash / Pro · API कुंजी", "pill": "क्लाउड · ऑप्ट-इन", "pillClass": "prod-pill off" },
+      { "key": "openai", "name": "OpenAI (ChatGPT)", "sub": "GPT-4o / GPT-4.1 · संरचित आउटपुट", "pill": "क्लाउड · ऑप्ट-इन", "pillClass": "prod-pill off" },
+      { "key": "anthropic", "name": "Anthropic (Claude)", "sub": "Claude Sonnet / Haiku · API कुंजी", "pill": "क्लाउड · ऑप्ट-इन", "pillClass": "prod-pill off" },
+      { "key": "custom", "name": "कस्टम सर्वर", "sub": "vLLM, LM Studio, या एजेंसी एंडपॉइंट", "pill": "OpenAI-संगत", "pillClass": "prod-pill off" }
+    ],
+    "over": "प्रत्येक समर्थित बैकएंड",
+    "heading": "ऑफ़लाइन गोपनीयता या ऑप्ट-इन क्लाउड स्केल चुनें।",
+    "cards": [
+      {
+        "key": "llama",
+        "name": "llama.cpp",
+        "pill": "डिफ़ॉल्ट · लोकल",
+        "pillClass": "prod-pill ok",
+        "description": "इन-ऐप GGUF मॉडल डाउनलोडर के साथ सीधे डेस्कटॉप ऐप के भीतर बंडल किया गया। कोई टर्मिनल सेटअप नहीं और 100% ऑफ़लाइन निष्पादन।"
+      },
+      {
+        "key": "ollama",
+        "name": "Ollama",
+        "pill": "लोकल · Docker",
+        "pillClass": "prod-pill",
+        "description": "अपने लोकल Ollama डेमन या स्टेशन Docker कंटेनर (<code>:11434</code>) से कनेक्ट करें और सेटिंग्स से मॉडल प्रबंधित करें।"
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "pill": "क्लाउड · API कुंजी",
+        "pillClass": "prod-pill off",
+        "description": "जब बड़े कॉन्टेक्स्ट विंडो या तेज़ क्लाउड थ्रूपुट की आवश्यकता हो, तो अपनी API कुंजी के साथ Gemini Flash या Pro मॉडल कनेक्ट करें।"
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI (ChatGPT)",
+        "pill": "क्लाउड · API कुंजी",
+        "pillClass": "prod-pill off",
+        "description": "स्पष्ट बाहरी-प्रोसेसिंग सहमति द्वारा नियंत्रित, नेटिव संरचित आउटपुट और अपने संगठन की API कुंजी के साथ GPT मॉडल का उपयोग करें।"
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "pill": "क्लाउड · API कुंजी",
+        "pillClass": "prod-pill off",
+        "description": "अपनी Anthropic API कुंजी का उपयोग करके जटिल बहु-पृष्ठ विवरणों और विस्तृत घटना ब्रीफिंग के लिए Claude मॉडल चलाएं।"
+      },
+      {
+        "key": "custom",
+        "name": "कस्टम सर्वर",
+        "pill": "स्व-होस्टेड",
+        "pillClass": "prod-pill",
+        "description": "FireForm को किसी भी OpenAI-संगत URL—जैसे vLLM, LM Studio, या अपने स्टेशन LAN पर स्थित एजेंसी GPU क्लस्टर—की ओर निर्देशित करें।"
+      }
+    ],
+    "related": [
+      { "label": "सेवा स्थिति विश्लेषक", "to": "/products/service-analyzer/" },
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" },
+      { "label": "बहुभाषी समर्थन", "to": "/products/languages/" }
+    ]
+  },
+  "periodicReports": {
+    "crumb": "आवधिक रिपोर्ट",
+    "eyebrow": "विश्लेषण और निर्यात",
+    "title": "आवधिक रिपोर्ट",
+    "lead": "अपने लोकल सबमिशन इतिहास से मासिक, त्रैमासिक या वार्षिक परिचालन सारांश तैयार करें—कमांड स्टाफ़ के लिए परिष्कृत PDF ब्रीफिंग या आगे की पाइपलाइनों के लिए संरचित JSON के रूप में निर्यात किया गया।",
+    "secondaryCta": "सबमिशन और विश्लेषण",
+    "previewAria": "आवधिक रिपोर्ट प्रारूप पूर्वावलोकन",
+    "winTitle": "रिपोर्ट · Q4 2026 सारांश",
+    "tabPdf": "PDF ब्रीफ",
+    "tabJson": "JSON डेटा",
+    "pdfTitle": "FireForm परिचालन सारांश · Q4 2026",
+    "pdfBadge": "PDF",
+    "pdfLine1": "कुल घटनाएँ: <strong>42</strong> · पूर्ण फ़ॉर्म: <strong>68</strong>",
+    "pdfLine2": "शीर्ष टेम्पलेट: ICS 201 (24), NFIRS-1 (19), ICS 202 (15)",
+    "pdfLine3": "हस्ताक्षरित दाखिलियाँ: <strong>94%</strong>",
+    "cards": [
+      {
+        "over": "लचीली आवृत्ति",
+        "title": "मासिक, त्रैमासिक या वार्षिक रोलअप",
+        "description": "रिपोर्ट टैब में ही कोई भी रिपोर्टिंग अवधि और वर्ष चुनें। FireForm दिनांक सीमाओं को लोकल रूप से सत्यापित करता है और स्टूडियो को अवरुद्ध किए बिना अतुल्यकालिक रूप से सारांश बनाता है।"
+      },
+      {
+        "over": "दोनों दर्शकों के लिए निर्मित",
+        "title": "कमांड-रेडी PDF या मशीन-पठनीय JSON",
+        "description": "साफ़ PDF ब्रीफिंग सीधे प्रमुखों और निगरानी बोर्डों को भेजें, या नगरपालिका डैशबोर्ड और अनुपालन अभिलेखागार को फ़ीड करने के लिए संरचित JSON निर्यात करें।"
+      }
+    ],
+    "related": [
+      { "label": "सबमिशन और विश्लेषण", "to": "/products/submissions-analytics/" },
+      { "label": "टेम्पलेट पैक (ZIP)", "to": "/products/template-packs/" },
+      { "label": "बहुभाषी समर्थन", "to": "/products/languages/" }
+    ]
+  },
+  "profileContext": {
+    "crumb": "अधिकारी प्रोफ़ाइल संदर्भ",
+    "eyebrow": "अनुपालन और हस्ताक्षर",
+    "title": "अधिकारी प्रोफ़ाइल संदर्भ",
+    "lead": "सेटिंग्स में एक बार अपना नाम, रैंक, बैज नंबर, स्टेशन और एजेंसी विवरण सहेजें। FireForm हर फ़ॉर्म पर तैयारकर्ता और उत्तरदाता फ़ील्ड अपने आप भर देता है—भले ही आप अपने डिक्टेशन में उनका उल्लेख न करें।",
+    "secondaryCta": "डिजिटल हस्ताक्षर",
+    "previewAria": "अधिकारी प्रोफ़ाइल ऑटो-फ़िल पूर्वावलोकन",
+    "winTitle": "प्रोफ़ाइल → फ़ॉर्म संदर्भ",
+    "winBadge": "ऑटो-इंजेक्टेड",
+    "rows": [
+      { "label": "पूरा नाम", "value": "कैप्टन Dana Ortiz", "mono": false },
+      { "label": "पद / रैंक", "value": "घटना कमांडर", "mono": false },
+      { "label": "एजेंसी / यूनिट", "value": "Santa Cruz Fire · Engine 14", "mono": false },
+      { "label": "बैज / ID", "value": "SCFD-4192", "mono": true }
+    ],
+    "footer": "सभी चयनित PDF में <strong>तैयारकर्ता</strong>, <strong>पद/शीर्षक</strong> और <strong>एजेंसी</strong> को अपने आप भरता है।",
+    "cards": [
+      {
+        "over": "संक्षिप्त डिक्टेशन",
+        "title": "अपने बैज नंबर पर नहीं, घटना पर ध्यान दें",
+        "description": "हर कॉल के बाद उत्तरदाताओं को अपनी एजेंसी, यूनिट और पद बोलने की ज़रूरत नहीं होनी चाहिए। अपनी प्रोफ़ाइल एक बार सेट करें और हर फ़ॉर्म को सटीक उत्तरदाता मेटाडेटा प्राप्त करने दें।"
+      },
+      {
+        "over": "लचीले ओवरराइड",
+        "title": "विवरण की जानकारी को हमेशा प्राथमिकता मिलती है",
+        "description": "यदि किसी और ने रिपोर्ट तैयार की है या आप अपने घटना विवरण में किसी अन्य यूनिट का उल्लेख करते हैं, तो FireForm आपके बोले गए या टाइप किए गए संदर्भ को सहेजे गए डिफ़ॉल्ट पर प्राथमिकता देता है।"
+      }
+    ],
+    "related": [
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" },
+      { "label": "डिजिटल प्रमाणपत्र हस्ताक्षर", "to": "/products/digital-signing/" },
+      { "label": "बहुभाषी समर्थन", "to": "/products/languages/" }
+    ]
+  },
+  "serviceAnalyzer": {
+    "crumb": "सेवा स्थिति विश्लेषक",
+    "eyebrow": "AI और अवसंरचना",
+    "title": "सेवा स्थिति विश्लेषक",
+    "lead": "लाइव पोर्ट पहुँच और मिलीसेकंड लेटेंसी के साथ हर लोकल सेवा—API बैकएंड, डेटाबेस, llama.cpp, Whisper और Ollama—की जाँच करने के लिए FireForm के शीर्ष बार में स्थिति संकेतक पर क्लिक करें।",
+    "secondaryCta": "LLM प्रदाता",
+    "previewAria": "सेवा स्थिति विश्लेषक कंसोल",
+    "winTitle": "सेवा निदान",
+    "winBadge": "सभी मुख्य सेवाएँ स्वस्थ",
+    "rows": [
+      { "name": "बैकएंड API", "endpoint": ":8000", "latency": "4 ms", "pill": "कनेक्टेड", "ok": true },
+      { "name": "डेटाबेस", "endpoint": "SQLite / 5432", "latency": "1 ms", "pill": "कनेक्टेड", "ok": true },
+      { "name": "llama.cpp", "endpoint": ":8080/v1", "latency": "2 ms", "pill": "कनेक्टेड", "ok": true },
+      { "name": "Whisper ASR", "endpoint": ":9000", "latency": "6 ms", "pill": "कनेक्टेड", "ok": true },
+      { "name": "Ollama", "endpoint": ":11434", "latency": null, "pill": "अक्षम", "ok": false }
+    ],
+    "over": "अंतर्निहित अवलोकनीयता",
+    "heading": "कुछ ही सेकंड में पोर्ट या मॉडल समस्याओं का निदान करें।",
+    "steps": [
+      {
+        "num": "1",
+        "title": "स्वचालित स्वास्थ्य जाँच",
+        "description": "एक साथ <code>/health</code>, डेटाबेस क्वेरी प्रतिक्रिया, लोकल LLM मॉडल टैग और Whisper साइडकार उपलब्धता की जाँच करता है।"
+      },
+      {
+        "num": "2",
+        "title": "स्पष्ट स्थिति बैज",
+        "description": "कनेक्टेड, अवनत, अक्षम और पहुँच से बाहर के बीच अंतर करता है ताकि अक्षम की गई वैकल्पिक सेवाएँ कभी झूठे अलार्म न दें।"
+      },
+      {
+        "num": "3",
+        "title": "कस्टम पोर्ट और URL टेस्टर",
+        "description": "सहेजने से पहले कस्टम OpenAI-संगत एंडपॉइंट को सत्यापित करने के लिए मोडल के अंदर ही कोई भी लोकल पोर्ट नंबर या LAN URL दर्ज करें।"
+      }
+    ],
+    "related": [
+      { "label": "LLM प्रदाता और मॉडल", "to": "/products/llm-providers/" },
+      { "label": "वॉइस-टू-टेक्स्ट पहचान", "to": "/products/voice-recognition/" },
+      { "label": "सबमिशन और विश्लेषण", "to": "/products/submissions-analytics/" }
+    ]
+  },
+  "submissionsAnalytics": {
+    "crumb": "सबमिशन और विश्लेषण",
+    "eyebrow": "विश्लेषण और निर्यात",
+    "title": "सबमिशन और विश्लेषण",
+    "lead": "प्रत्येक पूर्ण घटना दाखिली को ट्रैक करें, घटना के नाम या टेम्पलेट द्वारा पिछले सबमिशन खोजें, फ़ील्ड-स्तरीय इतिहास की जाँच करें और एक क्लिक में हस्ताक्षरित PDF या पूर्ण ZIP बंडल फिर से निर्यात करें।",
+    "secondaryCta": "आवधिक रिपोर्ट देखें",
+    "previewAria": "सबमिशन और विश्लेषण डैशबोर्ड पूर्वावलोकन",
+    "winTitle": "सबमिशन और विश्लेषण",
+    "winBadge": "लोकल SQLite",
+    "kpis": [
+      { "label": "सबमिशन", "value": "148" },
+      { "label": "हस्ताक्षरित PDF", "value": "139" },
+      { "label": "टेम्पलेट", "value": "11" },
+      { "label": "औसत भराव समय", "value": "32s" }
+    ],
+    "rows": [
+      { "name": "Empire Grade Fire", "template": " · ICS 201", "pill": "हस्ताक्षरित · PDF", "ok": true },
+      { "name": "Highway 9 MVA", "template": " · NFIRS-1", "pill": "निर्यातित · ZIP", "ok": false },
+      { "name": "Bonny Doon Brush", "template": " · ICS 202", "pill": "हस्ताक्षरित · PDF", "ok": true }
+    ],
+    "cards": [
+      {
+        "over": "ऑडिट योग्यता",
+        "title": "हर विवरण, फ़ील्ड मान और आउटपुट सुरक्षित",
+        "description": "उस समय तैयार की गई सटीक PDF के साथ मूल घटना विवरण की समीक्षा करने के लिए कोई भी ऐतिहासिक सबमिशन खोलें, या पाइपलाइन फिर से चलाए बिना व्यक्तिगत फ़ॉर्म फिर से डाउनलोड करें।"
+      },
+      {
+        "over": "डेटा स्वामित्व",
+        "title": "सुरक्षित पर्ज नियंत्रण के साथ 100% लोकल डेटाबेस",
+        "description": "विश्लेषण और सबमिशन रिकॉर्ड आपके लोकल डेस्कटॉप SQLite डेटाबेस या स्टेशन Postgres इंस्टेंस में रहते हैं—कभी भी तृतीय-पक्ष टेलीमेट्री क्लाउड में नहीं।"
+      }
+    ],
+    "related": [
+      { "label": "आवधिक रिपोर्ट", "to": "/products/periodic-reports/" },
+      { "label": "डिजिटल प्रमाणपत्र हस्ताक्षर", "to": "/products/digital-signing/" },
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" }
+    ]
+  },
+  "templatePacks": {
+    "crumb": "टेम्पलेट पैक (ZIP)",
+    "eyebrow": "अनुपालन और हस्ताक्षर",
+    "title": "टेम्पलेट पैक (ZIP)",
+    "lead": "PDF टेम्पलेट और उनके कस्टम फ़ील्ड स्कीमा को एक पोर्टेबल .zip संग्रह में बंडल करें। मानकीकृत ICS, NFIRS या नगरपालिका पैक विभिन्न स्टेशनों में साझा करें—यहाँ तक कि पूरी तरह से ऑफ़लाइन भी।",
+    "secondaryCta": "टेम्पलेट स्टूडियो खोलें",
+    "previewAria": "टेम्पलेट पैक ZIP बंडल एक्सप्लोरर",
+    "winTitle": "ics-wildland-pack-v1.zip",
+    "winBadge": "पोर्टेबल बंडल",
+    "rows": [
+      { "file": "manifest.json", "meta": "2.1 KB", "highlight": false },
+      { "file": "templates/ICS_201_Briefing.pdf", "meta": "PDF + स्कीमा", "highlight": true },
+      { "file": "templates/ICS_202_Objectives.pdf", "meta": "PDF + स्कीमा", "highlight": true },
+      { "file": "templates/ICS_209_Status.pdf", "meta": "PDF + स्कीमा", "highlight": true },
+      { "file": "templates/NFIRS_1_Basic.pdf", "meta": "PDF + स्कीमा", "highlight": true }
+    ],
+    "over": "स्टेशन-दर-स्टेशन वितरण",
+    "heading": "एक बार कॉन्फ़िगर करें, हर वाहन लैपटॉप पर परिनियोजित करें।",
+    "steps": [
+      {
+        "num": "1",
+        "title": "तैयार और परिष्कृत करें",
+        "description": "टेम्पलेट स्टूडियो में अपनी एजेंसी की PDF और फ़ील्ड विवरण तब तक तैयार करें जब तक प्रत्येक फ़ील्ड साफ़-सुथरे ढंग से मैप न हो जाए।"
+      },
+      {
+        "num": "2",
+        "title": ".zip के रूप में निर्यात करें",
+        "description": "मूल PDF और उनके सत्यापित मेटाडेटा स्कीमा वाला एक एकल संपीड़ित पैक डाउनलोड करें।"
+      },
+      {
+        "num": "3",
+        "title": "ऑफ़लाइन आयात करें",
+        "description": "एयर-गैप्ड लैपटॉप पर किसी भी FireForm टेम्पलेट लाइब्रेरी में .zip छोड़ दें—कोई इंटरनेट या रजिस्ट्री आवश्यक नहीं।"
+      }
+    ],
+    "related": [
+      { "label": "टेम्पलेट स्टूडियो", "to": "/products/template-studio/" },
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" },
+      { "label": "आवधिक रिपोर्ट", "to": "/products/periodic-reports/" }
+    ]
+  },
+  "templateStudio": {
+    "crumb": "टेम्पलेट स्टूडियो",
+    "eyebrow": "इनटेक और निष्कर्षण",
+    "title": "टेम्पलेट स्टूडियो",
+    "lead": "कोई भी भरने योग्य एजेंसी PDF अपलोड करें और हर फ़ील्ड को विज़ुअल रूप से जाँचें। लेबल बदलें, निष्कर्षण संकेत जोड़ें, चेकबॉक्स समूहित करें और अपनी टीम द्वारा एक भी रिपोर्ट भरने से पहले स्कीमा सत्यापित करें।",
+    "secondaryCta": "टेम्पलेट पैक देखें",
+    "previewAria": "टेम्पलेट स्टूडियो विज़ुअल फ़ील्ड इंस्पेक्टर",
+    "winTitle": "टेम्पलेट बिल्डर · ICS_201.pdf",
+    "winBadge": "42 फ़ील्ड पाए गए",
+    "fields": [
+      { "tag": "text · incident_name", "label": "1. घटना का नाम" },
+      { "tag": "date_time · initiated_at", "label": "3. आरंभ तिथि / समय" },
+      { "tag": "signature · prepared_sig", "label": "6. तैयारकर्ता के हस्ताक्षर" }
+    ],
+    "inspectorTitle": "स्कीमा इंस्पेक्टर",
+    "inspectorFormat": "JSON",
+    "inspectorRows": [
+      { "label": "फ़ील्ड ID", "value": "incident_name", "kind": "mono" },
+      { "label": "प्रकार", "value": "टेक्स्ट", "kind": "pill" },
+      { "label": "आवश्यक", "value": "हाँ", "kind": "plain" },
+      { "label": "संकेत", "value": "आधिकारिक घटना शीर्षक", "kind": "muted" }
+    ],
+    "over": "स्थानीय फ़ॉर्म के लिए निर्मित",
+    "heading": "कोड लिखे बिना प्रत्येक एजेंसी PDF को कस्टमाइज़ करें।",
+    "bentoOver": "स्वचालित AcroForm पार्सिंग",
+    "bentoTitle": "किसी भी मानक PDF से त्वरित फ़ील्ड खोज",
+    "bentoDescription": "ICS, NFIRS, नगरपालिका निरीक्षण या क्षेत्रीय आपातकालीन PDF डालें। टेम्पलेट स्टूडियो मौजूदा AcroForm विजेट, निर्देशांक और प्रकारों को एक संपादन योग्य स्कीमा में पढ़ता है।",
+    "badges": ["टेक्स्ट", "चेकबॉक्स", "रेडियो ग्रुप", "हस्ताक्षर", "ड्रॉपडाउन"],
+    "sideCards": [
+      {
+        "title": "मनुष्य-पठनीय फ़ील्ड संकेत",
+        "description": "<code>txt_14a</code> जैसे अस्पष्ट PDF विजेट नामों को स्पष्ट विवरण दें ताकि सभी टीमों में निष्कर्षण सटीक बना रहे।"
+      },
+      {
+        "title": "AI फ़ॉर्म फ़िलर पर एक-क्लिक टॉगल",
+        "description": "बदलावों का तुरंत परीक्षण करने के लिए स्टूडियो और कार्यस्थल के अंदर टेम्पलेट बिल्डर और AI फ़ॉर्म फ़िलर के बीच आसानी से स्विच करें।"
+      }
+    ],
+    "related": [
+      { "label": "टेम्पलेट पैक (ZIP)", "to": "/products/template-packs/" },
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" },
+      { "label": "डिजिटल प्रमाणपत्र हस्ताक्षर", "to": "/products/digital-signing/" }
+    ]
+  },
+  "voiceRecognition": {
+    "crumb": "वॉइस-टू-टेक्स्ट पहचान",
+    "eyebrow": "इनटेक और निष्कर्षण",
+    "title": "वॉइस-टू-टेक्स्ट पहचान",
+    "lead": "सीधे FireForm में घटना नोट्स बोलकर दर्ज करें या रिकॉर्ड किया गया रेडियो ऑडियो डालें। लोकल Whisper ट्रांसक्रिप्शन बाहरी क्लाउड पर ऑडियो भेजे बिना आपके डिवाइस पर ही भाषण को साफ़ संपादन योग्य टेक्स्ट में बदलता है।",
+    "secondaryCta": "फ़ॉर्म भरना देखें",
+    "badges": [".wav", ".mp3", ".m4a", ".ogg", ".webm", "लोकल Whisper साइडकार"],
+    "previewAria": "लाइव डिक्टेशन पूर्वावलोकन",
+    "winTitle": "Whisper लोकल · स्ट्रीम",
+    "winBadge": "रिकॉर्डिंग · EN",
+    "transcript": "“Engine 14 dispatched 14:05 on December 12 to a vegetation fire off Empire Grade Road near Bonny Doon. Incident name Empire Grade Fire, CA-CZU-004512. Captain Dana Ortiz assumed command...”",
+    "privacyLeft": "ऑडियो 100% लोकल रूप से प्रोसेस किया गया",
+    "privacyRight": "0 बाइट्स बाहर भेजे गए",
+    "shotAlt": "ICS 201 के साथ घटना विवरण पैनल में डिक्टेट बटन दिखाता FireForm स्टूडियो",
+    "shotCaption": "स्टूडियो और कार्यस्थल · सीधे अपनी PDF के बगल में बोलकर लिखवाएं",
+    "shotTag": "ICS 201",
+    "over": "दो इनटेक मोड",
+    "heading": "लाइव बोलें या फ़ील्ड रिकॉर्डिंग ट्रांसक्राइब करें।",
+    "description": "चाहे आप स्टेशन लौटने के तुरंत बाद बोलकर लिखवा रहे हों या घटना के बाद का वॉइस मेमो आयात कर रहे हों, Whisper सीधे घटना विवरण संपादक में फ़ीड करता है ताकि आप भरने से पहले हर शब्द की पुष्टि कर सकें।",
+    "items": [
+      "<strong>रीयल-टाइम स्ट्रीमिंग:</strong> लाइव माइक्रोफ़ोन फ़ीडबैक के साथ बोलते ही शब्द दिखाई देते हैं।",
+      "<strong>बहुभाषी पहचान:</strong> टूल बदले बिना अंग्रेज़ी, स्पेनिश और कैटलन समझता है।",
+      "<strong>स्टेशन-रेडी गोपनीयता:</strong> बंडल किए गए डेस्कटॉप Whisper साइडकार या लोकल Docker सेवा के माध्यम से चलता है।"
+    ],
+    "related": [
+      { "label": "स्वचालित फ़ॉर्म भरना", "to": "/products/form-filling/" },
+      { "label": "बहुभाषी समर्थन", "to": "/products/languages/" },
+      { "label": "सेवा स्थिति विश्लेषक", "to": "/products/service-analyzer/" }
+    ]
+  }
+}

@@ -3106,6 +3106,31 @@ html {
   }
 }
 
+/* System font fallbacks for Simplified Chinese and Hindi */
+html:lang(zh) body {
+  font-family:
+    Inter,
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans CJK SC",
+    "Source Han Sans SC",
+    "WenQuanYi Micro Hei",
+    -apple-system,
+    sans-serif;
+}
+html:lang(hi) body {
+  font-family:
+    Inter,
+    "Kohinoor Devanagari",
+    "Noto Sans Devanagari",
+    "Nirmala UI",
+    "Mangal",
+    "Devanagari Sangam MN",
+    -apple-system,
+    sans-serif;
+}
+
 /* Language switcher & accessibility helper */
 .sr-only {
   position: absolute;

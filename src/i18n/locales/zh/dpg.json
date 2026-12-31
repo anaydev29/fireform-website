@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "经认证的数字公共产品",
+    "badgeText": "数字公共产品联盟（DPGA）",
+    "title": "数字公共产品与可持续发展目标（SDG）关联性",
+    "subtitleBefore": "数字公共产品联盟（DPGA）",
+    "subtitleLink": "已将 FireForm 认证为数字公共产品",
+    "subtitleAfter": "。本页说明了它与联合国可持续发展目标的关联，以及它如何满足 DPG 标准。"
+  },
+  "sdgs": {
+    "heading": "相关的可持续发展目标",
+    "targetLabel": "具体目标",
+    "contributionLabel": "FireForm 的贡献：",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "SDG 16：和平、正义与强大机构",
+        "target": "目标 16.6：",
+        "targetText": "在各级建立有效、负责和透明的机构。",
+        "contribution": "应急人员往往需要针对同一事件填写多个机构的表单。FireForm 根据一段描述即可填充所有表单，确保同一事实只需录入一次，并在每份表单上保持一致。"
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "SDG 11：可持续城市和社区",
+        "target": "目标 11.b：",
+        "targetText": "增加实施综合防灾减灾与韧性建设政策的城市数量。",
+        "contribution": "减少重复录入同一报告的时间，让一线应急人员有更多精力投入训练、预防和现场响应。"
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "SDG 9：产业、创新和基础设施",
+        "target": "目标 9.4：",
+        "targetText": "升级基础设施，使系统更高效利用资源且环境友好。",
+        "contribution": "FireForm 是一款免费开源软件，搭配开放权重 AI 模型即可在普通电脑上运行，使各机构无需购置新基础设施或软件许可即可实现文书工作现代化。"
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "明确的所有权与问责制",
+    "p1": "根据数字公共产品联盟（DPGA）对开源软件的要求，FireForm 项目及其全部产出资产的所有权与问责机制均已明确界定。",
+    "p2Label": "责任主体：",
+    "p2Text": "软件代码及内容的知识产权与版权归最初的核心创作者所有：Juan Álvarez Sánchez、Manuel Carriedo Garrido、Vincent Harkins、Marc Vergés 和 Jan Sans。",
+    "p3": "上述所有权在我们的各项项目资产中均有公开记录且可供核验：",
+    "li1Label": "软件许可证：",
+    "li1Before": "详见我们公开的 ",
+    "li1Link": "MIT 许可证",
+    "li1After": "。",
+    "li2Label": "源代码仓库：",
+    "li2Before": "在我们的 ",
+    "li2Link": "GitHub README 页面",
+    "li2After": " 中有明确声明。",
+    "li3Label": "官方网站：",
+    "li3Text": "记录于本官方项目网站。"
+  },
+  "independence": {
+    "heading": "平台独立性与开放标准",
+    "p1": "FireForm 不包含任何会限制其 MIT 许可证的强制性专有依赖或闭源组件。",
+    "items": {
+      "frontend": "<strong>前端：</strong>React、Electron、Node.js（声明于 <code>package.json</code>）。",
+      "backend": "<strong>后端：</strong>Python 与 FastAPI，默认使用 SQLite，亦支持 PostgreSQL（声明于 <code>requirements.txt</code>）。",
+      "ai": "<strong>AI 系统：</strong>使用开放权重模型的 Ollama（默认 <code>qwen2.5:3b</code>），或 llama.cpp 及任何 OpenAI 兼容服务器，服务器地址由用户自行设置。云端提供商（Gemini、OpenAI、Anthropic）为可选项，仅在用户添加 API 密钥时使用。",
+      "voice": "<strong>语音转写：</strong>本地运行的 faster-whisper。"
+    },
+    "sbomLabel": "依赖关系图（SBOM）：",
+    "sbomBefore": "您可以在我们的 ",
+    "sbomLink": "GitHub 仓库",
+    "sbomAfter": " 查看完整的依赖关系图。"
+  },
+  "extraction": {
+    "heading": "数据提取机制",
+    "p1": "数字公共产品必须支持以非专有格式提取或导入数据与内容。在 FireForm 中：",
+    "items": [
+      {
+        "label": "JSON：",
+        "text": "模型提取的数值均以 JSON 结构化格式保存。"
+      },
+      {
+        "label": "PDF：",
+        "text": "填写完成的表单为保存在您电脑上的标准 PDF 文件。"
+      },
+      {
+        "label": "开放存储：",
+        "text": "模板和提交记录默认存储在 SQLite 数据库中（亦支持 PostgreSQL），两者均可使用标准工具直接读取。"
+      },
+      {
+        "label": "API 访问：",
+        "text": "本地 FastAPI 后端提供 REST 接口，支持以编程方式访问。"
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "隐私设计原则与无害原则",
+    "p1": "事件报告通常包含个人与医疗信息。FireForm 默认在本地运行：使用本地模型时，叙述内容、模板和已填写的表单均保存在您的电脑上。",
+    "p2": "如果用户选择云端提供商或另一台机器上的模型服务器，FireForm 会将事件文本和表单字段发送至该服务。天气与地址查询会发送位置数据。首次运行时会下载 AI 模型。FireForm 没有中心服务器，也不收集遥测数据。本地处理有助于机构履行 HIPAA、CCPA 和 GDPR 等法规下的自身义务；FireForm 本身未获得上述任何法规的认证。",
+    "cta": "隐私政策"
+  }
+}
