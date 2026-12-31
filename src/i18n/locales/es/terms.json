@@ -1,0 +1,53 @@
+{
+  "header": {
+    "badgeStars": "Código abierto, MIT",
+    "badgeText": "Software de servicio público",
+    "title": "Términos de servicio",
+    "subtitle": "Al descargar, instalar o utilizar FireForm aceptas los siguientes términos. Léelos detenidamente.",
+    "updated": "Última actualización: octubre de 2026"
+  },
+  "s1": {
+    "heading": "1. Aceptación de los términos",
+    "p1": "Estos Términos de servicio («Términos») regulan tu acceso y uso de la aplicación FireForm, su código fuente, documentación y materiales relacionados (en conjunto, el «Software»). Al utilizar el Software confirmas que tienes al menos 18 años (o la mayoría de edad en tu jurisdicción) y autoridad legal para aceptar estos Términos en tu nombre o en el de la organización que representas."
+  },
+  "s2": {
+    "heading": "2. Licencia de código abierto",
+    "p1": "FireForm se publica bajo la <strong>licencia MIT</strong>. Puedes usar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar o vender copias del Software conforme a las condiciones del archivo LICENSE incluido en cada distribución y disponible en nuestro <licenseLink>repositorio de GitHub</licenseLink>.",
+    "p2": "Nada en estos Términos restringe los derechos otorgados por la licencia MIT; su único objetivo es aclarar responsabilidades y limitaciones no cubiertas por dicha licencia."
+  },
+  "s3": {
+    "heading": "3. Uso permitido",
+    "p1": "Puedes utilizar FireForm para cualquier fin lícito, incluido:",
+    "items": [
+      "Uso interno por servicios de emergencia, agencias de seguridad pública y cuerpos de bomberos.",
+      "Proyectos de investigación, académicos y sin ánimo de lucro.",
+      "Despliegues comerciales, siempre que cumplas los requisitos de atribución de la licencia MIT.",
+      "Desarrollo de obras derivadas o integraciones, sujeto a los términos de la licencia MIT."
+    ]
+  },
+  "s4": {
+    "heading": "4. Uso prohibido",
+    "p1": "No debes utilizar FireForm para:",
+    "items": [
+      "Infringir ninguna ley o normativa aplicable, incluidas las relativas a protección de datos, privacidad e informes de seguridad pública.",
+      "Generar intencionadamente informes de incidentes falsos, fraudulentos o engañosos.",
+      "Infringir los derechos de propiedad intelectual de terceros.",
+      "Introducir malware, exploits u otro código dañino en el Software o sus dependencias.",
+      "Utilizar el Software de manera que ponga en peligro la salud o seguridad de cualquier persona."
+    ]
+  },
+  "s5": {
+    "heading": "5. Sin garantía y limitación de responsabilidad",
+    "p1": "EL SOFTWARE SE PROPORCIONA <strong>«TAL CUAL»</strong>, SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUIDAS, ENTRE OTRAS, LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO Y NO INFRACCIÓN.",
+    "p2": "EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO LOS COLABORADORES, MANTENEDORES, PATROCINADORES U ORGANIZACIONES AFILIADAS DE FIREFORM SERÁN RESPONSABLES DE DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENTES O PUNITIVOS DERIVADOS DEL USO O LA IMPOSIBILIDAD DE USO DEL SOFTWARE."
+  },
+  "s6": {
+    "heading": "6. Contenido generado por el usuario y componentes de terceros",
+    "p1": "Por defecto, FireForm procesa los datos en tu dispositivo local. Conservas la plena propiedad de todos los partes de incidentes, plantillas, grabaciones de voz y cualquier otro dato que crees o importes. No accedemos ni almacenamos tus datos. Si eliges un proveedor de IA en la nube opcional o usas las consultas de clima o dirección, los datos necesarios para esa solicitud se envían a ese tercero (consulta la <privacyLink>Política de privacidad</privacyLink>).",
+    "p2": "FireForm se integra con software de terceros, incluidos Ollama para inferencia LLM local y faster-whisper para transcripción de voz local. El uso de esos componentes se rige por sus respectivas licencias."
+  },
+  "s7": {
+    "heading": "7. Contacto",
+    "p1": "Si tienes preguntas sobre estos Términos, contacta con los mantenedores principales a través de nuestro <repoLink>repositorio de GitHub</repoLink>."
+  }
+}

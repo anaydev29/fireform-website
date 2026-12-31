@@ -1,0 +1,423 @@
+{
+  "common": {
+    "brandName": "FireForm",
+    "skipToContent": "Skip to content",
+    "github": "GitHub",
+    "download": "Download",
+    "discord": "Discord",
+    "linkedin": "LinkedIn",
+    "readArrow": "Read →",
+    "viewArrow": "View →",
+    "breadcrumbAria": "Breadcrumb"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català"
+  },
+  "nav": {
+    "mainAria": "Main",
+    "menuAria": "Navigation menu",
+    "products": "Products",
+    "howItWorks": "How it works",
+    "gsoc": "GSoC",
+    "about": "About",
+    "contactUs": "Contact us"
+  },
+  "megaProducts": {
+    "title": "FireForm Platform",
+    "subtitle": "Open any module to see how it fits your workflow.",
+    "badge": "v1.1.3 · Local-first",
+    "groups": {
+      "intake": "Intake & Extraction",
+      "ai": "AI & Infrastructure",
+      "insights": "Insights & Exports",
+      "compliance": "Compliance & Signing"
+    },
+    "items": {
+      "voice": {
+        "title": "Voice-to-Text Recognition",
+        "sub": "Offline Whisper dictation & live streaming"
+      },
+      "formFilling": {
+        "title": "Automated Form Filling",
+        "sub": "One narrative into complete PDFs"
+      },
+      "templateStudio": {
+        "title": "Template Studio",
+        "sub": "Visual PDF field & schema workspace"
+      },
+      "llmProviders": {
+        "title": "LLM Providers & Models",
+        "sub": "Bundled llama.cpp, Ollama & cloud APIs"
+      },
+      "serviceAnalyzer": {
+        "title": "Service Status Analyzer",
+        "sub": "Live port, latency & health diagnostics"
+      },
+      "languages": {
+        "title": "Multi-Language Support",
+        "sub": "English, Spanish & Catalan UI and prompts"
+      },
+      "submissions": {
+        "title": "Submissions & Analytics",
+        "sub": "Audit history, search & activity trends"
+      },
+      "digitalSigning": {
+        "title": "Digital Certificate Signing",
+        "sub": "OS-native cryptographic PDF signatures"
+      },
+      "profileContext": {
+        "title": "Officer Profile Context",
+        "sub": "Auto-populate badge, role & agency info"
+      },
+      "templatePacks": {
+        "title": "Template Packs (ZIP)",
+        "sub": "Import & export predefined form bundles"
+      },
+      "periodicReports": {
+        "title": "Periodic Reports",
+        "sub": "Monthly, quarterly & annual PDF/JSON summaries"
+      }
+    },
+    "footText": "All modules ship together in the free open-source desktop app.",
+    "footLink": "Explore all modules"
+  },
+  "megaAbout": {
+    "title": "About FireForm",
+    "subtitle": "Team, recognition, contributing, and governance.",
+    "badge": "Digital Public Good",
+    "groups": {
+      "organization": "Organization",
+      "community": "Community & Legal"
+    },
+    "items": {
+      "team": {
+        "title": "Team & Founders",
+        "sub": "Founders, maintainers & contributors"
+      },
+      "news": {
+        "title": "News & Press",
+        "sub": "UN Reboot the Earth, UC Davis & LinkedIn"
+      },
+      "dpga": {
+        "title": "DPGA Registry",
+        "sub": "Official Digital Public Good listing"
+      },
+      "contribute": {
+        "title": "How to Contribute",
+        "sub": "Discord, GSoC & open repositories"
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "sub": "Local-first data & zero telemetry"
+      },
+      "terms": {
+        "title": "Terms & MIT License",
+        "sub": "Open-source usage & terms"
+      }
+    },
+    "footText": "Open-source Digital Public Good · MIT License",
+    "footLink": "View full About page"
+  },
+  "footer": {
+    "products": "Products",
+    "dpg": "Digital Public Good",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "releaseNotes": "Release notes",
+    "discord": "Discord",
+    "github": "GitHub",
+    "copyright": "© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT."
+  },
+  "home": {
+    "hero": {
+      "awardText": "1st place · Reboot the Earth",
+      "awardLink": "Digital Public Good",
+      "headingLine1": "Report once,",
+      "headingHighlight": "file everywhere.",
+      "description": "Type or dictate one incident report. FireForm's AI runs on your computer by default and fills your PDF forms from those notes, so you can review them before you file.",
+      "ctaDownload": "Download free",
+      "ctaHowItWorks": "How it works",
+      "stats": {
+        "voice": "Voice or text",
+        "local": "Local by default",
+        "openSource": "Open source"
+      }
+    },
+    "demo": {
+      "groupAria": "Illustrative sample fields",
+      "sampleFieldsSuffix": "· Sample fields",
+      "prevFormAria": "Previous form",
+      "nextFormAria": "Next form",
+      "previewLeft": "Sample incident",
+      "previewRight": "FireForm \u00a0 / \u00a0 Preview",
+      "animationGroupAria": "Sample form animation",
+      "pauseAria": "Pause animation",
+      "playAria": "Play animation",
+      "replayAria": "Replay animation",
+      "readyForReview": "Sample filled · Ready for review",
+      "ics201": {
+        "code": "ICS 201",
+        "title": "Incident briefing (ICS 201)",
+        "f1Label": "1. Incident name",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "“Empire Grade Fire, DEMO-2026-0001.”",
+        "f2Label": "2. Incident number",
+        "f2Value": "DEMO-2026-0001",
+        "f3Label": "3. Date and time initiated",
+        "f3Value": "December 12, 14:05",
+        "f3Narrative": "“December 12 at 14:05.”",
+        "f7Label": "7. Current and planned objectives",
+        "f7Value": "Hold the fire south of Felton Empire Road and protect the power line corridor.",
+        "f7Narrative": "“Protect the power line corridor.”",
+        "f8Heading": "8. Current and planned actions",
+        "f8Row1Time": "14:05",
+        "f8Row1Text": "Engine 14 dispatched",
+        "f8Row1Narrative": "“Engine 14 dispatched at 14:05.”",
+        "f8Row2Time": "14:18",
+        "f8Row2Text": "Captain Ortiz assumed command",
+        "f8Row2Narrative": "“At 14:18, Captain Ortiz took over.”",
+        "f6Label": "6. Prepared by",
+        "f6Value": "Dana Ortiz",
+        "f6Narrative": "“Prepared by Captain Dana Ortiz.”",
+        "f6PosLabel": "Position",
+        "f6PosValue": "Captain"
+      },
+      "ics209": {
+        "code": "ICS 209",
+        "title": "Incident status summary (ICS 209)",
+        "f1Label": "1. Incident name",
+        "f1Value": "Empire Grade Fire",
+        "f1Narrative": "“Empire Grade Fire, DEMO-2026-0001.”",
+        "f2Label": "2. Incident number",
+        "f2Value": "DEMO-2026-0001",
+        "f4Label": "4. Incident commander",
+        "f4Value": "Dana Ortiz",
+        "f4Narrative": "“Captain Dana Ortiz took command.”",
+        "locLabel": "Location",
+        "locValue": "Off Empire Grade Road near Bonny Doon, Santa Cruz County.",
+        "locNarrative": "“Off Empire Grade Road, Bonny Doon.”",
+        "condHeading": "Incident conditions",
+        "cond1Key": "Size",
+        "cond1Val": "About 3 acres",
+        "cond1Narrative": "“About three acres.”",
+        "cond2Key": "Wind",
+        "cond2Val": "Southwest, 8 mph",
+        "cond2Narrative": "“Southwest wind at eight mph.”",
+        "countyLabel": "County",
+        "countyValue": "Santa Cruz",
+        "countyNarrative": "“Santa Cruz County, California.”",
+        "stateLabel": "State",
+        "stateValue": "California"
+      }
+    },
+    "partners": {
+      "un": "United Nations",
+      "ucsc": "UC Santa Cruz",
+      "calFire": "CAL FIRE",
+      "salesforce": "Salesforce",
+      "gsoc": "Google Summer of Code",
+      "dpga": "Digital Public Goods Alliance"
+    },
+    "howItWorks": {
+      "over": "How it works",
+      "heading": "Describe, fill, review.",
+      "groupAria": "Studio walkthrough",
+      "enlargeAria": "Enlarge screenshot",
+      "enlarge": "Enlarge",
+      "caption": "Studio preview · v1.1.3 development build",
+      "steps": [
+        {
+          "title": "Describe the incident",
+          "description": "Type or dictate what happened. FireForm transcribes dictation on your computer.",
+          "alt": "Incident notes in FireForm Studio"
+        },
+        {
+          "title": "Fill the form",
+          "description": "Choose a template. The model uses your notes to fill in the fields it can identify.",
+          "alt": "FireForm Studio filling the example ICS 201"
+        },
+        {
+          "title": "Review and export",
+          "description": "Check the filled PDF, correct any mistakes and add missing details before sharing.",
+          "alt": "Completed sample fields in the ICS 201 in FireForm Studio"
+        }
+      ]
+    },
+    "lightbox": {
+      "dialogAria": "FireForm Studio example",
+      "prevAria": "Previous screenshot",
+      "nextAria": "Next screenshot",
+      "zoomAria": "Toggle zoom",
+      "closeAria": "Close",
+      "screenshotAria": "Screenshot",
+      "fallbackAlt": "Studio screenshot",
+      "counter": "{{label}} · {{current}} of {{total}}"
+    },
+    "features": {
+      "heading": "What’s in the app",
+      "items": {
+        "templates": {
+          "title": "PDF templates",
+          "description": "Use ICS forms 201 to 213 or add your own fillable PDF."
+        },
+        "localAi": {
+          "title": "Local AI",
+          "description": "Ollama with qwen2.5:3b is the default. You can also use llama.cpp or your own OpenAI-compatible server."
+        },
+        "cloud": {
+          "title": "Cloud options",
+          "description": "Gemini, OpenAI and Anthropic are used only if you add an API key. Your notes then go to that provider."
+        },
+        "storage": {
+          "title": "Local storage",
+          "description": "Files are saved locally. Weather and address lookups go online only when you click them."
+        }
+      }
+    },
+    "downloadBand": {
+      "heading": "Get FireForm",
+      "description": "Free and open source for macOS, Windows and Linux.",
+      "ctaPlatform": "Choose your platform",
+      "ctaTutorial": "Installation Tutorial"
+    },
+    "team": {
+      "over": "The team",
+      "heading": "Who builds FireForm?",
+      "descriptionBefore": "FireForm won first place at ",
+      "rebootLink": "Reboot the Earth",
+      "descriptionAfter": ", hosted by the United Nations and UC Santa Cruz. The original team included Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés and Jan Sans. Salesforce provided mentorship.",
+      "marc": {
+        "name": "Marc Vergés",
+        "role": "Desktop app and AI pipeline",
+        "alt": "Marc Vergés, FireForm co-creator",
+        "linkedinAria": "Marc Vergés on LinkedIn"
+      },
+      "vincent": {
+        "name": "Vincent Harkins",
+        "role": "Benchmarks and field mapping",
+        "alt": "Vincent Harkins, FireForm co-creator",
+        "linkedinAria": "Vincent Harkins on LinkedIn"
+      },
+      "maintainers": {
+        "name": "Maintainers",
+        "role": "Chetan R, Abhishek Kumar and Ali Usman"
+      },
+      "contributors": {
+        "name": "Contributors",
+        "role": "Volunteers and Google Summer of Code contributors"
+      }
+    },
+    "gsoc": {
+      "over": "Google Summer of Code",
+      "heading": "GSoC ’26 with the United Nations OICT",
+      "description": "Under the United Nations Office of Information and Communication Technology, GSoC ’26 contributors Abhishek Kumar and Chetan R helped turn FireForm from an early prototype into a production-ready Digital Public Good—and stayed on as core maintainers.",
+      "orgsAria": "Google Summer of Code and United Nations OICT",
+      "gsocLogoAlt": "Google Summer of Code logo",
+      "unLogoAlt": "United Nations logo",
+      "orgTitle": "UN OICT · GSoC ’26",
+      "orgMentors": "Mentors: Marc Vergés & Vincent Harkins",
+      "badge": "UN OICT",
+      "chetan": {
+        "initials": "CR",
+        "name": "Chetan R",
+        "role": "GSoC ’26 Contributor → Maintainer",
+        "project": "“FireForm: An Open Source ‘Report Once, File Everywhere’ System for First Responders”",
+        "quote": "“Starting from an API contract agreed on before any code was written taught me how real open-source systems scale. Splitting the backend and client repositories, moving onto a production-grade database, and moving extraction and form generation to background jobs changed how I think about reliability—when first responders rely on software, every failure mode matters.”",
+        "meta": "Mentors: Marc Vergés, Vincent Harkins",
+        "link": "GSoC ’26 Archive →",
+        "tags": ["Python", "FastAPI", "Docker", "OpenAPI Contract", "Local LLM", "DevOps"]
+      },
+      "abhishek": {
+        "initials": "AK",
+        "name": "Abhishek Kumar",
+        "role": "GSoC ’26 Contributor → Maintainer",
+        "project": "Local LLM Extraction Pipelines, Benchmarking & Core Maintainership",
+        "quote": "“Working with the United Nations OICT and the FireForm team showed me that open-source engineering isn’t just about shipping features—it’s about designing offline-first tools that work under real hardware constraints. Seeing our pipeline reach 99.5% factual fidelity on ICS forms and mentoring new contributors completely changed how I approach public-interest software.”",
+        "meta": "Co-author on FireForm Research Paper",
+        "link": "Read Publication →",
+        "tags": ["LLM Pipelines", "ICS Benchmarks", "Python", "Research", "Code Review"]
+      },
+      "next": {
+        "heading": "GSoC ’27?",
+        "descriptionBefore": "Interested in contributing to FireForm in Google Summer of Code 2027? Join our Discord, explore open issues in ",
+        "descriptionMiddle": " and ",
+        "descriptionAfter": ", and help build open-source tools for first responders.",
+        "ctaDiscord": "Join Discord",
+        "ctaContribute": "How to Contribute"
+      }
+    },
+    "join": {
+      "over": "Community",
+      "heading": "Help build FireForm.",
+      "description": "Use incident forms? Tell us what would make them easier to fill out, or help improve the app.",
+      "ctaGithub": "GitHub",
+      "ctaGuide": "Contributing guide",
+      "meetingTitle": "Weekly community meeting",
+      "meetingDescription": "Meet the team and bring your questions. Check Discord for the current day and time.",
+      "ctaDiscord": "Join us on Discord"
+    },
+    "news": {
+      "over": "News & Press",
+      "heading": "In the news.",
+      "allLink": "All press & LinkedIn updates →",
+      "quote": "“Make something attainable and with a specific target audience. When you address a real need, even if it seems small, you can make a big impact.”",
+      "citeName": "Marc Vergés",
+      "citeRest": ", FireForm co-creator — UN Reboot the Earth AMA at UC Davis",
+      "items": {
+        "ucDavis": {
+          "logoAlt": "United Nations logo",
+          "meta": "UC Davis Library & UN OICT · Dec 2026",
+          "title": "Reboot the Earth comes to UC Davis: students build open source tools for fire and farms"
+        },
+        "ucsc": {
+          "logoAlt": "UC Santa Cruz logo",
+          "meta": "UC Santa Cruz News · Nov 2025",
+          "title": "AI solutions for wildfire mitigation at Reboot the Earth"
+        },
+        "dpga": {
+          "logoAlt": "Digital Public Goods Alliance logo",
+          "meta": "Digital Public Goods Alliance",
+          "title": "FireForm recognized in the official DPGA Registry"
+        }
+      }
+    },
+    "contact": {
+      "over": "Contact us",
+      "heading": "Questions, pilots, or press?",
+      "description": "Reach out for agency deployments, custom PDF form packs, media inquiries, or partnership discussions. Your email client opens directly with a pre-filled message.",
+      "ctaDirect": "Open email client",
+      "ctaAbout": "About & Press",
+      "nameLabel": "Name",
+      "namePlaceholder": "Capt. Dana Ortiz",
+      "orgLabel": "Department or Organization",
+      "orgPlaceholder": "Santa Cruz Fire / Volunteer",
+      "topicLabel": "Topic",
+      "topics": {
+        "deployment": "Agency deployment & pilot",
+        "general": "General question",
+        "press": "Press & media",
+        "contributor": "Contributing & GSoC",
+        "security": "Security & privacy"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us about your forms, hardware setup, or question...",
+      "submit": "Send inquiry",
+      "statusOpened": "Opening your email client with the prepared inquiry.",
+      "emailSubjectDefault": "[FireForm] General Inquiry",
+      "emailLineName": "Name: {{name}}",
+      "emailLineOrg": "Organization / Role: {{org}}",
+      "emailLineTopic": "Topic: {{topic}}"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Page Not Found — FireForm",
+    "badge": "404 · Page not found",
+    "title": "Page not found",
+    "description": "We couldn’t find the page you requested. Return to the FireForm homepage to explore the platform.",
+    "backHome": "Back to home",
+    "viewAllProducts": "Explore Products"
+  }
+}

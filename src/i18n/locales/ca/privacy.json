@@ -1,0 +1,59 @@
+{
+  "header": {
+    "badgeStars": "Privadesa des del disseny",
+    "badgeText": "Local per defecte",
+    "title": "Política de privadesa",
+    "subtitle": "FireForm és local per defecte. Amb un model d'IA local, les teves notes de l'incident, plantilles i formularis emplenats romanen al teu ordinador. Aquesta pàgina explica quan poden sortir dades."
+  },
+  "s1": {
+    "heading": "1. Arquitectura local-first",
+    "p1": "Per defecte, FireForm ho processa tot al teu ordinador. L'extracció d'informació usa un model de llenguatge gran (LLM) local mitjançant Ollama, i la transcripció de veu usa faster-whisper, també en local.",
+    "p2": "No operem servidors centrals que recullin les teves dades i FireForm no envia telemetria. No recopilem, processem ni compartim dades personals (PII).",
+    "p3": "Les dades només surten del teu ordinador en aquests casos:",
+    "items": [
+      {
+        "label": "Proveïdors d'IA al núvol (opcional):",
+        "text": "Si afegeixes una clau API per a Gemini, OpenAI o Anthropic i tries aquell proveïdor, el text de l'incident i els camps del formulari s'envien a aquell proveïdor i es regeixen per les seves condicions i política de privadesa."
+      },
+      {
+        "label": "Consultes de temps i adreça (opcional):",
+        "text": "Quan les utilitzes, FireForm envia la ubicació introduïda a Open-Meteo (temps) o OpenStreetMap Nominatim (adreça)."
+      },
+      {
+        "label": "Descàrregues:",
+        "text": "Al primer inici, FireForm descarrega el model d'IA mitjançant Ollama. A Windows, l'instal·lador també pot descarregar Ollama."
+      }
+    ]
+  },
+  "s2": {
+    "heading": "2. Recopilació i ús de dades",
+    "p1": "Les úniques dades que gestiona FireForm són les que tu introdueixes (notes de veu, notes de text i plantilles PDF) per omplir formularis. Es desen al teu ordinador en una base de dades local (SQLite per defecte) i com a fitxers. Mantens la propietat i el control total d'aquestes dades i pots eliminar-les o exportar-les en qualsevol moment.",
+    "p2": "Com que les dades romanen al teu dispositiu llevat que triïs un proveïdor al núvol o una consulta externa, la gestió del consentiment i les sol·licituds de drets corresponen a l'usuari o a l'organització que desplega l'eina (per exemple, un parc de bombers)."
+  },
+  "s3": {
+    "heading": "3. Legislació aplicable",
+    "p1": "FireForm no està certificat sota cap normativa de privadesa ni de dades sanitàries. Mantenir el processament en local pot ajudar les organitzacions a complir les seves pròpies obligacions, per exemple sota:",
+    "items": [
+      {
+        "label": "Health Insurance Portability and Accountability Act (HIPAA):",
+        "text": "Amb un model local, les dades sanitàries i d'emergències romanen al dispositiu. Fer servir un proveïdor al núvol les envia a aquell proveïdor; comprova els teus propis requisits abans de fer-ho."
+      },
+      {
+        "label": "California Consumer Privacy Act (CCPA) / CPRA:",
+        "text": "No compartim ni venem dades de consumidors."
+      },
+      {
+        "label": "Reglament General de Protecció de Dades (RGPD):",
+        "text": "El processament local evita transferències internacionals llevat que triïs un proveïdor al núvol o una consulta en línia."
+      }
+    ]
+  },
+  "s4": {
+    "heading": "4. Contacte",
+    "before": "Si tens qualsevol pregunta sobre aquesta Política de privadesa o sobre com gestiona FireForm les dades, contacta amb els mantenidors a través del nostre ",
+    "githubLink": "repositori de GitHub",
+    "middle": " o a ",
+    "discordLink": "Discord",
+    "after": "."
+  }
+}

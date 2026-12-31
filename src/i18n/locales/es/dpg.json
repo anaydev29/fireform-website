@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "Bien Público Digital reconocido",
+    "badgeText": "Digital Public Goods Alliance",
+    "title": "Bien Público Digital y relevancia para los ODS",
+    "subtitleBefore": "La Digital Public Goods Alliance ",
+    "subtitleLink": "reconoce a FireForm como un Bien Público Digital",
+    "subtitleAfter": ". Esta página explica su relación con los Objetivos de Desarrollo Sostenible de la ONU y cómo cumple el estándar DPG."
+  },
+  "sdgs": {
+    "heading": "Objetivos de Desarrollo Sostenible relevantes",
+    "targetLabel": "Meta",
+    "contributionLabel": "Cómo contribuye FireForm:",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "ODS 16: Paz, justicia e instituciones sólidas",
+        "target": "Meta 16.6:",
+        "targetText": "Crear a todos los niveles instituciones eficaces y transparentes que rindan cuentas.",
+        "contribution": "El personal de emergencias suele presentar el mismo incidente en formularios de varias agencias. FireForm rellena esos formularios desde una sola descripción, de modo que los hechos se introducen una vez y aparecen igual en cada documento."
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "ODS 11: Ciudades y comunidades sostenibles",
+        "target": "Meta 11.b:",
+        "targetText": "Aumentar el número de ciudades que aplican políticas integradas para la resiliencia ante desastres.",
+        "contribution": "Dedicar menos tiempo a volver a escribir el mismo informe deja más tiempo para formación, prevención y respuesta."
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "ODS 9: Industria, innovación e infraestructura",
+        "target": "Meta 9.4:",
+        "targetText": "Modernizar la infraestructura para que los sistemas sean eficientes en recursos y respetuosos con el medio ambiente.",
+        "contribution": "FireForm es software gratuito y de código abierto que funciona en un ordenador convencional con modelos de IA de pesos abiertos, permitiendo modernizar el papeleo sin nueva infraestructura ni licencias."
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "Propiedad clara y rendición de cuentas",
+    "p1": "De acuerdo con los requisitos de la Digital Public Goods Alliance para software abierto, la propiedad y la responsabilidad del proyecto FireForm y todos sus activos están claramente definidas.",
+    "p2Label": "Entidad responsable:",
+    "p2Text": "La propiedad intelectual y los derechos de autor del código y el contenido pertenecen a los creadores originales: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés y Jan Sans.",
+    "p3": "Esta propiedad está documentada públicamente y es verificable en los activos del proyecto:",
+    "li1Label": "Licencia del software:",
+    "li1Before": "Detallada en nuestra ",
+    "li1Link": "licencia MIT",
+    "li1After": " pública.",
+    "li2Label": "Repositorio de código:",
+    "li2Before": "Indicada explícitamente en el ",
+    "li2Link": "README de GitHub",
+    "li2After": ".",
+    "li3Label": "Sitio web público:",
+    "li3Text": "Documentada aquí en nuestra web oficial del proyecto."
+  },
+  "independence": {
+    "heading": "Independencia de plataforma y estándares abiertos",
+    "p1": "FireForm no tiene dependencias propietarias obligatorias ni componentes cerrados que restrinjan su licencia MIT.",
+    "items": {
+      "frontend": "<strong>Frontend:</strong> React, Electron, Node.js (declarados en <code>package.json</code>).",
+      "backend": "<strong>Backend:</strong> Python y FastAPI, con SQLite por defecto o PostgreSQL (declarados en <code>requirements.txt</code>).",
+      "ai": "<strong>Sistema de IA:</strong> Ollama con modelos de pesos abiertos (por defecto <code>qwen2.5:3b</code>), llama.cpp o cualquier servidor compatible con OpenAI configurado por el usuario. Los proveedores en la nube (Gemini, OpenAI, Anthropic) son opcionales y solo se usan si añades una clave API.",
+      "voice": "<strong>Transcripción de voz:</strong> faster-whisper, ejecutado localmente."
+    },
+    "sbomLabel": "Grafo de dependencias (SBOM):",
+    "sbomBefore": "Puedes consultar el grafo completo de dependencias en nuestro ",
+    "sbomLink": "repositorio de GitHub",
+    "sbomAfter": "."
+  },
+  "extraction": {
+    "heading": "Mecanismo para extraer datos",
+    "p1": "Los bienes públicos digitales deben permitir extraer o importar datos y contenido en formatos no propietarios. En FireForm:",
+    "items": [
+      {
+        "label": "JSON:",
+        "text": "Los valores que extrae el modelo se estructuran en JSON."
+      },
+      {
+        "label": "PDF:",
+        "text": "Los formularios rellenados son archivos PDF estándar guardados en tu ordenador."
+      },
+      {
+        "label": "Almacenamiento abierto:",
+        "text": "Las plantillas y envíos se guardan en una base de datos SQLite por defecto (también compatible con PostgreSQL), legibles con herramientas estándar."
+      },
+      {
+        "label": "Acceso por API:",
+        "text": "El backend local FastAPI expone endpoints REST para acceso programático."
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "Privacidad desde el diseño y no causar daño",
+    "p1": "Los partes de incidentes suelen contener datos personales y médicos. FireForm es local por defecto: con un modelo local, las narrativas, plantillas y formularios rellenados permanecen en tu ordenador.",
+    "p2": "Si el usuario elige un proveedor en la nube o un servidor en otra máquina, FireForm envía el texto del incidente y los campos del formulario a ese servicio. Las consultas de clima y dirección envían datos de ubicación. En el primer inicio se descarga el modelo de IA. FireForm no tiene servidor central ni telemetría. Mantener el procesamiento en local puede ayudar a las organizaciones a cumplir sus obligaciones bajo leyes como HIPAA, CCPA o RGPD; FireForm no está certificado bajo ninguna de ellas.",
+    "cta": "Política de privacidad"
+  }
+}

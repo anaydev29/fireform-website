@@ -1,0 +1,120 @@
+{
+  "header": {
+    "badgeStars": "Versión",
+    "badgeText": "FireForm v1.1.3",
+    "title": "Descargar FireForm",
+    "subtitle": "Gratuito y de código abierto. Sin cuenta ni suscripción. FireForm se ejecuta en tu ordenador con un modelo de IA local por defecto.",
+    "tutorialCta": "Tutorial de instalación ↓"
+  },
+  "platforms": {
+    "macos": {
+      "name": "macOS",
+      "specs": "Apple Silicon (arm64)",
+      "feat1": "<code>llama.cpp</code> y Whisper integrados (no requiere Ollama)",
+      "feat2": "Sin firma aún: haz clic derecho en la app y elige Abrir",
+      "feat3": "Backend y transcripción incluidos",
+      "cta": "Descargar .dmg (705 MB)",
+      "subnote": "Arrastra FireForm a Aplicaciones"
+    },
+    "windows": {
+      "name": "Windows",
+      "specs": "Windows 10 / 11 (64 bits x64)",
+      "feat1": "<code>llama.cpp</code> y Whisper integrados (no requiere Ollama)",
+      "feat2": "Sin firma aún: SmartScreen puede mostrar un aviso",
+      "feat3": "Añade accesos directos en el escritorio y menú Inicio",
+      "cta": "Descargar .exe (714 MB)",
+      "subnote": "Instalador para Windows"
+    },
+    "linux": {
+      "name": "Linux",
+      "specs": "AppImage x86_64",
+      "feat1": "<code>llama.cpp</code> y Whisper integrados (no requiere Ollama)",
+      "feat2": "Un único archivo portátil",
+      "feat3": "No requiere permisos de administrador",
+      "cta": "Descargar .AppImage (1.080 MB)",
+      "subnote": "chmod +x FireForm-1.1.3.AppImage"
+    }
+  },
+  "releaseNotes": {
+    "version": "FireForm v1.1.3",
+    "link": "Notas de versión y todos los archivos en GitHub"
+  },
+  "tutorial": {
+    "over": "Tutorial paso a paso",
+    "heading": "Tutorial de instalación y primer inicio.",
+    "description": "Sigue estos 6 pasos para instalar FireForm, configurar tu modelo de IA local y rellenar tu primer PDF de incidente.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Descarga el instalador",
+        "description": "Elige la versión para tu ordenador arriba: macOS Apple Silicon (<code>.dmg</code>), Windows 64 bits (<code>.exe</code>) o Linux (<code>.AppImage</code>)."
+      },
+      {
+        "num": "02",
+        "title": "Instala FireForm",
+        "description": "Arrastra FireForm a Aplicaciones en macOS, ejecuta el asistente de Windows o da permisos de ejecución al AppImage en Linux."
+      },
+      {
+        "num": "03",
+        "title": "Espera a que <code>llama.cpp</code> se inicialice",
+        "description": "Al iniciar, FireForm prepara automáticamente su motor integrado <code>llama.cpp</code> y el servicio de voz Whisper en segundo plano."
+      },
+      {
+        "num": "04",
+        "title": "Elige tu modelo en la ventana inicial",
+        "description": "Un asistente te pregunta cómo ejecutar la IA: descargar un modelo local (recomendado: iniciar la descarga de <code>Qwen2.5-1.5B-Instruct</code>), cargar un archivo <code>.gguf</code> existente o conectar una clave API."
+      },
+      {
+        "num": "05",
+        "title": "Verifica en el Analizador de estado",
+        "description": "Haz clic en el indicador de estado de la barra superior para confirmar que los servicios principales muestran <strong>Conectado</strong> y tu modelo está activo."
+      },
+      {
+        "num": "06",
+        "title": "Empieza a grabar y rellena tus formularios",
+        "description": "Abre Estudio y espacio de trabajo, dicta o escribe tu narrativa del incidente y genera PDF rellenados en cada plantilla seleccionada."
+      }
+    ],
+    "notes": {
+      "macosTitle": "Nota para macOS",
+      "macosBody": "Compilación sin firmar: haz clic derecho en FireForm dentro de <code>Aplicaciones</code> y elige <strong>Abrir</strong> la primera vez.",
+      "windowsTitle": "Nota para Windows",
+      "windowsBody": "Si aparece SmartScreen con <code>FireForm-Setup-1.1.3.exe</code>, haz clic en <strong>Más información</strong> → <strong>Ejecutar de todas formas</strong>.",
+      "linuxTitle": "Nota para Linux",
+      "linuxBody": "Haz ejecutable el AppImage y ejecútalo: ",
+      "linuxCmd": "chmod +x FireForm-1.1.3.AppImage && ./FireForm-1.1.3.AppImage"
+    },
+    "helpBefore": "¿Necesitas ayuda con la instalación? Pregunta en ",
+    "helpDiscord": "Discord",
+    "helpMiddle": " o abre una incidencia en ",
+    "helpGithub": "GitHub",
+    "helpAfter": "."
+  },
+  "requirements": {
+    "pill": "Antes de empezar",
+    "title": "Qué necesitas",
+    "subtitle": "Estos requisitos se aplican a la configuración local por defecto.",
+    "items": [
+      {
+        "title": "Motor de IA local",
+        "value": "Integrado (llama.cpp)",
+        "description": "<code>llama.cpp</code> y Whisper vienen incluidos en la app de escritorio; no hace falta instalar Ollama ni usar la terminal. Ollama y las APIs en la nube siguen siendo opcionales en Ajustes."
+      },
+      {
+        "title": "Memoria (RAM)",
+        "value": "8 GB mínimo",
+        "description": "16 GB recomendados. Los modelos GGUF más grandes pueden necesitar más memoria."
+      },
+      {
+        "title": "Espacio en disco",
+        "value": "Unos 3–4 GB libres",
+        "description": "Para la aplicación de escritorio, los runtimes incluidos, la base de datos local y el modelo por defecto <code>Qwen2.5-1.5B-Instruct</code> (~1,1 GB)."
+      },
+      {
+        "title": "Internet",
+        "value": "Descarga inicial del modelo",
+        "description": "El modelo GGUF por defecto se descarga dentro de la app al iniciar por primera vez. Después, el dictado, el rellenado de formularios y la firma PDF funcionan 100 % sin conexión."
+      }
+    ]
+  }
+}

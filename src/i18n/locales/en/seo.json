@@ -1,0 +1,260 @@
+{
+  "/": {
+    "title": "FireForm — Report once, file everywhere | Local AI PDF Form Filler",
+    "description": "FireForm is a free, open-source, local-first AI tool for first responders: dictate or type an incident once and automatically fill ICS and PDF forms offline. A UN-recognized Digital Public Good.",
+    "keywords": "FireForm, first responder software, ICS forms, PDF form filler, local AI, llama.cpp, emergency response, Digital Public Good, open source",
+    "og": {
+      "title": "FireForm — Report once, file everywhere",
+      "description": "Open-source, local-first AI tool for first responders. Describe an incident once and fill your ICS & PDF forms offline. Recognized Digital Public Good.",
+      "imageAlt": "FireForm — Open-source local-first AI form filling for first responders"
+    },
+    "twitter": {
+      "title": "FireForm — Report once, file everywhere",
+      "description": "Open-source, local-first AI tool for first responders. Describe an incident once and fill your PDF forms offline."
+    }
+  },
+  "/download": {
+    "title": "Download FireForm v1.1.3 (macOS, Windows, Linux) — FireForm",
+    "description": "Download FireForm v1.1.3 for macOS (.dmg), Windows (.exe), and Linux (.AppImage). Free, open source, and local-first AI form filling.",
+    "og": {
+      "title": "Download FireForm v1.1.3 — macOS, Windows & Linux",
+      "description": "Free, open-source desktop installers for FireForm. Runs locally on your computer with built-in AI."
+    },
+    "twitter": {
+      "title": "Download FireForm v1.1.3 — macOS, Windows & Linux",
+      "description": "Free, open-source desktop installers for FireForm. Runs locally on your computer with built-in AI."
+    }
+  },
+  "/dpg": {
+    "title": "Digital Public Good & UN SDGs — FireForm",
+    "description": "FireForm is an open-source, recognized Digital Public Good aligned with UN Sustainable Development Goals 16, 11, and 9.",
+    "og": {
+      "title": "Digital Public Good & UN SDGs — FireForm",
+      "description": "How FireForm aligns with UN Sustainable Development Goals 16, 11, and 9 and the Digital Public Goods Standard."
+    },
+    "twitter": {
+      "title": "Digital Public Good & UN SDGs — FireForm",
+      "description": "How FireForm aligns with UN Sustainable Development Goals 16, 11, and 9 and the Digital Public Goods Standard."
+    }
+  },
+  "/privacy": {
+    "title": "Privacy Policy — FireForm",
+    "description": "FireForm Privacy Policy: local-first processing by default, and exact transparency on when data can leave your computer.",
+    "og": {
+      "title": "Privacy Policy — FireForm",
+      "description": "FireForm Privacy Policy: local-first by default, and when data can leave your computer."
+    }
+  },
+  "/terms": {
+    "title": "Terms of Service — FireForm",
+    "description": "FireForm Terms of Service and MIT License conditions for using the FireForm open-source desktop application.",
+    "og": {
+      "title": "Terms of Service — FireForm",
+      "description": "FireForm Terms of Service and MIT License conditions."
+    }
+  },
+  "/about": {
+    "title": "About FireForm — Team, Press, Contributing & Governance",
+    "description": "Meet the FireForm team, read press coverage, learn how to contribute, and review our privacy policy and terms.",
+    "og": {
+      "title": "About FireForm — Team, Press, Contributing & Governance",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "About FireForm — Team, Press, Contributing & Governance",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/about/contribute": {
+    "title": "How to Contribute — FireForm",
+    "description": "Contribute code, incident PDF templates, or documentation to FireForm.",
+    "og": {
+      "title": "How to Contribute — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "How to Contribute — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/about/news": {
+    "title": "News & Press — FireForm",
+    "description": "Press coverage, quotes, UN Reboot the Earth stories, DPGA recognition, and LinkedIn updates from FireForm.",
+    "og": {
+      "title": "News & Press — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "News & Press — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/about/publications": {
+    "title": "Publications & Articles — FireForm",
+    "description": "Research publications and technical articles from the FireForm team, including our Zenodo benchmark paper on local LLM emergency form filling.",
+    "og": {
+      "title": "Publications & Articles — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "Publications & Articles — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/about/team": {
+    "title": "Team & Founders — FireForm",
+    "description": "Meet the 5 founders, maintainers, and contributors building FireForm.",
+    "og": {
+      "title": "Team & Founders — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "Team & Founders — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/products": {
+    "title": "Products & Platform Modules — FireForm",
+    "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports.",
+    "og": {
+      "title": "Products & Platform Modules — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    },
+    "twitter": {
+      "title": "Products & Platform Modules — FireForm",
+      "description": "Explore every FireForm module: offline Whisper voice-to-text, automated PDF filling, local llama.cpp AI, OS-native digital signing, template packs, analytics, and periodic reports."
+    }
+  },
+  "/products/digital-signing": {
+    "title": "Digital Certificate Signing — FireForm",
+    "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm.",
+    "og": {
+      "title": "Digital Certificate Signing — FireForm",
+      "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm."
+    },
+    "twitter": {
+      "title": "Digital Certificate Signing — FireForm",
+      "description": "Cryptographically sign filled PDFs using your macOS Keychain or Windows Certificate Store without storing passwords in FireForm."
+    }
+  },
+  "/products/form-filling": {
+    "title": "Automated Form Filling — FireForm",
+    "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control.",
+    "og": {
+      "title": "Automated Form Filling — FireForm",
+      "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control."
+    },
+    "twitter": {
+      "title": "Automated Form Filling — FireForm",
+      "description": "Turn a single typed or dictated incident narrative into accurately populated ICS and agency PDF forms while keeping human review in control."
+    }
+  },
+  "/products/languages": {
+    "title": "Multi-Language Support — FireForm",
+    "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan.",
+    "og": {
+      "title": "Multi-Language Support — FireForm",
+      "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan."
+    },
+    "twitter": {
+      "title": "Multi-Language Support — FireForm",
+      "description": "Switch FireForm's interface and AI extraction prompts between English, Spanish, and Catalan."
+    }
+  },
+  "/products/llm-providers": {
+    "title": "LLM Providers & Models — FireForm",
+    "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic.",
+    "og": {
+      "title": "LLM Providers & Models — FireForm",
+      "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic."
+    },
+    "twitter": {
+      "title": "LLM Providers & Models — FireForm",
+      "description": "Run local GGUF models with FireForm's built-in llama.cpp engine, connect to Ollama, or optionally use OpenAI, Gemini, or Anthropic."
+    }
+  },
+  "/products/periodic-reports": {
+    "title": "Periodic Reports — FireForm",
+    "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history.",
+    "og": {
+      "title": "Periodic Reports — FireForm",
+      "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history."
+    },
+    "twitter": {
+      "title": "Periodic Reports — FireForm",
+      "description": "Generate structured Monthly, Quarterly, and Annual incident summary reports in PDF or JSON format directly from your FireForm history."
+    }
+  },
+  "/products/profile-context": {
+    "title": "Officer Profile Context — FireForm",
+    "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields.",
+    "og": {
+      "title": "Officer Profile Context — FireForm",
+      "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields."
+    },
+    "twitter": {
+      "title": "Officer Profile Context — FireForm",
+      "description": "Save your officer name, profession, role, and custom attributes like badge number or station ID to auto-fill identity fields."
+    }
+  },
+  "/products/service-analyzer": {
+    "title": "Service Status Analyzer — FireForm",
+    "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer.",
+    "og": {
+      "title": "Service Status Analyzer — FireForm",
+      "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer."
+    },
+    "twitter": {
+      "title": "Service Status Analyzer — FireForm",
+      "description": "Diagnose backend, database, Whisper, Ollama, and llama.cpp connectivity and port latency in seconds with FireForm's Service Status Analyzer."
+    }
+  },
+  "/products/submissions-analytics": {
+    "title": "Submissions & Analytics — FireForm",
+    "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics.",
+    "og": {
+      "title": "Submissions & Analytics — FireForm",
+      "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics."
+    },
+    "twitter": {
+      "title": "Submissions & Analytics — FireForm",
+      "description": "Browse past filled forms, copy incident narratives, inspect PDFs, and track filing trends in FireForm Submissions & Analytics."
+    }
+  },
+  "/products/template-packs": {
+    "title": "Template Packs (ZIP) — FireForm",
+    "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export.",
+    "og": {
+      "title": "Template Packs (ZIP) — FireForm",
+      "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export."
+    },
+    "twitter": {
+      "title": "Template Packs (ZIP) — FireForm",
+      "description": "Share standardized PDF template bundles across stations with FireForm's integrity-checked ZIP import and export."
+    }
+  },
+  "/products/template-studio": {
+    "title": "Template Studio — FireForm",
+    "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace.",
+    "og": {
+      "title": "Template Studio — FireForm",
+      "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace."
+    },
+    "twitter": {
+      "title": "Template Studio — FireForm",
+      "description": "Design, inspect, and customize fillable PDF templates with FireForm's interactive Studio workspace."
+    }
+  },
+  "/products/voice-recognition": {
+    "title": "Voice-to-Text Recognition — FireForm",
+    "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription.",
+    "og": {
+      "title": "Voice-to-Text Recognition — FireForm",
+      "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription."
+    },
+    "twitter": {
+      "title": "Voice-to-Text Recognition — FireForm",
+      "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription."
+    }
+  }
+}

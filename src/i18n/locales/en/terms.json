@@ -1,0 +1,53 @@
+{
+  "header": {
+    "badgeStars": "Open source, MIT",
+    "badgeText": "Public Service Software",
+    "title": "Terms of Service",
+    "subtitle": "By downloading, installing, or using FireForm you agree to the following terms. Please read them carefully.",
+    "updated": "Last updated: October 2026"
+  },
+  "s1": {
+    "heading": "1. Acceptance of Terms",
+    "p1": "These Terms of Service (\"Terms\") govern your access to and use of the FireForm software application, source code, documentation, and related materials (collectively, the \"Software\"). By using the Software you confirm that you are at least 18 years old (or the age of majority in your jurisdiction) and have the legal authority to accept these Terms on behalf of yourself or the organization you represent."
+  },
+  "s2": {
+    "heading": "2. Open-Source License",
+    "p1": "FireForm is released under the <strong>MIT License</strong>. You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software subject to the conditions stated in the LICENSE file included with every distribution and available in our <licenseLink>GitHub repository</licenseLink>.",
+    "p2": "Nothing in these Terms restricts rights granted to you by the MIT License; they are intended solely to clarify responsibilities and limitations not addressed by that license."
+  },
+  "s3": {
+    "heading": "3. Permitted Use",
+    "p1": "You may use FireForm for any lawful purpose, including:",
+    "items": [
+      "Internal use by emergency services, public safety agencies, and fire departments.",
+      "Research, academic, and non-commercial projects.",
+      "Commercial deployments, provided you comply with the MIT License attribution requirements.",
+      "Developing derivative works or integrations, subject to the MIT License terms."
+    ]
+  },
+  "s4": {
+    "heading": "4. Prohibited Use",
+    "p1": "You must not use FireForm to:",
+    "items": [
+      "Violate any applicable law or regulation, including but not limited to laws governing data protection, privacy, and public safety reporting.",
+      "Intentionally generate false, fraudulent, or misleading incident reports.",
+      "Infringe the intellectual property rights of any third party.",
+      "Introduce malware, exploits, or other harmful code into the Software or its dependencies.",
+      "Use the Software in a manner that endangers the health or safety of any person."
+    ]
+  },
+  "s5": {
+    "heading": "5. No Warranty & Limitation of Liability",
+    "p1": "THE SOFTWARE IS PROVIDED <strong>\"AS IS\"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.",
+    "p2": "TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE FIREFORM CONTRIBUTORS, MAINTAINERS, SPONSORS, OR AFFILIATED ORGANIZATIONS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE SOFTWARE."
+  },
+  "s6": {
+    "heading": "6. User-Generated Content & Third-Party Components",
+    "p1": "By default, FireForm processes data on your local device. You retain full ownership of all incident reports, templates, voice recordings, and any other data you create or import. We do not access or store your data. If you choose an optional cloud AI provider or use the weather or address lookups, the data needed for that request is sent to that third party (see the <privacyLink>Privacy Policy</privacyLink>).",
+    "p2": "FireForm integrates with third-party software, including Ollama for local LLM inference and faster-whisper for local voice transcription. Your use of those components is governed by their respective licenses."
+  },
+  "s7": {
+    "heading": "7. Contact",
+    "p1": "If you have questions about these Terms, please reach out to the core maintainers via our <repoLink>GitHub Repository</repoLink>."
+  }
+}

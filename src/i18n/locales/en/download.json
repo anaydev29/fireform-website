@@ -1,0 +1,120 @@
+{
+  "header": {
+    "badgeStars": "Release",
+    "badgeText": "FireForm v1.1.3",
+    "title": "Download FireForm",
+    "subtitle": "Free and open source. No account and no subscription. FireForm runs on your computer with a local AI model by default.",
+    "tutorialCta": "Installation Tutorial ↓"
+  },
+  "platforms": {
+    "macos": {
+      "name": "macOS",
+      "specs": "Apple Silicon (arm64)",
+      "feat1": "Bundled <code>llama.cpp</code> & Whisper (no Ollama needed)",
+      "feat2": "Not signed yet: right-click the app, then Open",
+      "feat3": "Backend and transcription included",
+      "cta": "Download .dmg (705 MB)",
+      "subnote": "Drag FireForm into Applications"
+    },
+    "windows": {
+      "name": "Windows",
+      "specs": "Windows 10 / 11 (64-bit x64)",
+      "feat1": "Bundled <code>llama.cpp</code> & Whisper (no Ollama needed)",
+      "feat2": "Not signed yet: SmartScreen may warn you",
+      "feat3": "Adds desktop and Start Menu shortcuts",
+      "cta": "Download .exe (714 MB)",
+      "subnote": "Windows installer"
+    },
+    "linux": {
+      "name": "Linux",
+      "specs": "x86_64 AppImage",
+      "feat1": "Bundled <code>llama.cpp</code> & Whisper (no Ollama needed)",
+      "feat2": "Single portable file",
+      "feat3": "No root permissions needed to run",
+      "cta": "Download .AppImage (1,080 MB)",
+      "subnote": "chmod +x FireForm-1.1.3.AppImage"
+    }
+  },
+  "releaseNotes": {
+    "version": "FireForm v1.1.3",
+    "link": "Release notes and all files on GitHub"
+  },
+  "tutorial": {
+    "over": "Step-by-step tutorial",
+    "heading": "Installation & first-launch tutorial.",
+    "description": "Follow these 6 steps to install FireForm, set up your local AI model, and fill your first incident PDF.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Download the installer",
+        "description": "Choose the build for your computer above: macOS Apple Silicon (<code>.dmg</code>), Windows 64-bit (<code>.exe</code>), or Linux (<code>.AppImage</code>)."
+      },
+      {
+        "num": "02",
+        "title": "Install FireForm",
+        "description": "Drag FireForm into Applications on macOS, run the Windows setup wizard, or make the Linux AppImage executable."
+      },
+      {
+        "num": "03",
+        "title": "Wait for <code>llama.cpp</code> to initialize",
+        "description": "On launch, FireForm automatically prepares its bundled <code>llama.cpp</code> inference runtime and Whisper speech-to-text sidecar in the background."
+      },
+      {
+        "num": "04",
+        "title": "Choose your model in the startup popup",
+        "description": "A setup prompt asks how you want to run AI: pull a local model (recommended: start the default <code>Qwen2.5-1.5B-Instruct</code> download), load an existing <code>.gguf</code> file, or connect an API key."
+      },
+      {
+        "num": "05",
+        "title": "Verify in the Service Status Analyzer",
+        "description": "Click the status indicator in the top bar to confirm core services show <strong>Connected</strong> and your chosen model is active."
+      },
+      {
+        "num": "06",
+        "title": "Start recording and fill your forms",
+        "description": "Open Studio & Workspace, dictate or type your incident narrative, and generate filled PDFs across every selected template."
+      }
+    ],
+    "notes": {
+      "macosTitle": "macOS note",
+      "macosBody": "Unsigned build: right-click FireForm in <code>Applications</code> and choose <strong>Open</strong> on first launch.",
+      "windowsTitle": "Windows note",
+      "windowsBody": "If SmartScreen appears on <code>FireForm-Setup-1.1.3.exe</code>, click <strong>More info</strong> → <strong>Run anyway</strong>.",
+      "linuxTitle": "Linux note",
+      "linuxBody": "Make the AppImage executable and run: ",
+      "linuxCmd": "chmod +x FireForm-1.1.3.AppImage && ./FireForm-1.1.3.AppImage"
+    },
+    "helpBefore": "Need help with installation? Ask on ",
+    "helpDiscord": "Discord",
+    "helpMiddle": " or open an issue on ",
+    "helpGithub": "GitHub",
+    "helpAfter": "."
+  },
+  "requirements": {
+    "pill": "Before you start",
+    "title": "What you need",
+    "subtitle": "These requirements apply to the default local setup.",
+    "items": [
+      {
+        "title": "Local AI Runtime",
+        "value": "Bundled (llama.cpp)",
+        "description": "<code>llama.cpp</code> and Whisper are included inside the desktop app—no separate Ollama install or terminal setup required. Ollama and cloud APIs remain optional in Settings."
+      },
+      {
+        "title": "Memory (RAM)",
+        "value": "8 GB minimum",
+        "description": "16 GB recommended. Larger GGUF models may need more memory."
+      },
+      {
+        "title": "Disk space",
+        "value": "About 3–4 GB free",
+        "description": "For the desktop app, bundled runtimes, local database, and the default <code>Qwen2.5-1.5B-Instruct</code> model (~1.1 GB)."
+      },
+      {
+        "title": "Internet",
+        "value": "Initial model download",
+        "description": "The default GGUF model downloads inside the app on first launch. After that, dictation, form filling, and PDF signing work 100% offline."
+      }
+    ]
+  }
+}

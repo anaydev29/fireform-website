@@ -1,0 +1,53 @@
+{
+  "header": {
+    "badgeStars": "Codi obert, MIT",
+    "badgeText": "Programari de servei públic",
+    "title": "Condicions del servei",
+    "subtitle": "En descarregar, instal·lar o fer servir FireForm acceptes les condicions següents. Llegeix-les detingudament.",
+    "updated": "Última actualització: octubre de 2026"
+  },
+  "s1": {
+    "heading": "1. Acceptació de les condicions",
+    "p1": "Aquestes Condicions del servei («Condicions») regulen el teu accés i ús de l'aplicació FireForm, el seu codi font, documentació i materials relacionats (conjuntament, el «Programari»). En utilitzar el Programari confirmes que tens com a mínim 18 anys (o la majoria d'edat a la teva jurisdicció) i autoritat legal per acceptar aquestes Condicions en nom teu o de l'organització que representes."
+  },
+  "s2": {
+    "heading": "2. Llicència de codi obert",
+    "p1": "FireForm es publica sota la <strong>llicència MIT</strong>. Pots usar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar o vendre còpies del Programari conforme a les condicions del fitxer LICENSE inclòs en cada distribució i disponible al nostre <licenseLink>repositori de GitHub</licenseLink>.",
+    "p2": "Res en aquestes Condicions restringeix els drets atorgats per la llicència MIT; l'únic objectiu és aclarir responsabilitats i limitacions no cobertes per aquesta llicència."
+  },
+  "s3": {
+    "heading": "3. Ús permès",
+    "p1": "Pots utilitzar FireForm per a qualsevol finalitat lícita, inclòs:",
+    "items": [
+      "Ús intern per serveis d'emergència, agències de seguretat pública i cossos de bombers.",
+      "Projectes de recerca, acadèmics i sense ànim de lucre.",
+      "Desplegaments comercials, sempre que compleixis els requisits d'atribució de la llicència MIT.",
+      "Desenvolupament d'obres derivades o integracions, subjecte a les condicions de la llicència MIT."
+    ]
+  },
+  "s4": {
+    "heading": "4. Ús prohibit",
+    "p1": "No has d'utilitzar FireForm per:",
+    "items": [
+      "Infringir cap llei o normativa aplicable, incloses les relatives a protecció de dades, privadesa i informes de seguretat pública.",
+      "Generar intencionadament informes d'incidents falsos, fraudulents o enganyosos.",
+      "Infringir els drets de propietat intel·lectual de tercers.",
+      "Introduir programari maliciós, exploits o altre codi nociu al Programari o les seves dependències.",
+      "Utilitzar el Programari de manera que posi en perill la salut o la seguretat de qualsevol persona."
+    ]
+  },
+  "s5": {
+    "heading": "5. Sense garantia i limitació de responsabilitat",
+    "p1": "EL PROGRAMARI ES PROPORCIONA <strong>«TAL QUAL»</strong>, SENSE GARANTIA DE CAP TIPUS, EXPRESSA O IMPLÍCITA, INCLOSES, ENTRE D'ALTRES, LES GARANTIES DE COMERCIABILITAT, IDONEÏTAT PER A UNA FINALITAT DETERMINADA I NO INFRACCIÓ.",
+    "p2": "EN LA MÀXIMA MESURA PERMESA PER LA LLEI APLICABLE, EN CAP CAS ELS COL·LABORADORS, MANTENIDORS, PATROCINADORS O ORGANITZACIONS AFILIADES DE FIREFORM SERAN RESPONSABLES DE DANYS INDIRECTES, INCIDENTALS, ESPECIALS, CONSEQÜENTS O PUNITIUS DERIVATS DE L'ÚS O LA IMPOSSIBILITAT D'ÚS DEL PROGRAMARI."
+  },
+  "s6": {
+    "heading": "6. Contingut generat per l'usuari i components de tercers",
+    "p1": "Per defecte, FireForm processa les dades al teu dispositiu local. Conserves la plena propietat de tots els informes d'incidents, plantilles, gravacions de veu i qualsevol altra dada que creïs o importis. No accedim ni desem les teves dades. Si tries un proveïdor d'IA al núvol opcional o fas servir les consultes de temps o adreça, les dades necessàries per a aquella sol·licitud s'envien a aquell tercer (consulta la <privacyLink>Política de privadesa</privacyLink>).",
+    "p2": "FireForm s'integra amb programari de tercers, inclosos Ollama per a inferència LLM local i faster-whisper per a transcripció de veu local. L'ús d'aquests components es regeix per les seves respectives llicències."
+  },
+  "s7": {
+    "heading": "7. Contacte",
+    "p1": "Si tens preguntes sobre aquestes Condicions, contacta amb els mantenidors principals a través del nostre <repoLink>repositori de GitHub</repoLink>."
+  }
+}

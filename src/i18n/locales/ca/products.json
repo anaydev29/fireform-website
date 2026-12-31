@@ -1,0 +1,581 @@
+{
+  "common": {
+    "home": "Inici",
+    "products": "Productes",
+    "downloadCta": "Descarrega FireForm",
+    "tutorialCta": "Tutorial d'instal·lació",
+    "continueExploring": "Continua explorant",
+    "relatedModules": "Mòduls relacionats de FireForm",
+    "learnMore": "Més informació"
+  },
+  "hub": {
+    "eyebrow": "Suite FireForm",
+    "title": "Totes les eines per convertir notes de camp en informes signats.",
+    "lead": "FireForm reuneix reconeixement de veu, extracció local amb IA, gestió de plantilles, signatura criptogràfica i informes operatius en una aplicació d'escriptori gratuïta i de codi obert.",
+    "githubCta": "Veure a GitHub",
+    "over": "Mòduls de la plataforma",
+    "heading": "Creat per a personal d'emergències i administradors de parc.",
+    "cards": [
+      {
+        "key": "voice",
+        "to": "/products/voice-recognition/",
+        "cat": "Entrada i extracció",
+        "title": "Reconeixement de veu a text",
+        "description": "Dicta les teves observacions amb qualsevol micròfon. FireForm transcriu localment les narratives amb Whisper i les converteix en text editable llest per extreure camps."
+      },
+      {
+        "key": "formFilling",
+        "to": "/products/form-filling/",
+        "cat": "Entrada i extracció",
+        "title": "Emplenat automàtic de formularis",
+        "description": "Descriu un incident un cop i deixa que FireForm ompli cada camp coincident als teus formularis PDF: text, caselles, grups de ràdio i taules repetitives."
+      },
+      {
+        "key": "templateStudio",
+        "to": "/products/template-studio/",
+        "cat": "Entrada i extracció",
+        "title": "Estudi de plantilles",
+        "description": "Puja qualsevol PDF de la teva agència, inspecciona o afegeix camps visualment, afegeix descripcions útils i desa formularis reutilitzables a la biblioteca."
+      },
+      {
+        "key": "llmProviders",
+        "to": "/products/llm-providers/",
+        "cat": "IA i infraestructura",
+        "title": "Proveïdors i models LLM",
+        "description": "Tria el motor d'inferència que encaixi amb el teu maquinari i seguretat. FireForm inclou llama.cpp llest per usar fora de línia i admet Ollama, servidors propis i API al núvol."
+      },
+      {
+        "key": "serviceAnalyzer",
+        "to": "/products/service-analyzer/",
+        "cat": "IA i infraestructura",
+        "title": "Analitzador d'estat del servei",
+        "description": "Inspecciona cada dependència local i en xarxa des d'una pantalla de diagnòstic dins de Configuració, sense ordres de terminal."
+      },
+      {
+        "key": "languages",
+        "to": "/products/languages/",
+        "cat": "IA i infraestructura",
+        "title": "Suport multilingüe",
+        "description": "Atén departaments multilingües sense esforç. FireForm localitza tant la interfície d'escriptori com els prompts d'extracció en anglès, castellà i català."
+      },
+      {
+        "key": "digitalSigning",
+        "to": "/products/digital-signing/",
+        "cat": "Compliment i signatura",
+        "title": "Signatura amb certificat digital",
+        "description": "Autentica PDF oficials amb signatures criptogràfiques reals recolzades pel magatzem de certificats del sistema operatiu, sense desar claus ni contrasenyes a FireForm."
+      },
+      {
+        "key": "profileContext",
+        "to": "/products/profile-context/",
+        "cat": "Compliment i signatura",
+        "title": "Context del perfil de l'agent",
+        "description": "Deixa de repetir el teu nom, rang, placa i parc a cada narrativa. Desa el teu perfil un cop i inclou-lo quan omplis un formulari."
+      },
+      {
+        "key": "templatePacks",
+        "to": "/products/template-packs/",
+        "cat": "Compliment i signatura",
+        "title": "Paquets de plantilles (ZIP)",
+        "description": "Estandaritza formularis a tot el cos. Exporta plantilles individuals o la biblioteca sencera com a ZIP portàtil i importa-les a qualsevol portàtil."
+      },
+      {
+        "key": "submissions",
+        "to": "/products/submissions-analytics/",
+        "cat": "Anàlisi i exportacions",
+        "title": "Enviaments i anàlisi",
+        "description": "Mantén un registre local cercable de cada formulari emplenat, revisa narratives originals, reobre PDF generats i controla el volum d'incidents."
+      },
+      {
+        "key": "periodicReports",
+        "to": "/products/periodic-reports/",
+        "cat": "Anàlisi i exportacions",
+        "title": "Informes periòdics",
+        "description": "Converteix els teus enviaments en resums llestos per a comandament. Genera informes mensuals, trimestrals o anuals en PDF o JSON."
+      }
+    ]
+  },
+  "digitalSigning": {
+    "crumb": "Signatura amb certificat digital",
+    "eyebrow": "Compliment i signatura",
+    "title": "Signatura amb certificat digital",
+    "lead": "Signa criptogràficament PDF emplenats amb certificats ja desats al Clauer de macOS o Windows CryptoAPI/CNG. Sense contrasenyes desades ni fitxers .p12 manuals.",
+    "secondaryCta": "Context del perfil de l'agent",
+    "previewAria": "Vista prèvia de signatura PDF criptogràfica nativa del SO",
+    "winTitle": "Signador PDF natiu del SO",
+    "winBadge": "SHA-256 · Vàlid",
+    "sigLabel": "Signatura PDF incrustada",
+    "sigName": "Cap. Dana Ortiz · Parc 14",
+    "sigSub": "Autoritzat mitjançant Clauer de macOS / Windows CNG",
+    "rows": [
+      { "label": "Exportació de clau privada", "value": "Mai surt del magatzem del SO", "tone": "green" },
+      { "label": "Algorismes", "value": "RSA / ECDSA DER", "tone": "mono" },
+      { "label": "Si falla la signatura", "value": "Conserva PDF sense signar + avís", "tone": "plain" }
+    ],
+    "over": "Integració nativa del SO",
+    "heading": "Zero contrasenyes emmagatzemades a la configuració.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Clauer de macOS",
+        "description": "Llista les identitats de signatura directament des del teu Clauer d'inici de sessió i mostra l'avís natiu de macOS en signar."
+      },
+      {
+        "num": "2",
+        "title": "Windows CryptoAPI / CNG",
+        "description": "Signa directament amb el magatzem Personal de Windows (incloses targetes intel·ligents i certificats EC) mitjançant API natives CNG."
+      },
+      {
+        "num": "3",
+        "title": "Respatller segur sense signatura",
+        "description": "Si el certificat no està disponible o es cancel·la, FireForm conserva el PDF emplenat amb un avís clar sense perdre la feina."
+      }
+    ],
+    "related": [
+      { "label": "Context del perfil de l'agent", "to": "/products/profile-context/" },
+      { "label": "Enviaments i anàlisi", "to": "/products/submissions-analytics/" },
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" }
+    ]
+  },
+  "formFilling": {
+    "crumb": "Emplenat automàtic de formularis",
+    "eyebrow": "Entrada i extracció",
+    "title": "Una narrativa. Tots els formularis emplenats.",
+    "lead": "Descriu l'incident un cop per veu o text. FireForm omple simultàniament totes les plantilles seleccionades, conserva camps AcroForm editables i permet comparar amb l'original en blanc abans d'exportar.",
+    "secondaryCta": "Explora Estudi de plantilles",
+    "tablistAria": "Etapes del flux d'emplenat",
+    "tabs": [
+      {
+        "id": "step1",
+        "label": "1. Descriu l'incident",
+        "src": "/assets/screenshots/describe.png",
+        "alt": "Pas 1: escriure o dictar la narrativa de l'incident a FireForm Studio",
+        "caption": "Pas 1 · Escriu o dicta la narrativa amb les ajudes de temps i adreça",
+        "status": "A punt per omplir"
+      },
+      {
+        "id": "step2",
+        "label": "2. Executa l'emplenat",
+        "src": "/assets/screenshots/fill.png",
+        "alt": "Pas 2: FireForm executant el pipeline local sobre l'ICS 201",
+        "caption": "Pas 2 · El model local assigna els detalls directament a l'esquema PDF triat",
+        "status": "Processant localment"
+      },
+      {
+        "id": "step3",
+        "label": "3. Revisa i compara",
+        "src": "/assets/screenshots/review.png",
+        "alt": "Pas 3: PDF ICS 201 completat amb botons Compara en blanc i Obre fora",
+        "caption": "Pas 3 · Revisa els camps emplenats, compara en blanc o obre externament",
+        "status": "PDF generat"
+      }
+    ],
+    "over": "Què s'omple",
+    "heading": "De text simple a camps PDF estructurats.",
+    "inputTitle": "Entrada · Narrativa de l'incident",
+    "inputBadge": "Text o veu",
+    "inputText": "«Engine 14 despatxat a les <hi>14:05 del 12 de desembre</hi> per un incendi de vegetació al costat d'Empire Grade Road. Nom <hi>Empire Grade Fire</hi>, número <hi>CA-CZU-004512</hi>. La capitana Dana Ortiz va assumir el comandament.»",
+    "outputTitle": "Sortida · Camps ICS 201",
+    "outputBadge": "Mapat",
+    "outputRows": [
+      { "label": "1. Nom de l'incident", "value": "Empire Grade Fire", "mono": false },
+      { "label": "2. Número de l'incident", "value": "CA-CZU-004512", "mono": true },
+      { "label": "3. Data / hora d'inici", "value": "12/12 · 14:05", "mono": false },
+      { "label": "6. Preparat per", "value": "Capitana Dana Ortiz", "mono": false }
+    ],
+    "related": [
+      { "label": "Reconeixement de veu a text", "to": "/products/voice-recognition/" },
+      { "label": "Context del perfil de l'agent", "to": "/products/profile-context/" },
+      { "label": "Signatura amb certificat digital", "to": "/products/digital-signing/" }
+    ]
+  },
+  "languages": {
+    "crumb": "Suport multilingüe",
+    "eyebrow": "IA i infraestructura",
+    "title": "Suport multilingüe",
+    "lead": "Canvia la interfície de FireForm, el reconeixement de veu i els prompts d'extracció entre anglès, castellà i català, pensat per a agències bilingües i regionals.",
+    "secondaryCta": "Reconeixement de veu",
+    "previewAria": "Vista prèvia interactiva d'idiomes",
+    "winTitle": "Configuració · Idioma de la interfície",
+    "tabs": [
+      {
+        "id": "en",
+        "label": "English",
+        "badge": "EN · Active",
+        "heading": "Incident Narrative",
+        "description": "Describe the incident or dictate a voice note to populate all selected PDF forms.",
+        "cta": "Auto-Fill & Generate PDF"
+      },
+      {
+        "id": "es",
+        "label": "Español",
+        "badge": "ES · Activo",
+        "heading": "Narrativa del Incidente",
+        "description": "Describe el incidente o dicta una nota de voz para rellenar los formularios PDF seleccionados.",
+        "cta": "Autorrellenar y Generar PDF"
+      },
+      {
+        "id": "ca",
+        "label": "Català",
+        "badge": "CA · Actiu",
+        "heading": "Narrativa de l'Incident",
+        "description": "Descriu l'incident o dicta una nota de veu per omplir els formularis PDF seleccionats.",
+        "cta": "Emplenar i Generar PDF"
+      }
+    ],
+    "over": "Localització completa",
+    "heading": "Localitzat en interfície, veu i sortida de formularis.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Interfície d'escriptori",
+        "description": "La navegació, els controls de Studio, Informes i Configuració canvien a l'instant entre anglès, castellà i català."
+      },
+      {
+        "num": "2",
+        "title": "Entrada de veu Whisper",
+        "description": "Transcriu narratives parlades en el teu idioma operatiu sense necessitat de canviar manualment."
+      },
+      {
+        "num": "3",
+        "title": "Emplenat entre idiomes",
+        "description": "Dicta en castellà o català i omple netament formularis ICS o municipals estandarditzats."
+      }
+    ],
+    "related": [
+      { "label": "Reconeixement de veu a text", "to": "/products/voice-recognition/" },
+      { "label": "Informes periòdics", "to": "/products/periodic-reports/" },
+      { "label": "Context del perfil de l'agent", "to": "/products/profile-context/" }
+    ]
+  },
+  "llmProviders": {
+    "crumb": "Proveïdors i models LLM",
+    "eyebrow": "IA i infraestructura",
+    "title": "Proveïdors i models LLM",
+    "lead": "Treballa completament fora de línia amb llama.cpp integrat i models GGUF locals, connecta't a un servidor Ollama del parc o activa proveïdors al núvol com Gemini, OpenAI i Anthropic amb consentiment explícit.",
+    "secondaryCta": "Veure Analitzador de servei",
+    "previewAria": "Vista prèvia de configuració de proveïdors LLM",
+    "winTitle": "Configuració · Configura proveïdors",
+    "winBadge": "llama.cpp actiu",
+    "rows": [
+      { "key": "llama", "name": "llama.cpp", "sub": "Qwen2.5-1.5B-Instruct · Motor integrat", "pill": "Local · Per defecte", "pillClass": "prod-pill ok" },
+      { "key": "ollama", "name": "Ollama", "sub": "http://127.0.0.1:11434 · Docker del parc", "pill": "Local", "pillClass": "prod-pill" },
+      { "key": "gemini", "name": "Google Gemini", "sub": "Gemini 2.5 Flash / Pro · Clau API", "pill": "Núvol · Opcional", "pillClass": "prod-pill off" },
+      { "key": "openai", "name": "OpenAI (ChatGPT)", "sub": "GPT-4o / GPT-4.1 · Sortides estructurades", "pill": "Núvol · Opcional", "pillClass": "prod-pill off" },
+      { "key": "anthropic", "name": "Anthropic (Claude)", "sub": "Claude Sonnet / Haiku · Clau API", "pill": "Núvol · Opcional", "pillClass": "prod-pill off" },
+      { "key": "custom", "name": "Servidor personalitzat", "sub": "vLLM, LM Studio o endpoint d'agència", "pill": "Compatible OpenAI", "pillClass": "prod-pill off" }
+    ],
+    "over": "Tots els motors compatibles",
+    "heading": "Tria privadesa fora de línia o escala al núvol opcional.",
+    "cards": [
+      {
+        "key": "llama",
+        "name": "llama.cpp",
+        "pill": "Per defecte · Local",
+        "pillClass": "prod-pill ok",
+        "description": "Integrat a l'app d'escriptori amb descarregador de models GGUF. Zero terminal i execució 100 % fora de línia."
+      },
+      {
+        "key": "ollama",
+        "name": "Ollama",
+        "pill": "Local · Docker",
+        "pillClass": "prod-pill",
+        "description": "Connecta amb el teu servei local d'Ollama o contenidor Docker del parc (<code>:11434</code>) i gestiona models des de Configuració."
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "pill": "Núvol · Clau API",
+        "pillClass": "prod-pill off",
+        "description": "Fes servir models Gemini Flash o Pro amb la teva pròpia clau API quan necessitis més context o més velocitat al núvol."
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI (ChatGPT)",
+        "pill": "Núvol · Clau API",
+        "pillClass": "prod-pill off",
+        "description": "Fes servir models GPT amb sortides estructurades i la clau API de la teva organització, amb consentiment explícit d'enviament extern."
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "pill": "Núvol · Clau API",
+        "pillClass": "prod-pill off",
+        "description": "Executa models Claude per a narratives complexes de diverses pàgines i informes extensos usant la teva clau API d'Anthropic."
+      },
+      {
+        "key": "custom",
+        "name": "Servidor personalitzat",
+        "pill": "Autoallotjat",
+        "pillClass": "prod-pill",
+        "description": "Apunta FireForm a qualsevol URL compatible amb OpenAI, com vLLM, LM Studio o un clúster GPU a la xarxa local del parc."
+      }
+    ],
+    "related": [
+      { "label": "Analitzador d'estat del servei", "to": "/products/service-analyzer/" },
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" },
+      { "label": "Suport multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "periodicReports": {
+    "crumb": "Informes periòdics",
+    "eyebrow": "Anàlisi i exportacions",
+    "title": "Informes periòdics",
+    "lead": "Genera resums operatius mensuals, trimestrals o anuals des del teu historial local, exportats com a PDF llestos per a comandament o JSON estructurat per a altres sistemes.",
+    "secondaryCta": "Enviaments i anàlisi",
+    "previewAria": "Vista prèvia de formats d'informe periòdic",
+    "winTitle": "Informes · Resum T4 2026",
+    "tabPdf": "Resum PDF",
+    "tabJson": "Dades JSON",
+    "pdfTitle": "Resum operatiu FireForm · T4 2026",
+    "pdfBadge": "PDF",
+    "pdfLine1": "Incidents totals: <strong>42</strong> · Formularis completats: <strong>68</strong>",
+    "pdfLine2": "Plantilles principals: ICS 201 (24), NFIRS-1 (19), ICS 202 (15)",
+    "pdfLine3": "Expedients signats: <strong>94%</strong>",
+    "cards": [
+      {
+        "over": "Cadència flexible",
+        "title": "Resums mensuals, trimestrals o anuals",
+        "description": "Tria qualsevol període i any a la pestanya Informes. FireForm valida els intervals en local i genera el resum sense bloquejar Studio."
+      },
+      {
+        "over": "Per a tots dos públics",
+        "title": "PDF per a comandament o JSON llegible per màquina",
+        "description": "Envia resums nets directament a caps i òrgans de control, o exporta JSON estructurat per a panells municipals i arxius."
+      }
+    ],
+    "related": [
+      { "label": "Enviaments i anàlisi", "to": "/products/submissions-analytics/" },
+      { "label": "Paquets de plantilles (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Suport multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "profileContext": {
+    "crumb": "Context del perfil de l'agent",
+    "eyebrow": "Compliment i signatura",
+    "title": "Context del perfil de l'agent",
+    "lead": "Desa un cop el teu nom, rang, placa, parc i agència a Configuració. FireForm omple automàticament els camps de preparador i agent a cada formulari, fins i tot sense mencionar-los al dictat.",
+    "secondaryCta": "Signatura digital",
+    "previewAria": "Vista prèvia d'autoemplenat del perfil",
+    "winTitle": "Perfil → Context del formulari",
+    "winBadge": "Autoinjectat",
+    "rows": [
+      { "label": "Nom complet", "value": "Capitana Dana Ortiz", "mono": false },
+      { "label": "Càrrec / rang", "value": "Comandant de l'incident", "mono": false },
+      { "label": "Agència / unitat", "value": "Santa Cruz Fire · Engine 14", "mono": false },
+      { "label": "Placa / ID", "value": "SCFD-4192", "mono": true }
+    ],
+    "footer": "Omple automàticament <strong>Preparat per</strong>, <strong>Càrrec</strong> i <strong>Agència</strong> a tots els PDF seleccionats.",
+    "cards": [
+      {
+        "over": "Dictats més curts",
+        "title": "Centra't en l'incident, no en el número de placa",
+        "description": "No hauries de repetir la teva agència, unitat i càrrec després de cada servei. Configura el perfil un cop i deixa que cada formulari hereti les dades correctes."
+      },
+      {
+        "over": "Anul·lacions flexibles",
+        "title": "Els detalls de la narrativa sempre manen",
+        "description": "Si una altra persona prepara un informe o esmentes una unitat diferent a la narrativa, FireForm prioritza el context dictat o escrit sobre el valor desat."
+      }
+    ],
+    "related": [
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" },
+      { "label": "Signatura amb certificat digital", "to": "/products/digital-signing/" },
+      { "label": "Suport multilingüe", "to": "/products/languages/" }
+    ]
+  },
+  "serviceAnalyzer": {
+    "crumb": "Analitzador d'estat del servei",
+    "eyebrow": "IA i infraestructura",
+    "title": "Analitzador d'estat del servei",
+    "lead": "Fes clic a l'indicador d'estat de la barra superior per comprovar cada servei local (API backend, base de dades, llama.cpp, Whisper i Ollama) amb disponibilitat de port i latència en mil·lisegons.",
+    "secondaryCta": "Proveïdors LLM",
+    "previewAria": "Consola de l'analitzador d'estat del servei",
+    "winTitle": "Diagnòstic de serveis",
+    "winBadge": "Tots els serveis actius",
+    "rows": [
+      { "name": "API Backend", "endpoint": ":8000", "latency": "4 ms", "pill": "Connectat", "ok": true },
+      { "name": "Base de dades", "endpoint": "SQLite / 5432", "latency": "1 ms", "pill": "Connectat", "ok": true },
+      { "name": "llama.cpp", "endpoint": ":8080/v1", "latency": "2 ms", "pill": "Connectat", "ok": true },
+      { "name": "Whisper ASR", "endpoint": ":9000", "latency": "6 ms", "pill": "Connectat", "ok": true },
+      { "name": "Ollama", "endpoint": ":11434", "latency": null, "pill": "Desactivat", "ok": false }
+    ],
+    "over": "Observabilitat integrada",
+    "heading": "Diagnostica problemes de port o model en segons.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Sondes de salut automàtiques",
+        "description": "Comprova <code>/health</code>, la resposta de la base de dades, els models LLM locals i la disponibilitat de Whisper simultàniament."
+      },
+      {
+        "num": "2",
+        "title": "Insignies d'estat clares",
+        "description": "Distingeix entre Connectat, Degradat, Desactivat i Inaccessible per evitar falses alarmes amb serveis opcionals."
+      },
+      {
+        "num": "3",
+        "title": "Provador de ports i URL",
+        "description": "Introdueix qualsevol port local o URL LAN al modal per verificar endpoints compatibles amb OpenAI abans de desar."
+      }
+    ],
+    "related": [
+      { "label": "Proveïdors i models LLM", "to": "/products/llm-providers/" },
+      { "label": "Reconeixement de veu a text", "to": "/products/voice-recognition/" },
+      { "label": "Enviaments i anàlisi", "to": "/products/submissions-analytics/" }
+    ]
+  },
+  "submissionsAnalytics": {
+    "crumb": "Enviaments i anàlisi",
+    "eyebrow": "Anàlisi i exportacions",
+    "title": "Enviaments i anàlisi",
+    "lead": "Segueix cada informe completat, cerca enviaments per nom o plantilla, revisa l'historial de camps i torna a exportar PDF signats o paquets ZIP en un clic.",
+    "secondaryCta": "Veure informes periòdics",
+    "previewAria": "Vista prèvia del panell d'enviaments i anàlisi",
+    "winTitle": "Enviaments i anàlisi",
+    "winBadge": "SQLite local",
+    "kpis": [
+      { "label": "Enviaments", "value": "148" },
+      { "label": "PDF signats", "value": "139" },
+      { "label": "Plantilles", "value": "11" },
+      { "label": "Temps mitjà", "value": "32s" }
+    ],
+    "rows": [
+      { "name": "Empire Grade Fire", "template": " · ICS 201", "pill": "Signat · PDF", "ok": true },
+      { "name": "Highway 9 MVA", "template": " · NFIRS-1", "pill": "Exportat · ZIP", "ok": false },
+      { "name": "Bonny Doon Brush", "template": " · ICS 202", "pill": "Signat · PDF", "ok": true }
+    ],
+    "cards": [
+      {
+        "over": "Traçabilitat",
+        "title": "Cada narrativa, camp i fitxer conservat",
+        "description": "Obre qualsevol enviament anterior per revisar la narrativa original al costat del PDF generat en aquell moment o tornar a descarregar-lo sense reexecutar el pipeline."
+      },
+      {
+        "over": "Propietat de les dades",
+        "title": "Base de dades 100 % local amb esborrat segur",
+        "description": "Els registres i mètriques viuen al teu SQLite local o instància Postgres del parc, mai en núvols de telemetria de tercers."
+      }
+    ],
+    "related": [
+      { "label": "Informes periòdics", "to": "/products/periodic-reports/" },
+      { "label": "Signatura amb certificat digital", "to": "/products/digital-signing/" },
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" }
+    ]
+  },
+  "templatePacks": {
+    "crumb": "Paquets de plantilles (ZIP)",
+    "eyebrow": "Compliment i signatura",
+    "title": "Paquets de plantilles (ZIP)",
+    "lead": "Empaqueta plantilles PDF i els seus esquemes personalitzats en un fitxer .zip portàtil. Comparteix lots estandarditzats ICS, NFIRS o municipals entre parcs fins i tot fora de línia.",
+    "secondaryCta": "Obre Estudi de plantilles",
+    "previewAria": "Explorador del paquet ZIP de plantilles",
+    "winTitle": "ics-wildland-pack-v1.zip",
+    "winBadge": "Paquet portàtil",
+    "rows": [
+      { "file": "manifest.json", "meta": "2.1 KB", "highlight": false },
+      { "file": "templates/ICS_201_Briefing.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/ICS_202_Objectives.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/ICS_209_Status.pdf", "meta": "PDF + esquema", "highlight": true },
+      { "file": "templates/NFIRS_1_Basic.pdf", "meta": "PDF + esquema", "highlight": true }
+    ],
+    "over": "Distribució entre parcs",
+    "heading": "Configura un cop i desplega a tots els equips.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Prepara i ajusta",
+        "description": "Organitza els PDF de la teva agència i les seves descripcions a l'Estudi de plantilles fins que cada camp encaixi."
+      },
+      {
+        "num": "2",
+        "title": "Exporta com a .zip",
+        "description": "Descarrega un únic paquet comprimit amb els PDF originals i els seus esquemes validats."
+      },
+      {
+        "num": "3",
+        "title": "Importa fora de línia",
+        "description": "Deixa anar el .zip a qualsevol biblioteca de FireForm en portàtils aïllats, sense internet ni registre."
+      }
+    ],
+    "related": [
+      { "label": "Estudi de plantilles", "to": "/products/template-studio/" },
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" },
+      { "label": "Informes periòdics", "to": "/products/periodic-reports/" }
+    ]
+  },
+  "templateStudio": {
+    "crumb": "Estudi de plantilles",
+    "eyebrow": "Entrada i extracció",
+    "title": "Estudi de plantilles",
+    "lead": "Puja qualsevol PDF emplenable de la teva agència i inspecciona cada camp visualment. Canvia etiquetes, afegeix pistes d'extracció, agrupa caselles i verifica esquemes abans d'omplir un sol informe.",
+    "secondaryCta": "Explora paquets de plantilles",
+    "previewAria": "Inspector visual de camps de l'Estudi de plantilles",
+    "winTitle": "Constructor · ICS_201.pdf",
+    "winBadge": "42 camps detectats",
+    "fields": [
+      { "tag": "text · incident_name", "label": "1. Nom de l'incident" },
+      { "tag": "date_time · initiated_at", "label": "3. Data / hora d'inici" },
+      { "tag": "signature · prepared_sig", "label": "6. Signatura de qui prepara" }
+    ],
+    "inspectorTitle": "Inspector d'esquema",
+    "inspectorFormat": "JSON",
+    "inspectorRows": [
+      { "label": "ID de camp", "value": "incident_name", "kind": "mono" },
+      { "label": "Tipus", "value": "Text", "kind": "pill" },
+      { "label": "Obligatori", "value": "Sí", "kind": "plain" },
+      { "label": "Pista", "value": "Títol oficial de l'incident", "kind": "muted" }
+    ],
+    "over": "Pensat per a formularis locals",
+    "heading": "Personalitza cada PDF de la teva agència sense programar.",
+    "bentoOver": "Anàlisi automàtica AcroForm",
+    "bentoTitle": "Detecció immediata de camps en qualsevol PDF estàndard",
+    "bentoDescription": "Arrossega PDF d'ICS, NFIRS, inspeccions municipals o emergències regionals. L'Estudi llegeix els widgets AcroForm, coordenades i tipus en un esquema editable.",
+    "badges": ["Text", "Casella", "Grup de ràdio", "Signatura", "Desplegable"],
+    "sideCards": [
+      {
+        "title": "Pistes de camp llegibles",
+        "description": "Dona descripcions clares a noms críptics de widgets com <code>txt_14a</code> per mantenir la precisió a tot l'equip."
+      },
+      {
+        "title": "Canvi en un clic a l'emplenador IA",
+        "description": "Alterna fàcilment entre el Constructor de plantilles i l'Emplenador IA dins de Studio per provar els canvis a l'instant."
+      }
+    ],
+    "related": [
+      { "label": "Paquets de plantilles (ZIP)", "to": "/products/template-packs/" },
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" },
+      { "label": "Signatura amb certificat digital", "to": "/products/digital-signing/" }
+    ]
+  },
+  "voiceRecognition": {
+    "crumb": "Reconeixement de veu a text",
+    "eyebrow": "Entrada i extracció",
+    "title": "Reconeixement de veu a text",
+    "lead": "Dicta notes directament a FireForm o importa gravacions de ràdio. La transcripció local amb Whisper converteix la veu en text editable al teu dispositiu sense enviar-la al núvol.",
+    "secondaryCta": "Veure emplenat de formularis",
+    "badges": [".wav", ".mp3", ".m4a", ".ogg", ".webm", "Sidecar Whisper local"],
+    "previewAria": "Vista prèvia de dictat en directe",
+    "winTitle": "Whisper Local · Flux",
+    "winBadge": "Gravant · CA",
+    "transcript": "«Engine 14 despatxat a les 14:05 del 12 de desembre per un incendi de vegetació al costat d'Empire Grade Road prop de Bonny Doon. Nom Empire Grade Fire, CA-CZU-004512. La capitana Dana Ortiz va assumir el comandament...»",
+    "privacyLeft": "Àudio processat 100 % en local",
+    "privacyRight": "0 bytes enviats fora",
+    "shotAlt": "FireForm Studio mostrant el botó Dicta al panell de Narrativa de l'incident al costat de l'ICS 201",
+    "shotCaption": "Estudi i espai de treball · Dicta al costat del teu PDF",
+    "shotTag": "ICS 201",
+    "over": "Dos modes d'entrada",
+    "heading": "Parla en directe o transcriu gravacions de camp.",
+    "description": "Ja sigui dictant en tornar al parc o important una nota de veu posterior a l'incident, Whisper porta el text a l'editor de Narrativa perquè verifiquis cada paraula abans d'omplir.",
+    "items": [
+      "<strong>Streaming en temps real:</strong> Les paraules apareixen mentre parles amb resposta visual del micròfon.",
+      "<strong>Reconeixement multilingüe:</strong> Entén anglès, castellà i català sense canviar d'eina.",
+      "<strong>Privadesa de parc:</strong> Funciona amb el sidecar Whisper inclòs o un servei Docker local."
+    ],
+    "related": [
+      { "label": "Emplenat automàtic de formularis", "to": "/products/form-filling/" },
+      { "label": "Suport multilingüe", "to": "/products/languages/" },
+      { "label": "Analitzador d'estat del servei", "to": "/products/service-analyzer/" }
+    ]
+  }
+}

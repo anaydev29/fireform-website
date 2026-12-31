@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "Recognized Digital Public Good",
+    "badgeText": "Digital Public Goods Alliance",
+    "title": "Digital Public Good & SDG Relevance",
+    "subtitleBefore": "The Digital Public Goods Alliance ",
+    "subtitleLink": "recognizes FireForm as a Digital Public Good",
+    "subtitleAfter": ". This page covers how it relates to the UN Sustainable Development Goals and how it meets the DPG standard."
+  },
+  "sdgs": {
+    "heading": "Relevant Sustainable Development Goals",
+    "targetLabel": "Target",
+    "contributionLabel": "How FireForm contributes:",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "SDG 16: Peace, Justice and Strong Institutions",
+        "target": "Target 16.6:",
+        "targetText": "Develop effective, accountable and transparent institutions at all levels.",
+        "contribution": "Responders often file the same incident on several agencies' forms. FireForm fills those forms from one description, so the same facts are entered once and appear the same way on every form."
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "SDG 11: Sustainable Cities and Communities",
+        "target": "Target 11.b:",
+        "targetText": "Increase the number of cities implementing integrated policies towards disaster resilience.",
+        "contribution": "Less time re-typing the same report leaves first responders more time for training, prevention and response."
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "SDG 9: Industry, Innovation and Infrastructure",
+        "target": "Target 9.4:",
+        "targetText": "Upgrade infrastructure to make systems resource-efficient and environmentally sound.",
+        "contribution": "FireForm is free, open-source software that runs on an ordinary computer with open-weight AI models, so agencies can modernize paperwork without new infrastructure or licenses."
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "Clear Ownership & Accountability",
+    "p1": "In accordance with the Digital Public Goods Alliance requirements for Open Software, the ownership and accountability of the FireForm project and all its produced assets are clearly defined.",
+    "p2Label": "Accountable Entity:",
+    "p2Text": "The intellectual property and copyright of the software code and content are owned by the original core creators: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés, and Jan Sans.",
+    "p3": "This ownership is publicly documented and verifiable across our project's assets:",
+    "li1Label": "Software License:",
+    "li1Before": "Detailed in our public ",
+    "li1Link": "MIT License",
+    "li1After": ".",
+    "li2Label": "Source Repository:",
+    "li2Before": "Explicitly stated in our ",
+    "li2Link": "GitHub README page",
+    "li2After": ".",
+    "li3Label": "Public Website:",
+    "li3Text": "Documented here on our official project website."
+  },
+  "independence": {
+    "heading": "Platform Independence & Open Standards",
+    "p1": "FireForm has no mandatory proprietary dependencies or closed components that would restrict its MIT License.",
+    "items": {
+      "frontend": "<strong>Frontend:</strong> React, Electron, Node.js (declared in <code>package.json</code>).",
+      "backend": "<strong>Backend:</strong> Python and FastAPI, with SQLite by default or PostgreSQL (declared in <code>requirements.txt</code>).",
+      "ai": "<strong>AI system:</strong> Ollama with open-weight models (default <code>qwen2.5:3b</code>), or llama.cpp or any OpenAI-compatible server, with the server location set by the user. Cloud providers (Gemini, OpenAI, Anthropic) are optional and only used if the user adds an API key.",
+      "voice": "<strong>Voice transcription:</strong> faster-whisper, running locally."
+    },
+    "sbomLabel": "Dependency graph (SBOM):",
+    "sbomBefore": "You can view the full dependency graph on our ",
+    "sbomLink": "GitHub repository",
+    "sbomAfter": "."
+  },
+  "extraction": {
+    "heading": "Mechanism for Extracting Data",
+    "p1": "Digital public goods must let data and content be extracted or imported in a non-proprietary format. In FireForm:",
+    "items": [
+      {
+        "label": "JSON:",
+        "text": "The values the model extracts are structured as JSON."
+      },
+      {
+        "label": "PDF:",
+        "text": "Filled forms are standard PDF files saved on your computer."
+      },
+      {
+        "label": "Open storage:",
+        "text": "Templates and submissions are stored in a SQLite database by default (PostgreSQL is also supported), both readable with standard tools."
+      },
+      {
+        "label": "API access:",
+        "text": "The local FastAPI backend exposes REST endpoints for programmatic access."
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "Privacy by Design & Do No Harm",
+    "p1": "Incident reports often contain personal and medical information. FireForm is local by default: with a local model, narratives, templates and filled forms stay on your computer.",
+    "p2": "If the user chooses a cloud provider or a model server on another machine, FireForm sends incident text and form fields to that service. Weather and address lookups send location data. The first run downloads the AI model. FireForm has no central server and no telemetry. Keeping processing local can help organizations meet their own obligations under laws such as HIPAA, CCPA and GDPR; FireForm itself is not certified under any of them.",
+    "cta": "Privacy Policy"
+  }
+}
