@@ -1,0 +1,260 @@
+{
+  "/": {
+    "title": "FireForm — Déclarez une fois, déposez partout | Remplissage PDF par IA locale",
+    "description": "FireForm est un outil d’IA gratuit, open source et local par défaut pour les premiers secours : dictez ou saisissez un incident une seule fois pour remplir automatiquement vos formulaires ICS et PDF hors ligne. Bien public numérique reconnu par l’ONU.",
+    "keywords": "FireForm, logiciel premiers secours, formulaires ICS, remplissage PDF, IA locale, llama.cpp, gestion d’urgence, Bien public numérique, open source",
+    "og": {
+      "title": "FireForm — Déclarez une fois, déposez partout",
+      "description": "Outil d’IA open source et local par défaut pour les premiers secours. Décrivez un incident une seule fois et remplissez vos formulaires ICS et PDF hors ligne. Bien public numérique reconnu.",
+      "imageAlt": "FireForm — Remplissage de formulaires par IA locale et open source pour les premiers secours"
+    },
+    "twitter": {
+      "title": "FireForm — Déclarez une fois, déposez partout",
+      "description": "Outil d’IA open source et local par défaut pour les premiers secours. Décrivez un incident une seule fois et remplissez vos formulaires PDF hors ligne."
+    }
+  },
+  "/download": {
+    "title": "Télécharger FireForm v1.1.3 (macOS, Windows, Linux) — FireForm",
+    "description": "Téléchargez FireForm v1.1.3 pour macOS (.dmg), Windows (.exe) et Linux (.AppImage). Remplissage de formulaires par IA gratuit, open source et local par défaut.",
+    "og": {
+      "title": "Télécharger FireForm v1.1.3 — macOS, Windows et Linux",
+      "description": "Installateurs de bureau gratuits et open source pour FireForm. Fonctionne localement sur votre ordinateur avec IA intégrée."
+    },
+    "twitter": {
+      "title": "Télécharger FireForm v1.1.3 — macOS, Windows et Linux",
+      "description": "Installateurs de bureau gratuits et open source pour FireForm. Fonctionne localement sur votre ordinateur avec IA intégrée."
+    }
+  },
+  "/dpg": {
+    "title": "Bien public numérique et ODD de l’ONU — FireForm",
+    "description": "FireForm est un Bien public numérique open source reconnu, aligné sur les Objectifs de développement durable 16, 11 et 9 des Nations Unies.",
+    "og": {
+      "title": "Bien public numérique et ODD de l’ONU — FireForm",
+      "description": "Comment FireForm s’aligne sur les Objectifs de développement durable 16, 11 et 9 de l’ONU et sur la norme des Biens publics numériques."
+    },
+    "twitter": {
+      "title": "Bien public numérique et ODD de l’ONU — FireForm",
+      "description": "Comment FireForm s’aligne sur les Objectifs de développement durable 16, 11 et 9 de l’ONU et sur la norme des Biens publics numériques."
+    }
+  },
+  "/privacy": {
+    "title": "Politique de confidentialité — FireForm",
+    "description": "Politique de confidentialité de FireForm : traitement local par défaut et transparence totale sur les cas où les données peuvent quitter votre ordinateur.",
+    "og": {
+      "title": "Politique de confidentialité — FireForm",
+      "description": "Politique de confidentialité de FireForm : local par défaut et cas précis de sortie des données."
+    }
+  },
+  "/terms": {
+    "title": "Conditions d’utilisation — FireForm",
+    "description": "Conditions d’utilisation de FireForm et modalités de la licence MIT pour l’application de bureau open source FireForm.",
+    "og": {
+      "title": "Conditions d’utilisation — FireForm",
+      "description": "Conditions d’utilisation de FireForm et modalités de la licence MIT."
+    }
+  },
+  "/about": {
+    "title": "À propos de FireForm — Équipe, presse, contribution et gouvernance",
+    "description": "Rencontrez l’équipe FireForm, consultez la presse, découvrez comment contribuer et lisez notre politique de confidentialité et nos conditions.",
+    "og": {
+      "title": "À propos de FireForm — Équipe, presse, contribution et gouvernance",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "À propos de FireForm — Équipe, presse, contribution et gouvernance",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/about/contribute": {
+    "title": "Comment contribuer — FireForm",
+    "description": "Contribuez du code, des modèles PDF d’incident ou de la documentation à FireForm.",
+    "og": {
+      "title": "Comment contribuer — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "Comment contribuer — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/about/news": {
+    "title": "Actualités et presse — FireForm",
+    "description": "Couverture presse, citations, articles UN Reboot the Earth, reconnaissance DPGA et actualités LinkedIn de FireForm.",
+    "og": {
+      "title": "Actualités et presse — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "Actualités et presse — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/about/publications": {
+    "title": "Publications et articles — FireForm",
+    "description": "Publications de recherche et articles techniques de l’équipe FireForm, dont notre article de benchmark Zenodo sur le remplissage d’urgence par LLM local.",
+    "og": {
+      "title": "Publications et articles — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "Publications et articles — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/about/team": {
+    "title": "Équipe et fondateurs — FireForm",
+    "description": "Rencontrez les 5 fondateurs, mainteneurs et contributeurs qui construisent FireForm.",
+    "og": {
+      "title": "Équipe et fondateurs — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "Équipe et fondateurs — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/products": {
+    "title": "Produits et modules de la plateforme — FireForm",
+    "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques.",
+    "og": {
+      "title": "Produits et modules de la plateforme — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    },
+    "twitter": {
+      "title": "Produits et modules de la plateforme — FireForm",
+      "description": "Découvrez tous les modules FireForm : dictée vocale Whisper hors ligne, remplissage PDF automatique, IA locale llama.cpp, signature numérique native, packs de modèles, analyses et rapports périodiques."
+    }
+  },
+  "/products/digital-signing": {
+    "title": "Signature par certificat numérique — FireForm",
+    "description": "Signez cryptographiquement vos PDF remplis avec votre Trousseau macOS ou votre magasin de certificats Windows sans stocker de mots de passe dans FireForm.",
+    "og": {
+      "title": "Signature par certificat numérique — FireForm",
+      "description": "Signez cryptographiquement vos PDF remplis avec votre Trousseau macOS ou votre magasin de certificats Windows sans stocker de mots de passe dans FireForm."
+    },
+    "twitter": {
+      "title": "Signature par certificat numérique — FireForm",
+      "description": "Signez cryptographiquement vos PDF remplis avec votre Trousseau macOS ou votre magasin de certificats Windows sans stocker de mots de passe dans FireForm."
+    }
+  },
+  "/products/form-filling": {
+    "title": "Remplissage automatique de formulaires — FireForm",
+    "description": "Transformez un seul récit d’incident saisi ou dicté en formulaires ICS et PDF remplis avec précision tout en gardant le contrôle humain.",
+    "og": {
+      "title": "Remplissage automatique de formulaires — FireForm",
+      "description": "Transformez un seul récit d’incident saisi ou dicté en formulaires ICS et PDF remplis avec précision tout en gardant le contrôle humain."
+    },
+    "twitter": {
+      "title": "Remplissage automatique de formulaires — FireForm",
+      "description": "Transformez un seul récit d’incident saisi ou dicté en formulaires ICS et PDF remplis avec précision tout en gardant le contrôle humain."
+    }
+  },
+  "/products/languages": {
+    "title": "Prise en charge multilingue — FireForm",
+    "description": "Basculez l’interface de FireForm et les prompts d’extraction IA entre l’anglais, l’espagnol et le catalan.",
+    "og": {
+      "title": "Prise en charge multilingue — FireForm",
+      "description": "Basculez l’interface de FireForm et les prompts d’extraction IA entre l’anglais, l’espagnol et le catalan."
+    },
+    "twitter": {
+      "title": "Prise en charge multilingue — FireForm",
+      "description": "Basculez l’interface de FireForm et les prompts d’extraction IA entre l’anglais, l’espagnol et le catalan."
+    }
+  },
+  "/products/llm-providers": {
+    "title": "Fournisseurs et modèles LLM — FireForm",
+    "description": "Exécutez des modèles GGUF locaux avec le moteur llama.cpp intégré de FireForm, connectez-vous à Ollama ou utilisez en option OpenAI, Gemini ou Anthropic.",
+    "og": {
+      "title": "Fournisseurs et modèles LLM — FireForm",
+      "description": "Exécutez des modèles GGUF locaux avec le moteur llama.cpp intégré de FireForm, connectez-vous à Ollama ou utilisez en option OpenAI, Gemini ou Anthropic."
+    },
+    "twitter": {
+      "title": "Fournisseurs et modèles LLM — FireForm",
+      "description": "Exécutez des modèles GGUF locaux avec le moteur llama.cpp intégré de FireForm, connectez-vous à Ollama ou utilisez en option OpenAI, Gemini ou Anthropic."
+    }
+  },
+  "/products/periodic-reports": {
+    "title": "Rapports périodiques — FireForm",
+    "description": "Générez des rapports de synthèse d’incidents mensuels, trimestriels et annuels au format PDF ou JSON directement depuis votre historique FireForm.",
+    "og": {
+      "title": "Rapports périodiques — FireForm",
+      "description": "Générez des rapports de synthèse d’incidents mensuels, trimestriels et annuels au format PDF ou JSON directement depuis votre historique FireForm."
+    },
+    "twitter": {
+      "title": "Rapports périodiques — FireForm",
+      "description": "Générez des rapports de synthèse d’incidents mensuels, trimestriels et annuels au format PDF ou JSON directement depuis votre historique FireForm."
+    }
+  },
+  "/products/profile-context": {
+    "title": "Contexte de profil d’officier — FireForm",
+    "description": "Enregistrez votre nom, fonction, rôle et attributs personnalisés comme le matricule ou l’identifiant de caserne pour pré-remplir les champs d’identité.",
+    "og": {
+      "title": "Contexte de profil d’officier — FireForm",
+      "description": "Enregistrez votre nom, fonction, rôle et attributs personnalisés comme le matricule ou l’identifiant de caserne pour pré-remplir les champs d’identité."
+    },
+    "twitter": {
+      "title": "Contexte de profil d’officier — FireForm",
+      "description": "Enregistrez votre nom, fonction, rôle et attributs personnalisés comme le matricule ou l’identifiant de caserne pour pré-remplir les champs d’identité."
+    }
+  },
+  "/products/service-analyzer": {
+    "title": "Analyseur d’état des services — FireForm",
+    "description": "Diagnostiquez en quelques secondes la connectivité et la latence des ports du backend, de la base de données, de Whisper, d’Ollama et de llama.cpp.",
+    "og": {
+      "title": "Analyseur d’état des services — FireForm",
+      "description": "Diagnostiquez en quelques secondes la connectivité et la latence des ports du backend, de la base de données, de Whisper, d’Ollama et de llama.cpp."
+    },
+    "twitter": {
+      "title": "Analyseur d’état des services — FireForm",
+      "description": "Diagnostiquez en quelques secondes la connectivité et la latence des ports du backend, de la base de données, de Whisper, d’Ollama et de llama.cpp."
+    }
+  },
+  "/products/submissions-analytics": {
+    "title": "Soumissions et analyses — FireForm",
+    "description": "Parcourez les formulaires déjà remplis, copiez les récits d’incident, inspectez les PDF et suivez les tendances de dépôt dans Soumissions et analyses.",
+    "og": {
+      "title": "Soumissions et analyses — FireForm",
+      "description": "Parcourez les formulaires déjà remplis, copiez les récits d’incident, inspectez les PDF et suivez les tendances de dépôt dans Soumissions et analyses."
+    },
+    "twitter": {
+      "title": "Soumissions et analyses — FireForm",
+      "description": "Parcourez les formulaires déjà remplis, copiez les récits d’incident, inspectez les PDF et suivez les tendances de dépôt dans Soumissions et analyses."
+    }
+  },
+  "/products/template-packs": {
+    "title": "Packs de modèles (ZIP) — FireForm",
+    "description": "Partagez des lots de modèles PDF standardisés entre casernes grâce à l’import et l’export ZIP avec contrôle d’intégrité de FireForm.",
+    "og": {
+      "title": "Packs de modèles (ZIP) — FireForm",
+      "description": "Partagez des lots de modèles PDF standardisés entre casernes grâce à l’import et l’export ZIP avec contrôle d’intégrité de FireForm."
+    },
+    "twitter": {
+      "title": "Packs de modèles (ZIP) — FireForm",
+      "description": "Partagez des lots de modèles PDF standardisés entre casernes grâce à l’import et l’export ZIP avec contrôle d’intégrité de FireForm."
+    }
+  },
+  "/products/template-studio": {
+    "title": "Studio de modèles — FireForm",
+    "description": "Concevez, inspectez et personnalisez des modèles PDF remplissables avec l’espace de travail interactif du Studio FireForm.",
+    "og": {
+      "title": "Studio de modèles — FireForm",
+      "description": "Concevez, inspectez et personnalisez des modèles PDF remplissables avec l’espace de travail interactif du Studio FireForm."
+    },
+    "twitter": {
+      "title": "Studio de modèles — FireForm",
+      "description": "Concevez, inspectez et personnalisez des modèles PDF remplissables avec l’espace de travail interactif du Studio FireForm."
+    }
+  },
+  "/products/voice-recognition": {
+    "title": "Reconnaissance vocale — FireForm",
+    "description": "Dictez vos rapports d’incident hors ligne avec le moteur local Whisper de FireForm et la transcription en continu en temps réel.",
+    "og": {
+      "title": "Reconnaissance vocale — FireForm",
+      "description": "Dictez vos rapports d’incident hors ligne avec le moteur local Whisper de FireForm et la transcription en continu en temps réel."
+    },
+    "twitter": {
+      "title": "Reconnaissance vocale — FireForm",
+      "description": "Dictez vos rapports d’incident hors ligne avec le moteur local Whisper de FireForm et la transcription en continu en temps réel."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "header": {
+    "badgeStars": "版本发布",
+    "badgeText": "FireForm v1.1.3",
+    "title": "下载 FireForm",
+    "subtitle": "免费开源，无需注册账号，无需订阅。FireForm 默认使用本地 AI 模型在您的电脑上运行。",
+    "tutorialCta": "安装教程 ↓"
+  },
+  "platforms": {
+    "macos": {
+      "name": "macOS",
+      "specs": "Apple Silicon (arm64)",
+      "feat1": "内置 <code>llama.cpp</code> 与 Whisper（无需安装 Ollama）",
+      "feat2": "尚未签名：请右键点击应用，然后选择“打开”",
+      "feat3": "包含后端与语音转写服务",
+      "cta": "下载 .dmg (705 MB)",
+      "subnote": "将 FireForm 拖入“应用程序”文件夹"
+    },
+    "windows": {
+      "name": "Windows",
+      "specs": "Windows 10 / 11 (64 位 x64)",
+      "feat1": "内置 <code>llama.cpp</code> 与 Whisper（无需安装 Ollama）",
+      "feat2": "尚未签名：SmartScreen 可能会弹出提示",
+      "feat3": "自动添加桌面与开始菜单快捷方式",
+      "cta": "下载 .exe (714 MB)",
+      "subnote": "Windows 安装程序"
+    },
+    "linux": {
+      "name": "Linux",
+      "specs": "x86_64 AppImage",
+      "feat1": "内置 <code>llama.cpp</code> 与 Whisper（无需安装 Ollama）",
+      "feat2": "单个便携可执行文件",
+      "feat3": "无需 root 权限即可运行",
+      "cta": "下载 .AppImage (1,080 MB)",
+      "subnote": "chmod +x FireForm-1.1.3.AppImage"
+    }
+  },
+  "releaseNotes": {
+    "version": "FireForm v1.1.3",
+    "link": "在 GitHub 查看发布说明与全部文件"
+  },
+  "tutorial": {
+    "over": "分步教程",
+    "heading": "安装与首次启动教程。",
+    "description": "按照以下 6 个步骤安装 FireForm、配置本地 AI 模型，并填写您的第一份事件 PDF 表单。",
+    "steps": [
+      {
+        "num": "01",
+        "title": "下载安装包",
+        "description": "在上方选择适合您电脑的版本：macOS Apple Silicon（<code>.dmg</code>）、Windows 64 位（<code>.exe</code>）或 Linux（<code>.AppImage</code>）。"
+      },
+      {
+        "num": "02",
+        "title": "安装 FireForm",
+        "description": "在 macOS 上将 FireForm 拖入“应用程序”文件夹，在 Windows 上运行安装向导，或在 Linux 上为 AppImage 赋予可执行权限。"
+      },
+      {
+        "num": "03",
+        "title": "等待 <code>llama.cpp</code> 初始化",
+        "description": "启动时，FireForm 会在后台自动准备内置的 <code>llama.cpp</code> 推理运行时和 Whisper 语音转文字伴生服务。"
+      },
+      {
+        "num": "04",
+        "title": "在启动弹窗中选择模型",
+        "description": "设置向导会询问您希望如何运行 AI：拉取本地模型（推荐：下载默认的 <code>Qwen2.5-1.5B-Instruct</code> 模型）、加载现有的 <code>.gguf</code> 文件，或配置 API 密钥。"
+      },
+      {
+        "num": "05",
+        "title": "在服务状态分析器中验证",
+        "description": "点击顶部栏的状态指示器，确认核心服务均显示为<strong>已连接（Connected）</strong>且所选模型处于活动状态。"
+      },
+      {
+        "num": "06",
+        "title": "开始录制并填写表单",
+        "description": "打开工作室与工作区，口述或输入您的事件叙述，即可在所有选定模板中生成已填写的 PDF。"
+      }
+    ],
+    "notes": {
+      "macosTitle": "macOS 提示",
+      "macosBody": "未签名版本：首次启动时，请在 <code>Applications</code> 中右键点击 FireForm 并选择<strong>打开</strong>。",
+      "windowsTitle": "Windows 提示",
+      "windowsBody": "如果运行 <code>FireForm-Setup-1.1.3.exe</code> 时弹出 SmartScreen 警告，请点击<strong>更多信息</strong> → <strong>仍要运行</strong>。",
+      "linuxTitle": "Linux 提示",
+      "linuxBody": "赋予 AppImage 可执行权限并运行：",
+      "linuxCmd": "chmod +x FireForm-1.1.3.AppImage && ./FireForm-1.1.3.AppImage"
+    },
+    "helpBefore": "安装遇到问题？请前往 ",
+    "helpDiscord": "Discord",
+    "helpMiddle": " 提问，或在 ",
+    "helpGithub": "GitHub",
+    "helpAfter": " 提交 Issue。"
+  },
+  "requirements": {
+    "pill": "开始之前",
+    "title": "系统要求",
+    "subtitle": "以下要求适用于默认的本地运行配置。",
+    "items": [
+      {
+        "title": "本地 AI 运行时",
+        "value": "内置（llama.cpp）",
+        "description": "<code>llama.cpp</code> 和 Whisper 已内置于桌面应用中，无需单独安装 Ollama 或配置终端环境。您仍可在设置中按需启用 Ollama 或云端 API。"
+      },
+      {
+        "title": "内存（RAM）",
+        "value": "最低 8 GB",
+        "description": "推荐 16 GB。更大的 GGUF 模型可能需要更多内存。"
+      },
+      {
+        "title": "磁盘空间",
+        "value": "约需 3–4 GB 可用空间",
+        "description": "用于存放桌面应用、内置运行时、本地数据库及默认的 <code>Qwen2.5-1.5B-Instruct</code> 模型（约 1.1 GB）。"
+      },
+      {
+        "title": "网络",
+        "value": "仅首次下载模型",
+        "description": "首次启动时将在应用内下载默认 GGUF 模型。此后，语音听写、表单填写和 PDF 签名均可 100% 离线工作。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "common": {
+    "brandName": "FireForm",
+    "skipToContent": "跳至正文",
+    "github": "GitHub",
+    "download": "下载",
+    "discord": "Discord",
+    "linkedin": "LinkedIn",
+    "readArrow": "阅读 →",
+    "viewArrow": "查看 →",
+    "breadcrumbAria": "面包屑导航"
+  },
+  "lang": {
+    "label": "语言",
+    "en": "English",
+    "es": "Español",
+    "ca": "Català",
+    "zh": "简体中文",
+    "pt": "Português",
+    "hi": "हिन्दी",
+    "fr": "Français"
+  },
+  "nav": {
+    "mainAria": "主导航",
+    "menuAria": "导航菜单",
+    "products": "产品",
+    "howItWorks": "工作原理",
+    "gsoc": "GSoC",
+    "about": "关于",
+    "contactUs": "联系我们"
+  },
+  "megaProducts": {
+    "title": "FireForm 平台",
+    "subtitle": "打开任意模块，了解它如何融入您的工作流程。",
+    "badge": "v1.1.3 · 本地优先",
+    "groups": {
+      "intake": "采集与提取",
+      "ai": "AI 与基础设施",
+      "insights": "洞察与导出",
+      "compliance": "合规与签名"
+    },
+    "items": {
+      "voice": {
+        "title": "语音转文字识别",
+        "sub": "离线 Whisper 听写与实时流式转写"
+      },
+      "formFilling": {
+        "title": "自动化表单填写",
+        "sub": "一段叙述自动生成完整 PDF"
+      },
+      "templateStudio": {
+        "title": "模板工作室",
+        "sub": "可视化 PDF 字段与结构编辑区"
+      },
+      "llmProviders": {
+        "title": "LLM 提供商与模型",
+        "sub": "内置 llama.cpp、Ollama 及云端 API"
+      },
+      "serviceAnalyzer": {
+        "title": "服务状态分析器",
+        "sub": "实时端口、延迟与健康诊断"
+      },
+      "languages": {
+        "title": "多语言支持",
+        "sub": "英语、西班牙语和加泰罗尼亚语界面与提示词"
+      },
+      "submissions": {
+        "title": "提交记录与分析",
+        "sub": "审计历史、搜索与活动趋势"
+      },
+      "digitalSigning": {
+        "title": "数字证书签名",
+        "sub": "系统原生的加密 PDF 签名"
+      },
+      "profileContext": {
+        "title": "人员档案上下文",
+        "sub": "自动填充警号/编号、职务与机构信息"
+      },
+      "templatePacks": {
+        "title": "模板包（ZIP）",
+        "sub": "导入与导出预定义表单合集"
+      },
+      "periodicReports": {
+        "title": "周期性报告",
+        "sub": "月度、季度与年度 PDF/JSON 汇总"
+      }
+    },
+    "footText": "所有模块均随免费的开源桌面应用一并提供。",
+    "footLink": "探索全部模块"
+  },
+  "megaAbout": {
+    "title": "关于 FireForm",
+    "subtitle": "团队、荣誉认可、参与贡献与治理。",
+    "badge": "数字公共产品",
+    "groups": {
+      "organization": "组织",
+      "community": "社区与法律"
+    },
+    "items": {
+      "team": {
+        "title": "团队与创始人",
+        "sub": "创始人、维护者与贡献者"
+      },
+      "news": {
+        "title": "新闻与媒体",
+        "sub": "联合国 Reboot the Earth、UC Davis 与 LinkedIn"
+      },
+      "dpga": {
+        "title": "DPGA 注册库",
+        "sub": "官方数字公共产品名录"
+      },
+      "contribute": {
+        "title": "如何贡献",
+        "sub": "Discord、GSoC 与开源代码仓库"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "sub": "本地优先数据与零遥测"
+      },
+      "terms": {
+        "title": "条款与 MIT 许可证",
+        "sub": "开源使用与服务条款"
+      }
+    },
+    "footText": "开源数字公共产品 · MIT 许可证",
+    "footLink": "查看完整“关于”页面"
+  },
+  "footer": {
+    "products": "产品",
+    "dpg": "数字公共产品",
+    "privacy": "隐私",
+    "terms": "条款",
+    "releaseNotes": "发布说明",
+    "discord": "Discord",
+    "github": "GitHub",
+    "copyright": "© 2026 FireForm。经认证的数字公共产品。基于 MIT 许可证开源。"
+  },
+  "home": {
+    "hero": {
+      "awardText": "一等奖 · Reboot the Earth",
+      "awardLink": "数字公共产品",
+      "headingLine1": "报告一次，",
+      "headingHighlight": "处处归档。",
+      "description": "输入或口述一份事件报告。FireForm 的 AI 默认在您的电脑上本地运行，根据记录自动填写 PDF 表单，便于您在提交前复核。",
+      "ctaDownload": "免费下载",
+      "ctaHowItWorks": "工作原理",
+      "stats": {
+        "voice": "语音或文字",
+        "local": "默认本地运行",
+        "openSource": "开源免费"
+      }
+    },
+    "demo": {
+      "groupAria": "示例表单字段",
+      "sampleFieldsSuffix": "· 示例字段",
+      "prevFormAria": "上一份表单",
+      "nextFormAria": "下一份表单",
+      "previewLeft": "示例事件",
+      "previewRight": "FireForm \u00a0 / \u00a0 预览",
+      "animationGroupAria": "示例表单动画",
+      "pauseAria": "暂停动画",
+      "playAria": "播放动画",
+      "replayAria": "重播动画",
+      "readyForReview": "示例已填写 · 等待复核",
+      "ics201": {
+        "code": "ICS 201",
+        "title": "事件简报（ICS 201）",
+        "f1Label": "1. 事件名称",
+        "f1Value": "Empire Grade 山火",
+        "f1Narrative": "“Empire Grade 山火，DEMO-2026-0001。”",
+        "f2Label": "2. 事件编号",
+        "f2Value": "DEMO-2026-0001",
+        "f3Label": "3. 启动日期与时间",
+        "f3Value": "12 月 12 日，14:05",
+        "f3Narrative": "“12 月 12 日 14:05。”",
+        "f7Label": "7. 当前与计划目标",
+        "f7Value": "将火势控制在 Felton Empire Road 以南，并保护输电线路走廊。",
+        "f7Narrative": "“保护输电线路走廊。”",
+        "f8Heading": "8. 当前与计划行动",
+        "f8Row1Time": "14:05",
+        "f8Row1Text": "派出 14 号消防车",
+        "f8Row1Narrative": "“14:05 派出 14 号消防车。”",
+        "f8Row2Time": "14:18",
+        "f8Row2Text": "Ortiz 队长接管指挥",
+        "f8Row2Narrative": "“14:18，Ortiz 队长接管指挥。”",
+        "f6Label": "6. 编制人",
+        "f6Value": "Dana Ortiz",
+        "f6Narrative": "“由 Dana Ortiz 队长编制。”",
+        "f6PosLabel": "职位",
+        "f6PosValue": "队长"
+      },
+      "ics209": {
+        "code": "ICS 209",
+        "title": "事件状态摘要（ICS 209）",
+        "f1Label": "1. 事件名称",
+        "f1Value": "Empire Grade 山火",
+        "f1Narrative": "“Empire Grade 山火，DEMO-2026-0001。”",
+        "f2Label": "2. 事件编号",
+        "f2Value": "DEMO-2026-0001",
+        "f4Label": "4. 事件指挥官",
+        "f4Value": "Dana Ortiz",
+        "f4Narrative": "“Dana Ortiz 队长接管指挥。”",
+        "locLabel": "地点",
+        "locValue": "圣克鲁斯县 Bonny Doon 附近 Empire Grade Road 旁。",
+        "locNarrative": "“Bonny Doon 附近 Empire Grade Road 旁。”",
+        "condHeading": "事件状况",
+        "cond1Key": "过火面积",
+        "cond1Val": "约 3 英亩",
+        "cond1Narrative": "“大约三英亩。”",
+        "cond2Key": "风况",
+        "cond2Val": "西南风，8 mph",
+        "cond2Narrative": "“西南风，风速 8 英里/小时。”",
+        "countyLabel": "县",
+        "countyValue": "圣克鲁斯县",
+        "countyNarrative": "“加利福尼亚州圣克鲁斯县。”",
+        "stateLabel": "州",
+        "stateValue": "加利福尼亚州"
+      }
+    },
+    "partners": {
+      "un": "联合国",
+      "ucsc": "UC Santa Cruz",
+      "calFire": "CAL FIRE",
+      "salesforce": "Salesforce",
+      "gsoc": "Google Summer of Code",
+      "dpga": "数字公共产品联盟（DPGA）"
+    },
+    "howItWorks": {
+      "over": "工作原理",
+      "heading": "描述、填写、复核。",
+      "groupAria": "工作室操作演示",
+      "enlargeAria": "放大截图",
+      "enlarge": "放大",
+      "caption": "工作室预览 · v1.1.3 开发版",
+      "steps": [
+        {
+          "title": "描述事件",
+          "description": "输入或口述事件经过。FireForm 会在您的电脑本地完成听写转写。",
+          "alt": "FireForm 工作室中的事件记录"
+        },
+        {
+          "title": "填写表单",
+          "description": "选择模板。模型会根据您的记录自动填写能够识别的字段。",
+          "alt": "FireForm 工作室正在填写示例 ICS 201"
+        },
+        {
+          "title": "复核并导出",
+          "description": "检查填写后的 PDF，在分享前修正任何错误并补充遗漏信息。",
+          "alt": "FireForm 工作室中已填写示例字段的 ICS 201"
+        }
+      ]
+    },
+    "lightbox": {
+      "dialogAria": "FireForm 工作室示例",
+      "prevAria": "上一张截图",
+      "nextAria": "下一张截图",
+      "zoomAria": "切换缩放",
+      "closeAria": "关闭",
+      "screenshotAria": "截图",
+      "fallbackAlt": "工作室截图",
+      "counter": "{{label}} · 第 {{current}} 张，共 {{total}} 张"
+    },
+    "features": {
+      "heading": "应用功能概览",
+      "items": {
+        "templates": {
+          "title": "PDF 模板",
+          "description": "使用 ICS 201 至 213 表单，或添加您自己的可填写 PDF。"
+        },
+        "localAi": {
+          "title": "本地 AI",
+          "description": "默认使用搭配 qwen2.5:3b 的 Ollama。您也可以使用 llama.cpp 或自有的 OpenAI 兼容服务器。"
+        },
+        "cloud": {
+          "title": "云端选项",
+          "description": "仅在您添加 API 密钥时才会使用 Gemini、OpenAI 和 Anthropic，届时您的记录将发送至对应提供商。"
+        },
+        "storage": {
+          "title": "本地存储",
+          "description": "文件保存在本地。天气与地址查询仅在您主动点击时才会联网。"
+        }
+      }
+    },
+    "downloadBand": {
+      "heading": "获取 FireForm",
+      "description": "免费开源，支持 macOS、Windows 和 Linux。",
+      "ctaPlatform": "选择您的平台",
+      "ctaTutorial": "安装教程"
+    },
+    "team": {
+      "over": "团队",
+      "heading": "是谁在打造 FireForm？",
+      "descriptionBefore": "FireForm 荣获 ",
+      "rebootLink": "Reboot the Earth",
+      "descriptionAfter": " 黑客松一等奖，该赛事由联合国与 UC Santa Cruz 联合主办。创始团队成员包括 Juan Álvarez Sánchez、Manuel Carriedo Garrido、Vincent Harkins、Marc Vergés 和 Jan Sans。Salesforce 提供了导师指导。",
+      "marc": {
+        "name": "Marc Vergés",
+        "role": "桌面应用与 AI 流水线",
+        "alt": "Marc Vergés，FireForm 联合创始人",
+        "linkedinAria": "在 LinkedIn 上查看 Marc Vergés"
+      },
+      "vincent": {
+        "name": "Vincent Harkins",
+        "role": "基准测试与字段映射",
+        "alt": "Vincent Harkins，FireForm 联合创始人",
+        "linkedinAria": "在 LinkedIn 上查看 Vincent Harkins"
+      },
+      "maintainers": {
+        "name": "维护者",
+        "role": "Chetan R、Abhishek Kumar 和 Ali Usman"
+      },
+      "contributors": {
+        "name": "贡献者",
+        "role": "志愿者与 Google Summer of Code 贡献者"
+      }
+    },
+    "gsoc": {
+      "over": "Google Summer of Code",
+      "heading": "与联合国 OICT 合作的 GSoC ’26",
+      "description": "在联合国信息和通信技术办公室（OICT）的指导下，GSoC ’26 贡献者 Abhishek Kumar 和 Chetan R 帮助 FireForm 从早期原型蜕变为可用于生产的数字公共产品，并留任核心维护者。",
+      "orgsAria": "Google Summer of Code 与联合国 OICT",
+      "gsocLogoAlt": "Google Summer of Code 徽标",
+      "unLogoAlt": "联合国徽标",
+      "orgTitle": "联合国 OICT · GSoC ’26",
+      "orgMentors": "导师：Marc Vergés 与 Vincent Harkins",
+      "badge": "UN OICT",
+      "chetan": {
+        "initials": "CR",
+        "name": "Chetan R",
+        "role": "GSoC ’26 贡献者 → 维护者",
+        "project": "《FireForm：面向一线应急人员的开源“报告一次，处处归档”系统》",
+        "quote": "“在写下第一行代码前先约定 API 契约，让我明白了真正的开源系统是如何演进的。拆分后端与客户端仓库、迁移至生产级数据库，并将数据提取与表单生成改为后台任务，这些改变了我对可靠性的看法——当一线应急人员依赖软件时，每一种故障模式都至关重要。”",
+        "meta": "导师：Marc Vergés、Vincent Harkins",
+        "link": "GSoC ’26 存档 →",
+        "tags": ["Python", "FastAPI", "Docker", "OpenAPI Contract", "Local LLM", "DevOps"]
+      },
+      "abhishek": {
+        "initials": "AK",
+        "name": "Abhishek Kumar",
+        "role": "GSoC ’26 贡献者 → 维护者",
+        "project": "本地 LLM 提取流水线、基准测试与核心维护",
+        "quote": "“与联合国 OICT 及 FireForm 团队的合作让我体会到，开源工程不仅仅是交付功能，更在于设计能在真实硬件限制下工作的离线优先工具。看到我们的流水线在 ICS 表单上实现 99.5% 的事实保真度并指导新贡献者，彻底改变了我对公益软件的思考方式。”",
+        "meta": "FireForm 研究论文合著者",
+        "link": "阅读论文 →",
+        "tags": ["LLM Pipelines", "ICS Benchmarks", "Python", "Research", "Code Review"]
+      },
+      "next": {
+        "heading": "期待 GSoC ’27？",
+        "descriptionBefore": "有兴趣在 Google Summer of Code 2027 为 FireForm 贡献代码吗？加入我们的 Discord，浏览 ",
+        "descriptionMiddle": " 与 ",
+        "descriptionAfter": " 中的开放 Issue，一起为一线应急人员构建开源工具。",
+        "ctaDiscord": "加入 Discord",
+        "ctaContribute": "如何贡献"
+      }
+    },
+    "join": {
+      "over": "社区",
+      "heading": "共同打造 FireForm。",
+      "description": "您在日常工作中使用事件表单吗？告诉我们哪些改进能让填写更轻松，或者直接参与改进这款应用。",
+      "ctaGithub": "GitHub",
+      "ctaGuide": "贡献指南",
+      "meetingTitle": "每周社区例会",
+      "meetingDescription": "与团队见面并提出您的问题。请查看 Discord 了解当前的会议日期与时间。",
+      "ctaDiscord": "加入我们的 Discord"
+    },
+    "news": {
+      "over": "新闻与媒体",
+      "heading": "媒体报道。",
+      "allLink": "查看全部媒体报道与 LinkedIn 动态 →",
+      "quote": "“去做一件切实可行、且有明确目标受众的产品。当你解决了一个真实的需求，哪怕它看起来很小，也能产生巨大的影响。”",
+      "citeName": "Marc Vergés",
+      "citeRest": "，FireForm 联合创始人 — 联合国 Reboot the Earth UC Davis AMA 问答环节",
+      "items": {
+        "ucDavis": {
+          "logoAlt": "联合国徽标",
+          "meta": "UC Davis 图书馆与联合国 OICT · 2026 年 12 月",
+          "title": "Reboot the Earth 走进 UC Davis：学生们为防灾与农业开发开源工具"
+        },
+        "ucsc": {
+          "logoAlt": "UC Santa Cruz 徽标",
+          "meta": "UC Santa Cruz 新闻 · 2025 年 11 月",
+          "title": "Reboot the Earth 黑客松上的山火减灾 AI 解决方案"
+        },
+        "dpga": {
+          "logoAlt": "数字公共产品联盟徽标",
+          "meta": "数字公共产品联盟（DPGA）",
+          "title": "FireForm 获准列入官方 DPGA 注册库"
+        }
+      }
+    },
+    "contact": {
+      "over": "联系我们",
+      "heading": "咨询、试点或媒体合作？",
+      "description": "如需机构部署、定制 PDF 表单包、媒体垂询或合作交流，请随时联系我们。您的邮件客户端将直接打开并自动填入邮件草稿。",
+      "ctaDirect": "打开邮件客户端",
+      "ctaAbout": "关于与媒体",
+      "nameLabel": "姓名",
+      "namePlaceholder": "Dana Ortiz 队长",
+      "orgLabel": "部门或机构",
+      "orgPlaceholder": "圣克鲁斯消防局 / 志愿者",
+      "topicLabel": "主题",
+      "topics": {
+        "deployment": "机构部署与试点",
+        "general": "一般咨询",
+        "press": "新闻与媒体",
+        "contributor": "参与贡献与 GSoC",
+        "security": "安全与隐私"
+      },
+      "messageLabel": "留言内容",
+      "messagePlaceholder": "请介绍您的表单类型、硬件环境或具体问题...",
+      "submit": "发送咨询",
+      "statusOpened": "正在打开您的邮件客户端并载入已准备好的咨询内容。",
+      "emailSubjectDefault": "[FireForm] General Inquiry",
+      "emailLineName": "Name: {{name}}",
+      "emailLineOrg": "Organization / Role: {{org}}",
+      "emailLineTopic": "Topic: {{topic}}"
+    }
+  },
+  "notFound": {
+    "metaTitle": "页面未找到 — FireForm",
+    "badge": "404 · 页面未找到",
+    "title": "页面未找到",
+    "description": "我们找不到您请求的页面。请返回 FireForm 首页继续探索平台。",
+    "backHome": "返回首页",
+    "viewAllProducts": "探索产品"
+  }
+}

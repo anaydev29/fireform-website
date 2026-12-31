@@ -13,7 +13,7 @@ This repository contains the website built with **Vite + React + TypeScript** (a
 - **Vite** (`base: '/'` for custom domain `thefireform.org`)
 - **React 19** + **TypeScript**
 - **React Router** (`BrowserRouter` with all 22 routes)
-- **i18next / react-i18next** (`src/i18n/`, `en` default & `fallbackLng: 'en'`, with `es` and `ca` translations)
+- **i18next / react-i18next** (`src/i18n/`, `en` bundled eagerly as default & `fallbackLng: 'en'`, with lazy-loaded `es`, `ca`, `zh`, `pt`, `hi`, and `fr` translations)
 - **Vitest + React Testing Library**
 - Post-build prerender script (`scripts/prerender.mjs`) emitting `dist/<route>/index.html` with route-specific SEO tags and `dist/404.html`
 
@@ -28,11 +28,10 @@ This repository contains the website built with **Vite + React + TypeScript** (a
 | `src/styles.css` | Shared stylesheet preserved from the static site |
 | `src/data/route-meta.json` | Source-of-truth SEO metadata (`title`, meta, canonical, Open Graph, Twitter, JSON-LD) for all 22 routes |
 | `src/data/routes.ts` | Route list and metadata helpers |
-| `src/i18n/` | `i18next` configuration and `locales/{en,es,ca}/*.json` namespaces |
+| `src/i18n/` | `i18next` configuration, lazy locale loader, and `locales/{en,es,ca,zh,pt,hi,fr}/*.json` namespaces |
 | `src/components/` | `Layout`, `Navbar`, `Footer`, `SeoHead`, `HeroDemo`, `StudioWalkthrough`, `ContactSection`, `Icons` |
 | `src/pages/` | Page components for all 22 routes (`HomePage`, `DownloadPage`, `DpgPage`, `PrivacyPage`, `TermsPage`, `About*`, `products/*`) plus `NotFoundPage` |
 | `scripts/prerender.mjs` | Emits `dist/<route>/index.html` for all 22 routes and copies `dist/index.html` to `dist/404.html` |
-| `.github/workflows/deploy.yml` | GitHub Pages workflow (runs only on push to `main`) |
 
 ---
 
@@ -71,37 +70,49 @@ npm run preview
 
 ## Translations (i18n)
 
-The site supports English (`en`, default and fallback), Spanish (`es`), and Catalan (`ca`). Translations live under `src/i18n/locales/<lang>/<namespace>.json` with 8 namespaces: `translation`, `download`, `dpg`, `privacy`, `terms`, `about`, `products`, and `seo`.
+The site supports 7 languages:
+- `en` — English (default, fallback, bundled eagerly)
+- `es` — Español
+- `ca` — Català
+- `zh` — 简体中文 (Simplified Chinese)
+- `pt` — Português (Brazilian Portuguese)
+- `hi` — हिन्दी (Hindi)
+- `fr` — Français (French)
+
+Translations live under `src/i18n/locales/<lang>/<namespace>.json` with 8 namespaces: `translation`, `download`, `dpg`, `privacy`, `terms`, `about`, `products`, and `seo`.
+
+> **Note:** The `es`, `ca`, `zh`, `pt`, `hi`, and `fr` translations should be reviewed by fluent speakers before or after merge.
 
 ### Updating existing copy
 
-1. Edit the corresponding JSON file(s) in `src/i18n/locales/en/` first when changing English source text, then update `es` and `ca` to match.
+1. Edit the corresponding JSON file(s) in `src/i18n/locales/en/` first when changing English source text, then update the other locale directories to match.
 2. Preserve all key names, array lengths, `{{placeholder}}` interpolation tokens, and inline tags (e.g. `<0>...</0>`).
-3. Keep contact form `<option value>` identifiers and `mailto:` subject/body in English; only the visible labels are translated.
-4. Run `npm test` — `src/i18n.test.tsx` verifies key, array length, placeholder, and tag parity across `en`, `es`, and `ca`.
+3. Keep URLs, technical/product names, contact form `<option value>` identifiers, and `mailto:` subject/body in English; only the visible labels are translated.
+4. Run `npm test` — `src/i18n.test.tsx` verifies key, array length, placeholder, and tag parity across all 7 languages.
 
 ### Adding a new language
 
 1. Copy `src/i18n/locales/en/` to `src/i18n/locales/<code>/` and translate each namespace JSON file.
-2. Import and register the new namespace bundles in `src/i18n/index.ts`, and add `<code>` to `SUPPORTED_LANGUAGES`.
-3. Add the language option (native name and compact `<code>` label for narrower desktop widths) in `src/components/LanguageSwitcher.tsx`.
-4. Extend the parity loop in `src/i18n.test.tsx` to include `<code>` and run `npm test && npm run build`.
+2. Add `<code>` to `SUPPORTED_LANGUAGES`, add its lazy dynamic-import loader to `DEFAULT_LOCALE_LOADERS` in `src/i18n/index.ts`, and include `<code>` in the `manualChunks` locale regex in `vite.config.ts`.
+3. Add the `lang.<code>` native endonym key to every locale's `translation.json`, and add the compact desktop code (`<=1120px`) to `COMPACT_LABELS` in `src/components/LanguageSwitcher.tsx`.
+4. Add `<code>` to the switching/persistence checks in `src/i18n.test.tsx` and run `npm test && npm run build`.
 
-### How the `en` fallback works
+### Lazy loading, fallback, and fonts
 
-- `fallbackLng` is set to `'en'` in `src/i18n/index.ts`. If any key is missing in `es` or `ca`, `i18next` automatically renders the English value for that key.
-- The selected language is persisted in `localStorage` under `fireform-lang` and synced to `<html lang>`. Missing, unreadable, or unsupported stored values fall back to `'en'`.
-- Prerendered static HTML files in `dist/` remain in English for crawlers; after hydration, `SeoHead` applies localized `<title>`, `<meta>`, Open Graph, and Twitter tags from the `seo` namespace while leaving `canonical` and `og:url` unchanged.
+- **Lazy loading:** Only `en` is bundled in the main chunk. Non-English locales are grouped into one Vite chunk per language (`locale-<lang>`) and loaded on demand.
+- **No English flash:** On startup, `src/main.tsx` awaits `initI18n()` before mounting React so a saved non-English language in `localStorage` (`fireform-lang`) is loaded before the first paint.
+- **Race-safe switching:** `switchLanguage()` tracks a monotonic request ID so rapid switches always end on the last selected language.
+- **Error & missing-key fallback:** `fallbackLng` is `'en'`. Missing keys render English, invalid or unreadable stored values default to `'en'`, and dynamic-import failures log a warning and fall back cleanly to `'en'` (with `<html lang="en">`) without persisting the failed choice.
+- **Fonts:** Latin languages continue using `Inter`; `html:lang(zh) body` and `html:lang(hi) body` in `src/styles.css` add system CJK and Devanagari font fallbacks without affecting Latin typography metrics.
+- **SEO:** Prerendered static HTML files in `dist/` remain in English for crawlers; after hydration, `SeoHead` applies localized `<title>`, `<meta>`, Open Graph, and Twitter tags from the `seo` namespace while leaving `canonical` and `og:url` unchanged.
 
 ---
 
 ## Deployment
 
-Deployment is configured via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) for **GitHub Pages**, running **only on push to `main`**.
+No GitHub Actions deployment workflow is committed in this repository (`.github/workflows/deploy.yml` was removed on `main`, and a root `CNAME` file containing `thefireform.org` is present alongside `public/CNAME`). Deploy the built `dist/` directory using your repository's configured Pages/hosting setup.
 
-> **Note:** Before merging and deploying to `main`, switch GitHub repository **Settings → Pages → Build and deployment → Source** from *Deploy from a branch (`main`)* to ***GitHub Actions***.
-
-The build outputs:
+The build (`npm run build`) outputs:
 - `dist/index.html` (Home)
 - `dist/<route>/index.html` for all 22 routes with route-specific `<title>`, `<meta>`, `<link rel="canonical">`, Open Graph, Twitter, and JSON-LD tags
 - `dist/404.html` (copy of `dist/index.html`)

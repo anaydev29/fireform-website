@@ -1,11 +1,21 @@
 import { useEffect, useId, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ChevronDownIcon, GlobeIcon } from './Icons';
-import { SUPPORTED_LANGUAGES, type SupportedLanguage } from '../i18n';
+import { SUPPORTED_LANGUAGES, switchLanguage, type SupportedLanguage } from '../i18n';
 
 interface LanguageSwitcherProps {
   variant: 'desktop' | 'mobile';
 }
+
+const COMPACT_LABELS: Record<SupportedLanguage, string> = {
+  en: 'EN',
+  es: 'ES',
+  ca: 'CA',
+  zh: 'ZH',
+  pt: 'PT',
+  hi: 'HI',
+  fr: 'FR',
+};
 
 function useCompactDesktop(): boolean {
   const [compact, setCompact] = useState(() => {
@@ -40,7 +50,7 @@ export function LanguageSwitcher({ variant }: LanguageSwitcherProps) {
     : 'en';
 
   const handleChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
-    void i18n.changeLanguage(event.target.value);
+    void switchLanguage(event.target.value);
   };
 
   return (
@@ -61,9 +71,11 @@ export function LanguageSwitcher({ variant }: LanguageSwitcherProps) {
         value={currentLang}
         onChange={handleChange}
       >
-        <option value="en">{compact ? 'EN' : t('lang.en')}</option>
-        <option value="es">{compact ? 'ES' : t('lang.es')}</option>
-        <option value="ca">{compact ? 'CA' : t('lang.ca')}</option>
+        {SUPPORTED_LANGUAGES.map((code) => (
+          <option key={code} value={code}>
+            {compact ? COMPACT_LABELS[code] : t(`lang.${code}`)}
+          </option>
+        ))}
       </select>
       <ChevronDownIcon className="lang-chevron" />
     </div>

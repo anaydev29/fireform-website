@@ -1,0 +1,100 @@
+{
+  "header": {
+    "badgeStars": "Bem Público Digital reconhecido",
+    "badgeText": "Digital Public Goods Alliance",
+    "title": "Bem Público Digital e Relevância para os ODS",
+    "subtitleBefore": "A Digital Public Goods Alliance ",
+    "subtitleLink": "reconhece o FireForm como um Bem Público Digital",
+    "subtitleAfter": ". Esta página explica como ele se relaciona com os Objetivos de Desenvolvimento Sustentável (ODS) da ONU e como atende ao padrão DPG."
+  },
+  "sdgs": {
+    "heading": "Objetivos de Desenvolvimento Sustentável relevantes",
+    "targetLabel": "Meta",
+    "contributionLabel": "Como o FireForm contribui:",
+    "items": [
+      {
+        "id": "sdg16",
+        "className": "sdg-item sdg-16",
+        "title": "ODS 16: Paz, Justiça e Instituições Eficazes",
+        "target": "Meta 16.6:",
+        "targetText": "Desenvolver instituições eficazes, responsáveis e transparentes em todos os níveis.",
+        "contribution": "Socorristas frequentemente registram o mesmo incidente em formulários de vários órgãos. O FireForm preenche esses formulários a partir de uma única descrição, garantindo que os mesmos fatos sejam inseridos uma vez e apareçam de forma consistente em todos os documentos."
+      },
+      {
+        "id": "sdg11",
+        "className": "sdg-item sdg-11",
+        "title": "ODS 11: Cidades e Comunidades Sustentáveis",
+        "target": "Meta 11.b:",
+        "targetText": "Aumentar o número de cidades que implementam políticas integradas voltadas à resiliência a desastres.",
+        "contribution": "Menos tempo redigitando o mesmo relatório deixa mais tempo para treinamento, prevenção e resposta a emergências."
+      },
+      {
+        "id": "sdg9",
+        "className": "sdg-item sdg-9",
+        "title": "ODS 9: Indústria, Inovação e Infraestrutura",
+        "target": "Meta 9.4:",
+        "targetText": "Modernizar a infraestrutura para tornar os sistemas mais eficientes no uso de recursos e ambientalmente adequados.",
+        "contribution": "O FireForm é um software gratuito e de código aberto que roda em um computador comum com modelos de IA de pesos abertos, permitindo que os órgãos modernizem sua burocracia sem nova infraestrutura ou licenças."
+      }
+    ]
+  },
+  "ownership": {
+    "heading": "Propriedade e Responsabilidade Claras",
+    "p1": "De acordo com os requisitos da Digital Public Goods Alliance para Software Aberto, a propriedade e a responsabilidade do projeto FireForm e de todos os seus ativos produzidos são claramente definidas.",
+    "p2Label": "Entidade Responsável:",
+    "p2Text": "A propriedade intelectual e os direitos autorais do código do software e do conteúdo pertencem aos criadores originais principais: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés e Jan Sans.",
+    "p3": "Essa titularidade é documentada publicamente e verificável em todos os ativos do nosso projeto:",
+    "li1Label": "Licença de Software:",
+    "li1Before": "Detalhada em nossa ",
+    "li1Link": "Licença MIT",
+    "li1After": " pública.",
+    "li2Label": "Repositório de Código-Fonte:",
+    "li2Before": "Declarada explicitamente na nossa página ",
+    "li2Link": "README do GitHub",
+    "li2After": ".",
+    "li3Label": "Site Público:",
+    "li3Text": "Documentada aqui no site oficial do nosso projeto."
+  },
+  "independence": {
+    "heading": "Independência de Plataforma e Padrões Abertos",
+    "p1": "O FireForm não possui dependências proprietárias obrigatórias nem componentes fechados que restrinjam sua Licença MIT.",
+    "items": {
+      "frontend": "<strong>Frontend:</strong> React, Electron, Node.js (declarados em <code>package.json</code>).",
+      "backend": "<strong>Backend:</strong> Python e FastAPI, com SQLite por padrão ou PostgreSQL (declarados em <code>requirements.txt</code>).",
+      "ai": "<strong>Sistema de IA:</strong> Ollama com modelos de pesos abertos (padrão <code>qwen2.5:3b</code>), ou llama.cpp ou qualquer servidor compatível com OpenAI, com o endereço do servidor definido pelo usuário. Provedores na nuvem (Gemini, OpenAI, Anthropic) são opcionais e usados apenas se o usuário adicionar uma chave de API.",
+      "voice": "<strong>Transcrição de voz:</strong> faster-whisper, executado localmente."
+    },
+    "sbomLabel": "Grafo de dependências (SBOM):",
+    "sbomBefore": "Você pode visualizar o grafo completo de dependências no nosso ",
+    "sbomLink": "repositório do GitHub",
+    "sbomAfter": "."
+  },
+  "extraction": {
+    "heading": "Mecanismo para Extração de Dados",
+    "p1": "Bens públicos digitais devem permitir que dados e conteúdo sejam extraídos ou importados em formato não proprietário. No FireForm:",
+    "items": [
+      {
+        "label": "JSON:",
+        "text": "Os valores extraídos pelo modelo são estruturados em JSON."
+      },
+      {
+        "label": "PDF:",
+        "text": "Os formulários preenchidos são arquivos PDF padrão salvos no seu computador."
+      },
+      {
+        "label": "Armazenamento aberto:",
+        "text": "Modelos e envios são armazenados em um banco de dados SQLite por padrão (PostgreSQL também é suportado), ambos legíveis por ferramentas padrão."
+      },
+      {
+        "label": "Acesso via API:",
+        "text": "O backend local em FastAPI expõe endpoints REST para acesso programático."
+      }
+    ]
+  },
+  "privacy": {
+    "heading": "Privacidade desde o Design e Não Causar Danos",
+    "p1": "Relatórios de incidentes costumam conter informações pessoais e médicas. O FireForm é local por padrão: com um modelo local, narrativas, modelos e formulários preenchidos permanecem no seu computador.",
+    "p2": "Se o usuário escolher um provedor na nuvem ou um servidor de modelo em outra máquina, o FireForm envia o texto do incidente e os campos do formulário para esse serviço. Consultas de clima e endereço enviam dados de localização. Na primeira execução, o modelo de IA é baixado. O FireForm não tem servidor central nem telemetria. Manter o processamento local pode ajudar organizações a cumprir suas próprias obrigações sob leis como HIPAA, CCPA e GDPR; o FireForm em si não é certificado por nenhuma delas.",
+    "cta": "Política de Privacidade"
+  }
+}

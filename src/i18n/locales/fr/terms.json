@@ -1,0 +1,53 @@
+{
+  "header": {
+    "badgeStars": "Open source, MIT",
+    "badgeText": "Logiciel de service public",
+    "title": "Conditions d’utilisation",
+    "subtitle": "En téléchargeant, installant ou utilisant FireForm, vous acceptez les conditions suivantes. Veuillez les lire attentivement.",
+    "updated": "Dernière mise à jour : octobre 2026"
+  },
+  "s1": {
+    "heading": "1. Acceptation des conditions",
+    "p1": "Les présentes Conditions d’utilisation («\u00a0Conditions\u00a0») régissent votre accès et votre utilisation de l’application FireForm, de son code source, de sa documentation et des documents associés (collectivement, le «\u00a0Logiciel\u00a0»). En utilisant le Logiciel, vous confirmez avoir au moins 18 ans (ou l’âge de la majorité dans votre juridiction) et disposer de l’autorité légale nécessaire pour accepter ces Conditions en votre nom ou au nom de l’organisation que vous représentez."
+  },
+  "s2": {
+    "heading": "2. Licence open source",
+    "p1": "FireForm est publié sous <strong>licence MIT</strong>. Vous êtes libre d’utiliser, copier, modifier, fusionner, publier, distribuer, sous-licencier et/ou vendre des copies du Logiciel selon les conditions énoncées dans le fichier LICENSE inclus dans chaque distribution et disponible dans notre <licenseLink>dépôt GitHub</licenseLink>.",
+    "p2": "Aucune disposition des présentes Conditions ne restreint les droits accordés par la licence MIT ; elles visent uniquement à clarifier les responsabilités et limitations non traitées par cette licence."
+  },
+  "s3": {
+    "heading": "3. Utilisation autorisée",
+    "p1": "Vous pouvez utiliser FireForm à toute fin légale, notamment :",
+    "items": [
+      "Utilisation interne par les services d’urgence, les agences de sécurité publique et les services d’incendie.",
+      "Projets de recherche, académiques et non commerciaux.",
+      "Déploiements commerciaux, sous réserve de respecter les obligations d’attribution de la licence MIT.",
+      "Développement d’œuvres dérivées ou d’intégrations, conformément aux termes de la licence MIT."
+    ]
+  },
+  "s4": {
+    "heading": "4. Utilisations interdites",
+    "p1": "Vous ne devez pas utiliser FireForm pour :",
+    "items": [
+      "Enfreindre toute loi ou réglementation applicable, y compris en matière de protection des données, de confidentialité et de déclaration de sécurité publique.",
+      "Générer intentionnellement des rapports d’incident faux, frauduleux ou trompeurs.",
+      "Porter atteinte aux droits de propriété intellectuelle de tiers.",
+      "Introduire des logiciels malveillants, failles ou autre code nuisible dans le Logiciel ou ses dépendances.",
+      "Utiliser le Logiciel d’une manière mettant en danger la santé ou la sécurité d’une personne."
+    ]
+  },
+  "s5": {
+    "heading": "5. Absence de garantie et limitation de responsabilité",
+    "p1": "LE LOGICIEL EST FOURNI <strong>«\u00a0TEL QUEL\u00a0»</strong>, SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, SANS S’Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D’ADÉQUATION À UN USAGE PARTICULIER ET D’ABSENCE DE CONTREFAÇON.",
+    "p2": "DANS LA MESURE MAXIMALE AUTORISÉE PAR LA LOI APPLICABLE, EN AUCUN CAS LES CONTRIBUTEURS, MAINTENEURS, SPONSORS OU ORGANISATIONS AFFILIÉES DE FIREFORM NE POURRONT ÊTRE TENUS RESPONSABLES DE DOMMAGES INDIRECTS, ACCESSOIRES, SPÉCIAUX, CONSÉCUTIFS OU PUNITIFS RÉSULTANT DE L’UTILISATION OU DE L’IMPOSSIBILITÉ D’UTILISER LE LOGICIEL."
+  },
+  "s6": {
+    "heading": "6. Contenu généré par l’utilisateur et composants tiers",
+    "p1": "Par défaut, FireForm traite les données localement sur votre appareil. Vous conservez l’entière propriété de tous les rapports d’incident, modèles, enregistrements vocaux et autres données que vous créez ou importez. Nous n’accédons pas à vos données et ne les stockons pas. Si vous choisissez un fournisseur d’IA cloud facultatif ou utilisez les recherches météo ou d’adresse, les données nécessaires à cette requête sont transmises au tiers concerné (voir la <privacyLink>Politique de confidentialité</privacyLink>).",
+    "p2": "FireForm intègre des logiciels tiers, notamment Ollama pour l’inférence LLM locale et faster-whisper pour la transcription vocale locale. Votre utilisation de ces composants est régie par leurs licences respectives."
+  },
+  "s7": {
+    "heading": "7. Contact",
+    "p1": "Si vous avez des questions concernant ces Conditions, veuillez contacter les mainteneurs principaux via notre <repoLink>dépôt GitHub</repoLink>."
+  }
+}

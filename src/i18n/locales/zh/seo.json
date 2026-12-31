@@ -1,0 +1,260 @@
+{
+  "/": {
+    "title": "FireForm — 报告一次，处处归档 | 本地 AI PDF 表单填写工具",
+    "description": "FireForm 是一款面向一线应急人员的免费开源本地优先 AI 工具：只需口述或输入一次事件，即可离线自动填写 ICS 和 PDF 表单。经联合国认证的数字公共产品。",
+    "keywords": "FireForm, 应急响应软件, ICS 表单, PDF 表单填写, 本地 AI, llama.cpp, 应急响应, 数字公共产品, 开源",
+    "og": {
+      "title": "FireForm — 报告一次，处处归档",
+      "description": "面向一线应急人员的开源本地优先 AI 工具。只需描述一次事件，即可离线填妥 ICS 与 PDF 表单。经认证的数字公共产品。",
+      "imageAlt": "FireForm — 面向一线应急人员的开源本地优先 AI 表单填写工具"
+    },
+    "twitter": {
+      "title": "FireForm — 报告一次，处处归档",
+      "description": "面向一线应急人员的开源本地优先 AI 工具。只需描述一次事件，即可离线填写 PDF 表单。"
+    }
+  },
+  "/download": {
+    "title": "下载 FireForm v1.1.3（macOS、Windows、Linux）— FireForm",
+    "description": "下载适用于 macOS（.dmg）、Windows（.exe）和 Linux（.AppImage）的 FireForm v1.1.3。免费开源的本地优先 AI 表单填写工具。",
+    "og": {
+      "title": "下载 FireForm v1.1.3 — macOS、Windows 与 Linux",
+      "description": "免费的开源 FireForm 桌面安装程序，内置 AI 在您的电脑本地运行。"
+    },
+    "twitter": {
+      "title": "下载 FireForm v1.1.3 — macOS、Windows 与 Linux",
+      "description": "免费的开源 FireForm 桌面安装程序，内置 AI 在您的电脑本地运行。"
+    }
+  },
+  "/dpg": {
+    "title": "数字公共产品与联合国可持续发展目标 — FireForm",
+    "description": "FireForm 是一款经认证的开源数字公共产品，契合联合国可持续发展目标 16、11 和 9。",
+    "og": {
+      "title": "数字公共产品与联合国可持续发展目标 — FireForm",
+      "description": "FireForm 如何契合联合国可持续发展目标 16、11 和 9 以及数字公共产品标准。"
+    },
+    "twitter": {
+      "title": "数字公共产品与联合国可持续发展目标 — FireForm",
+      "description": "FireForm 如何契合联合国可持续发展目标 16、11 和 9 以及数字公共产品标准。"
+    }
+  },
+  "/privacy": {
+    "title": "隐私政策 — FireForm",
+    "description": "FireForm 隐私政策：默认本地优先处理，并透明说明数据在何种情况下可能离开您的电脑。",
+    "og": {
+      "title": "隐私政策 — FireForm",
+      "description": "FireForm 隐私政策：默认本地优先，以及数据何时可能离开您的电脑。"
+    }
+  },
+  "/terms": {
+    "title": "服务条款 — FireForm",
+    "description": "使用 FireForm 开源桌面应用的服务条款与 MIT 许可证条件。",
+    "og": {
+      "title": "服务条款 — FireForm",
+      "description": "FireForm 服务条款与 MIT 许可证条件。"
+    }
+  },
+  "/about": {
+    "title": "关于 FireForm — 团队、媒体、贡献与治理",
+    "description": "认识 FireForm 团队，阅读媒体报道，了解如何贡献代码，并查阅我们的隐私政策与服务条款。",
+    "og": {
+      "title": "关于 FireForm — 团队、媒体、贡献与治理",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "关于 FireForm — 团队、媒体、贡献与治理",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/about/contribute": {
+    "title": "如何贡献 — FireForm",
+    "description": "为 FireForm 贡献代码、事件 PDF 模板或文档。",
+    "og": {
+      "title": "如何贡献 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "如何贡献 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/about/news": {
+    "title": "新闻与媒体 — FireForm",
+    "description": "来自 FireForm 的媒体报道、引言、联合国 Reboot the Earth 故事、DPGA 认证及 LinkedIn 动态。",
+    "og": {
+      "title": "新闻与媒体 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "新闻与媒体 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/about/publications": {
+    "title": "论文与文章 — FireForm",
+    "description": "FireForm 团队的研究论文与技术文章，包括我们在 Zenodo 上发布的本地 LLM 应急表单填写基准测试论文。",
+    "og": {
+      "title": "论文与文章 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "论文与文章 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/about/team": {
+    "title": "团队与创始人 — FireForm",
+    "description": "认识共同打造 FireForm 的 5 位创始人、维护者与贡献者。",
+    "og": {
+      "title": "团队与创始人 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "团队与创始人 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/products": {
+    "title": "产品与平台模块 — FireForm",
+    "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。",
+    "og": {
+      "title": "产品与平台模块 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    },
+    "twitter": {
+      "title": "产品与平台模块 — FireForm",
+      "description": "探索 FireForm 的全部模块：离线 Whisper 语音转文字、自动化 PDF 填写、本地 llama.cpp AI、系统原生数字签名、模板包、分析与周期性报告。"
+    }
+  },
+  "/products/digital-signing": {
+    "title": "数字证书签名 — FireForm",
+    "description": "使用 macOS 钥匙串或 Windows 证书库中的证书对已填写 PDF 进行加密签名，无需在 FireForm 中保存密码。",
+    "og": {
+      "title": "数字证书签名 — FireForm",
+      "description": "使用 macOS 钥匙串或 Windows 证书库中的证书对已填写 PDF 进行加密签名，无需在 FireForm 中保存密码。"
+    },
+    "twitter": {
+      "title": "数字证书签名 — FireForm",
+      "description": "使用 macOS 钥匙串或 Windows 证书库中的证书对已填写 PDF 进行加密签名，无需在 FireForm 中保存密码。"
+    }
+  },
+  "/products/form-filling": {
+    "title": "自动化表单填写 — FireForm",
+    "description": "将单次输入或口述的事件叙述转化为准确填充的 ICS 及机构 PDF 表单，同时保留人工复核控制权。",
+    "og": {
+      "title": "自动化表单填写 — FireForm",
+      "description": "将单次输入或口述的事件叙述转化为准确填充的 ICS 及机构 PDF 表单，同时保留人工复核控制权。"
+    },
+    "twitter": {
+      "title": "自动化表单填写 — FireForm",
+      "description": "将单次输入或口述的事件叙述转化为准确填充的 ICS 及机构 PDF 表单，同时保留人工复核控制权。"
+    }
+  },
+  "/products/languages": {
+    "title": "多语言支持 — FireForm",
+    "description": "在英语、西班牙语和加泰罗尼亚语之间切换 FireForm 的界面与 AI 提取提示词。",
+    "og": {
+      "title": "多语言支持 — FireForm",
+      "description": "在英语、西班牙语和加泰罗尼亚语之间切换 FireForm 的界面与 AI 提取提示词。"
+    },
+    "twitter": {
+      "title": "多语言支持 — FireForm",
+      "description": "在英语、西班牙语和加泰罗尼亚语之间切换 FireForm 的界面与 AI 提取提示词。"
+    }
+  },
+  "/products/llm-providers": {
+    "title": "LLM 提供商与模型 — FireForm",
+    "description": "使用 FireForm 内置的 llama.cpp 引擎运行本地 GGUF 模型，连接 Ollama，或按需使用 OpenAI、Gemini 或 Anthropic。",
+    "og": {
+      "title": "LLM 提供商与模型 — FireForm",
+      "description": "使用 FireForm 内置的 llama.cpp 引擎运行本地 GGUF 模型，连接 Ollama，或按需使用 OpenAI、Gemini 或 Anthropic。"
+    },
+    "twitter": {
+      "title": "LLM 提供商与模型 — FireForm",
+      "description": "使用 FireForm 内置的 llama.cpp 引擎运行本地 GGUF 模型，连接 Ollama，或按需使用 OpenAI、Gemini 或 Anthropic。"
+    }
+  },
+  "/products/periodic-reports": {
+    "title": "周期性报告 — FireForm",
+    "description": "直接从 FireForm 历史记录生成 PDF 或 JSON 格式的结构化月度、季度和年度事件汇总报告。",
+    "og": {
+      "title": "周期性报告 — FireForm",
+      "description": "直接从 FireForm 历史记录生成 PDF 或 JSON 格式的结构化月度、季度和年度事件汇总报告。"
+    },
+    "twitter": {
+      "title": "周期性报告 — FireForm",
+      "description": "直接从 FireForm 历史记录生成 PDF 或 JSON 格式的结构化月度、季度和年度事件汇总报告。"
+    }
+  },
+  "/products/profile-context": {
+    "title": "人员档案上下文 — FireForm",
+    "description": "保存您的人员姓名、职业、角色以及警号/编号或站队 ID 等自定义属性，自动填充身份字段。",
+    "og": {
+      "title": "人员档案上下文 — FireForm",
+      "description": "保存您的人员姓名、职业、角色以及警号/编号或站队 ID 等自定义属性，自动填充身份字段。"
+    },
+    "twitter": {
+      "title": "人员档案上下文 — FireForm",
+      "description": "保存您的人员姓名、职业、角色以及警号/编号或站队 ID 等自定义属性，自动填充身份字段。"
+    }
+  },
+  "/products/service-analyzer": {
+    "title": "服务状态分析器 — FireForm",
+    "description": "使用 FireForm 的服务状态分析器，数秒内诊断后端、数据库、Whisper、Ollama 和 llama.cpp 的连接状态与端口延迟。",
+    "og": {
+      "title": "服务状态分析器 — FireForm",
+      "description": "使用 FireForm 的服务状态分析器，数秒内诊断后端、数据库、Whisper、Ollama 和 llama.cpp 的连接状态与端口延迟。"
+    },
+    "twitter": {
+      "title": "服务状态分析器 — FireForm",
+      "description": "使用 FireForm 的服务状态分析器，数秒内诊断后端、数据库、Whisper、Ollama 和 llama.cpp 的连接状态与端口延迟。"
+    }
+  },
+  "/products/submissions-analytics": {
+    "title": "提交记录与分析 — FireForm",
+    "description": "在 FireForm 提交记录与分析中浏览历史已填表单、复制事件叙述、查看 PDF 并追踪归档趋势。",
+    "og": {
+      "title": "提交记录与分析 — FireForm",
+      "description": "在 FireForm 提交记录与分析中浏览历史已填表单、复制事件叙述、查看 PDF 并追踪归档趋势。"
+    },
+    "twitter": {
+      "title": "提交记录与分析 — FireForm",
+      "description": "在 FireForm 提交记录与分析中浏览历史已填表单、复制事件叙述、查看 PDF 并追踪归档趋势。"
+    }
+  },
+  "/products/template-packs": {
+    "title": "模板包（ZIP）— FireForm",
+    "description": "借助 FireForm 带完整性校验的 ZIP 导入与导出功能，在各站队间共享标准化的 PDF 模板包。",
+    "og": {
+      "title": "模板包（ZIP）— FireForm",
+      "description": "借助 FireForm 带完整性校验的 ZIP 导入与导出功能，在各站队间共享标准化的 PDF 模板包。"
+    },
+    "twitter": {
+      "title": "模板包（ZIP）— FireForm",
+      "description": "借助 FireForm 带完整性校验的 ZIP 导入与导出功能，在各站队间共享标准化的 PDF 模板包。"
+    }
+  },
+  "/products/template-studio": {
+    "title": "模板工作室 — FireForm",
+    "description": "使用 FireForm 的交互式工作室界面设计、检查并自定义可填写的 PDF 模板。",
+    "og": {
+      "title": "模板工作室 — FireForm",
+      "description": "使用 FireForm 的交互式工作室界面设计、检查并自定义可填写的 PDF 模板。"
+    },
+    "twitter": {
+      "title": "模板工作室 — FireForm",
+      "description": "使用 FireForm 的交互式工作室界面设计、检查并自定义可填写的 PDF 模板。"
+    }
+  },
+  "/products/voice-recognition": {
+    "title": "语音转文字识别 — FireForm",
+    "description": "使用 FireForm 的本地 Whisper 语音转文字引擎与实时流式转写功能离线口述事件报告。",
+    "og": {
+      "title": "语音转文字识别 — FireForm",
+      "description": "使用 FireForm 的本地 Whisper 语音转文字引擎与实时流式转写功能离线口述事件报告。"
+    },
+    "twitter": {
+      "title": "语音转文字识别 — FireForm",
+      "description": "使用 FireForm 的本地 Whisper 语音转文字引擎与实时流式转写功能离线口述事件报告。"
+    }
+  }
+}

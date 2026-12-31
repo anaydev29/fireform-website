@@ -1,0 +1,59 @@
+{
+  "header": {
+    "badgeStars": "Confidentialité dès la conception",
+    "badgeText": "Local par défaut",
+    "title": "Politique de confidentialité",
+    "subtitle": "FireForm est local par défaut. Avec un modèle d’IA local, vos notes d’incident, vos modèles et vos formulaires remplis restent sur votre ordinateur. Cette page précise dans quels cas des données peuvent en sortir."
+  },
+  "s1": {
+    "heading": "1. Architecture locale par défaut",
+    "p1": "Par défaut, FireForm traite l’ensemble des données sur votre ordinateur. L’extraction d’informations s’appuie sur un grand modèle de langage (LLM) local via Ollama, et la transcription vocale utilise faster-whisper, également exécuté localement.",
+    "p2": "Nous n’exploitons aucun serveur central collectant vos données et FireForm n’envoie aucune télémétrie. Nous ne collectons, ne traitons ni ne partageons vos données personnelles identifiables.",
+    "p3": "Les données quittent votre ordinateur uniquement dans les cas suivants :",
+    "items": [
+      {
+        "label": "Fournisseurs d’IA cloud (facultatif) :",
+        "text": "Si vous ajoutez une clé API pour Gemini, OpenAI ou Anthropic et sélectionnez ce fournisseur, le texte de l’incident et les champs du formulaire lui sont transmis et traités selon ses propres conditions et politique de confidentialité."
+      },
+      {
+        "label": "Recherches météo et d’adresse (facultatif) :",
+        "text": "Lorsque vous les utilisez, FireForm envoie le lieu saisi à Open-Meteo (météo) ou OpenStreetMap Nominatim (adresse)."
+      },
+      {
+        "label": "Téléchargements :",
+        "text": "Au premier lancement, FireForm télécharge le modèle d’IA via Ollama. Sous Windows, l’installateur peut également télécharger Ollama lui-même."
+      }
+    ]
+  },
+  "s2": {
+    "heading": "2. Collecte et utilisation des données",
+    "p1": "Les seules données traitées par FireForm sont celles que vous saisissez (mémos vocaux, notes texte et modèles PDF) pour remplir vos formulaires. Elles sont stockées sur votre ordinateur dans une base de données locale (SQLite par défaut) et sous forme de fichiers. Vous conservez l’entière propriété et le contrôle total de ces données, et pouvez les supprimer ou les exporter à tout moment.",
+    "p2": "Comme les données restent sur votre appareil sauf choix explicite d’un fournisseur cloud ou d’une recherche en ligne, la gestion du consentement et des demandes des personnes concernées relève de l’utilisateur ou de l’organisation qui déploie l’outil (par exemple, un service d’incendie et de secours)."
+  },
+  "s3": {
+    "heading": "3. Lois applicables",
+    "p1": "FireForm n’est certifié au titre d’aucune législation sur la confidentialité ou les données de santé. Conserver le traitement sur le poste local peut aider les organisations utilisatrices à satisfaire leurs propres obligations, notamment dans le cadre de :",
+    "items": [
+      {
+        "label": "Health Insurance Portability and Accountability Act (HIPAA) :",
+        "text": "Avec un modèle local, les données d’intervention médicale et de secours restent sur l’appareil. L’usage d’un fournisseur cloud les lui transmet ; vérifiez vos obligations avant d’activer cette option."
+      },
+      {
+        "label": "California Consumer Privacy Act (CCPA) / CPRA :",
+        "text": "Nous ne partageons ni ne vendons de données de consommateurs."
+      },
+      {
+        "label": "Règlement général sur la protection des données (RGPD) :",
+        "text": "Le traitement local évite tout transfert transfrontalier, sauf si vous choisissez un fournisseur cloud ou une recherche en ligne."
+      }
+    ]
+  },
+  "s4": {
+    "heading": "4. Nous contacter",
+    "before": "Pour toute question concernant cette politique de confidentialité ou la gestion des données par FireForm, veuillez contacter les mainteneurs via notre ",
+    "githubLink": "dépôt GitHub",
+    "middle": " ou sur ",
+    "discordLink": "Discord",
+    "after": "."
+  }
+}
