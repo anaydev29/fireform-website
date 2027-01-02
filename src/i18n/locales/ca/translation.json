@@ -435,30 +435,88 @@
     "viewAllProducts": "Explora productes"
   },
   "tutorial": {
-    "title": "El teu primer informe a FireForm",
-    "lead": "És la primera vegada que fas servir FireForm? Segueix aquests passos en ordre.",
-    "more": "Més informació",
-    "steps": [
+    "title": "Guia d’usuari de FireForm",
+    "lead": "Crea una plantilla, descriu un incident i obtén un PDF emplenat.",
+    "onThisPage": "En aquesta pàgina",
+    "sections": [
       {
-        "title": "Instal·la FireForm",
-        "description": "Descarrega l’aplicació i completa la configuració inicial."
+        "id": "setup",
+        "title": "Configurar FireForm",
+        "intro": "Instal·la FireForm i obre Settings.",
+        "to": "/download/#tutorial",
+        "link": "Tutorial d’instal·lació",
+        "steps": [
+          "A AI Model, tria un proveïdor i un model.",
+          "A User Profile, escriu el teu nom, professió i càrrec.",
+          "A Language & Region, tria el teu idioma."
+        ],
+        "note": "Pots fer servir un model local o un proveïdor en línia amb la teva clau API."
       },
       {
-        "title": "Tria una plantilla",
-        "description": "Selecciona el formulari que necessites o configura la teva pròpia plantilla."
+        "id": "create-template",
+        "title": "Crear una plantilla",
+        "intro": "Fes servir un PDF que ja tingui camps emplenables. Afegir un camp a FireForm no dibuixa una casella nova al PDF.",
+        "steps": [
+          "Obre Templates Library i fes clic a New Template.",
+          "Puja el teu PDF. FireForm en carrega els camps.",
+          "Escriu un nom i per a què serveix el formulari. La IA ho fa servir com a context.",
+          "Compara Form Fields amb les caselles de la vista prèvia.",
+          "Desa la plantilla."
+        ],
+        "note": "Posa a cada camp del PDF una etiqueta clara, com ara **Incident date**."
       },
       {
-        "title": "Descriu l’incident",
-        "description": "Escriu o dicta què ha passat."
+        "id": "fill-form",
+        "title": "Emplenar un formulari",
+        "intro": "Exemple de descripció: Fire at 24 Test Street on 5 March 2026. Three people were injured. We put out the fire with water.",
+        "steps": [
+          "Obre la plantilla a Studio i selecciona AI Form Filler.",
+          "Descriu l’incident: data, adreça, ferits i mesures preses.",
+          "Fes clic a Auto-Fill & Generate PDF.",
+          "Revisa cada valor. Les dates apareixen com a mes/dia/any."
+        ],
+        "note": "Inclou data, adreça, tipus d’incident, ferits i mesures preses. També pots fer servir **Dictate**, **Weather** i **Address**."
       },
       {
-        "title": "Emplena el formulari",
-        "description": "El model fa servir les teves notes per emplenar els camps que pot identificar."
+        "id": "submissions",
+        "title": "Enviaments i analítiques",
+        "intro": "Escriure a la vista prèvia del PDF no crea cap enviament.",
+        "steps": [
+          "Obre Submissions & Analytics.",
+          "Fes clic a View PDF per obrir un formulari generat.",
+          "Fes servir Analytics Dashboard per veure totals i tendències."
+        ],
+        "note": "**Analytics Dashboard** també mostra la plantilla més usada i els termes freqüents."
       },
       {
-        "title": "Revisa i exporta",
-        "description": "Comprova el PDF, corregeix errors i afegeix el que falti abans de compartir-lo."
+        "id": "reports",
+        "title": "Informes",
+        "intro": "Crea un resum dels teus enviaments.",
+        "steps": [
+          "Obre Reports i tria Monthly, Quarterly o Annual.",
+          "Tria el període i PDF o JSON.",
+          "Fes clic a Generate report."
+        ],
+        "note": "Un informe cobreix els enviaments del període que triïs."
+      },
+      {
+        "id": "troubleshooting",
+        "title": "Resolució de problemes",
+        "intro": "Si l’aplicació s’obre però res no funciona, comprova que la unitat del sistema tingui espai lliure i reinicia FireForm.",
+        "steps": [],
+        "note": "Encara no funciona? Reinicia l’ordinador i reinstal·la FireForm."
       }
+    ],
+    "badge": "Guia d’usuari",
+    "cards": [
+      "Configura els ajustos",
+      "Puja un PDF emplenable",
+      "Descriu i exporta"
+    ],
+    "groups": [
+      "Primers passos",
+      "Flux principal",
+      "Gestió i ajuda"
     ]
   }
 }

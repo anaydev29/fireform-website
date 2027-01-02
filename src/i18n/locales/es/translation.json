@@ -435,30 +435,88 @@
     "viewAllProducts": "Explorar productos"
   },
   "tutorial": {
-    "title": "Tu primer informe en FireForm",
-    "lead": "¿Es tu primera vez con FireForm? Sigue estos pasos en orden.",
-    "more": "Más información",
-    "steps": [
+    "title": "Guía de usuario de FireForm",
+    "lead": "Crea una plantilla, describe un incidente y obtén un PDF rellenado.",
+    "onThisPage": "En esta página",
+    "sections": [
       {
-        "title": "Instala FireForm",
-        "description": "Descarga la aplicación y completa la configuración inicial."
+        "id": "setup",
+        "title": "Configurar FireForm",
+        "intro": "Instala FireForm y abre Settings.",
+        "to": "/download/#tutorial",
+        "link": "Tutorial de instalación",
+        "steps": [
+          "En AI Model, elige un proveedor y un modelo.",
+          "En User Profile, escribe tu nombre, profesión y cargo.",
+          "En Language & Region, elige tu idioma."
+        ],
+        "note": "Puedes usar un modelo local o un proveedor en línea con tu clave API."
       },
       {
-        "title": "Elige una plantilla",
-        "description": "Selecciona el formulario que necesitas o configura tu propia plantilla."
+        "id": "create-template",
+        "title": "Crear una plantilla",
+        "intro": "Usa un PDF que ya tenga campos rellenables. Añadir un campo en FireForm no dibuja una casilla nueva en el PDF.",
+        "steps": [
+          "Abre Templates Library y pulsa New Template.",
+          "Sube tu PDF. FireForm carga sus campos.",
+          "Escribe un nombre y para qué sirve el formulario. La IA lo usa como contexto.",
+          "Compara Form Fields con las casillas de la vista previa.",
+          "Guarda la plantilla."
+        ],
+        "note": "Pon a cada campo del PDF una etiqueta clara, como **Incident date**."
       },
       {
-        "title": "Describe el incidente",
-        "description": "Escribe o dicta lo que ha ocurrido."
+        "id": "fill-form",
+        "title": "Rellenar un formulario",
+        "intro": "Ejemplo de descripción: Fire at 24 Test Street on 5 March 2026. Three people were injured. We put out the fire with water.",
+        "steps": [
+          "Abre tu plantilla en Studio y selecciona AI Form Filler.",
+          "Describe el incidente: fecha, dirección, heridos y medidas tomadas.",
+          "Pulsa Auto-Fill & Generate PDF.",
+          "Revisa cada valor. Las fechas aparecen como mes/día/año."
+        ],
+        "note": "Incluye fecha, dirección, tipo de incidente, heridos y medidas tomadas. También puedes usar **Dictate**, **Weather** y **Address**."
       },
       {
-        "title": "Rellena el formulario",
-        "description": "El modelo usa tus notas para rellenar los campos que puede identificar."
+        "id": "submissions",
+        "title": "Envíos y analíticas",
+        "intro": "Escribir en la vista previa del PDF no crea un envío.",
+        "steps": [
+          "Abre Submissions & Analytics.",
+          "Pulsa View PDF para abrir un formulario generado.",
+          "Usa Analytics Dashboard para ver totales y tendencias."
+        ],
+        "note": "**Analytics Dashboard** también muestra la plantilla más usada y los términos frecuentes."
       },
       {
-        "title": "Revisa y exporta",
-        "description": "Comprueba el PDF, corrige errores y añade lo que falte antes de compartirlo."
+        "id": "reports",
+        "title": "Informes",
+        "intro": "Crea un resumen de tus envíos.",
+        "steps": [
+          "Abre Reports y elige Monthly, Quarterly o Annual.",
+          "Elige el periodo y PDF o JSON.",
+          "Pulsa Generate report."
+        ],
+        "note": "Un informe cubre los envíos del periodo que elijas."
+      },
+      {
+        "id": "troubleshooting",
+        "title": "Solución de problemas",
+        "intro": "Si la aplicación se abre pero nada funciona, comprueba que la unidad del sistema tenga espacio libre y reinicia FireForm.",
+        "steps": [],
+        "note": "¿Sigue sin funcionar? Reinicia el ordenador y reinstala FireForm."
       }
+    ],
+    "badge": "Guía de usuario",
+    "cards": [
+      "Configura los ajustes",
+      "Sube un PDF rellenable",
+      "Describe y exporta"
+    ],
+    "groups": [
+      "Primeros pasos",
+      "Flujo principal",
+      "Gestión y ayuda"
     ]
   }
 }

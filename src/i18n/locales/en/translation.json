@@ -435,30 +435,88 @@
     "viewAllProducts": "Explore Products"
   },
   "tutorial": {
-    "title": "Your first report in FireForm",
-    "lead": "New to FireForm? Follow these steps in order.",
-    "more": "Learn more",
-    "steps": [
+    "title": "FireForm User Guide",
+    "lead": "Create a template, describe an incident and get a filled PDF.",
+    "onThisPage": "On this page",
+    "sections": [
       {
-        "title": "Install FireForm",
-        "description": "Download the app and finish the first-time setup."
+        "id": "setup",
+        "title": "Set up FireForm",
+        "intro": "Install FireForm, then open Settings.",
+        "to": "/download/#tutorial",
+        "link": "Installation tutorial",
+        "steps": [
+          "Under AI Model, choose a provider and a model.",
+          "Under User Profile, enter your name, profession and role.",
+          "Under Language & Region, choose your language."
+        ],
+        "note": "You can use a local model, or an online provider with your API key."
       },
       {
-        "title": "Choose a template",
-        "description": "Pick the form you need to fill, or set up your own template."
+        "id": "create-template",
+        "title": "Create a template",
+        "intro": "Use a PDF that already has fillable fields. Adding a field in FireForm does not draw a new box on the PDF.",
+        "steps": [
+          "Open Templates Library and click New Template.",
+          "Upload your PDF. FireForm loads its fields.",
+          "Enter a name and say what the form is for. The AI uses this as context.",
+          "Check Form Fields against the boxes in the preview.",
+          "Save the template."
+        ],
+        "note": "Give each PDF field a clear label, such as **Incident date**."
       },
       {
-        "title": "Describe the incident",
-        "description": "Type or dictate what happened."
+        "id": "fill-form",
+        "title": "Fill a form",
+        "intro": "Example description: Fire at 24 Test Street on 5 March 2026. Three people were injured. We put out the fire with water.",
+        "steps": [
+          "Open your template in Studio and select AI Form Filler.",
+          "Describe the incident, including date, address, injuries and actions taken.",
+          "Click Auto-Fill & Generate PDF.",
+          "Check every value. Dates appear as month/day/year."
+        ],
+        "note": "Include date, address, incident type, injuries and actions taken. You can also use **Dictate**, **Weather** and **Address**."
       },
       {
-        "title": "Fill the form",
-        "description": "The model uses your notes to fill in the fields it can identify."
+        "id": "submissions",
+        "title": "Submissions and analytics",
+        "intro": "Typing into the PDF preview does not create a submission.",
+        "steps": [
+          "Open Submissions & Analytics.",
+          "Click View PDF to open a generated form.",
+          "Use Analytics Dashboard to see totals and trends."
+        ],
+        "note": "**Analytics Dashboard** also shows your most used template and common terms."
       },
       {
-        "title": "Review and export",
-        "description": "Check the PDF, fix mistakes and add missing details before sharing."
+        "id": "reports",
+        "title": "Reports",
+        "intro": "Create a summary of your submissions.",
+        "steps": [
+          "Open Reports and choose Monthly, Quarterly or Annual.",
+          "Choose the period and PDF or JSON.",
+          "Click Generate report."
+        ],
+        "note": "A report covers the submissions made in the period you choose."
+      },
+      {
+        "id": "troubleshooting",
+        "title": "Troubleshooting",
+        "intro": "If the app opens but nothing works, check that your system drive has free space, then restart FireForm.",
+        "steps": [],
+        "note": "Still not working? Restart your PC, then reinstall FireForm."
       }
+    ],
+    "badge": "User Guide",
+    "cards": [
+      "Configure settings",
+      "Upload a fillable PDF",
+      "Describe and export"
+    ],
+    "groups": [
+      "Getting started",
+      "Core workflow",
+      "Management and help"
     ]
   }
 }
