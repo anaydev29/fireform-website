@@ -141,15 +141,23 @@ describe('i18n parity, lazy loading, switching, persistence, and fallback', () =
       { code: 'fr', expectedLangAttr: 'fr' },
     ];
 
+    const trigger = document.querySelector('.lang-switcher-desktop .lang-trigger') as HTMLButtonElement;
+    expect(trigger).toHaveAttribute('aria-expanded', 'false');
+
     for (const { code, expectedLangAttr } of cases) {
-      const select = document.querySelector('.lang-switcher-desktop select') as HTMLSelectElement;
-      expect(select).toBeTruthy();
+      fireEvent.click(trigger);
+      expect(trigger).toHaveAttribute('aria-expanded', 'true');
+
+      const option = document.querySelector(
+        `.lang-switcher-desktop [role="menuitemradio"][lang="${code}"]`,
+      ) as HTMLButtonElement;
 
       await act(async () => {
-        fireEvent.change(select, { target: { value: code } });
+        fireEvent.click(option);
       });
 
       await waitFor(() => {
+        expect(trigger).toHaveAttribute('aria-expanded', 'false');
         expect(document.documentElement.lang).toBe(expectedLangAttr);
         expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe(code);
         expect(i18n.resolvedLanguage).toBe(code);
@@ -159,10 +167,10 @@ describe('i18n parity, lazy loading, switching, persistence, and fallback', () =
       expect(document.title).toBe(seoBundle['/'].title);
     }
 
-    // Confirm selector exposes the exact required native labels
+    // Confirm selector exposes the exact required native labels and active state
     const optionTexts = Array.from(
-      (document.querySelector('.lang-switcher-desktop select') as HTMLSelectElement).options,
-    ).map((o) => o.text);
+      document.querySelectorAll('.lang-switcher-desktop .lang-option-name'),
+    ).map((el) => el.textContent);
     expect(optionTexts).toEqual([
       'English',
       'Español',
@@ -172,6 +180,66 @@ describe('i18n parity, lazy loading, switching, persistence, and fallback', () =
       'हिन्दी',
       'Français',
     ]);
+    expect(
+      document.querySelector('.lang-switcher-desktop [role="menuitemradio"][aria-checked="true"]'),
+    ).toHaveAttribute('lang', 'fr');
+    expect(document.querySelector('.lang-switcher-desktop .lang-trigger-label')).toHaveTextContent(
+      'Français',
+    );
+  });
+
+  it('supports keyboard navigation, Escape scoping, and outside click', async () => {
+    renderAt('/');
+    const trigger = document.querySelector('.lang-switcher-desktop .lang-trigger') as HTMLButtonElement;
+    const options = Array.from(
+      document.querySelectorAll('.lang-switcher-desktop [role="menuitemradio"]'),
+    ) as HTMLButtonElement[];
+
+    trigger.focus();
+    fireEvent.keyDown(trigger, { key: 'ArrowDown' });
+    expect(trigger).toHaveAttribute('aria-expanded', 'true');
+    await waitFor(() => expect(document.activeElement).toBe(options[0]));
+
+    fireEvent.keyDown(options[0], { key: 'ArrowDown' });
+    expect(document.activeElement).toBe(options[1]);
+    fireEvent.keyDown(options[1], { key: 'End' });
+    expect(document.activeElement).toBe(options[options.length - 1]);
+    fireEvent.keyDown(options[options.length - 1], { key: 'ArrowDown' });
+    expect(document.activeElement).toBe(options[0]);
+    fireEvent.keyDown(options[0], { key: 'ArrowUp' });
+    expect(document.activeElement).toBe(options[options.length - 1]);
+    fireEvent.keyDown(options[options.length - 1], { key: 'Home' });
+    expect(document.activeElement).toBe(options[0]);
+
+    fireEvent.keyDown(options[0], { key: 'Escape' });
+    expect(trigger).toHaveAttribute('aria-expanded', 'false');
+    expect(document.activeElement).toBe(trigger);
+
+    fireEvent.click(trigger);
+    fireEvent.pointerDown(document.body);
+    expect(trigger).toHaveAttribute('aria-expanded', 'false');
+
+    // Tab closes the dropdown without preventing default or forcing focus back to the trigger.
+    fireEvent.keyDown(trigger, { key: 'ArrowDown' });
+    await waitFor(() => expect(document.activeElement).toBe(options[0]));
+    const tabNotPrevented = fireEvent.keyDown(options[0], { key: 'Tab' });
+    expect(tabNotPrevented).toBe(true);
+    expect(document.activeElement).toBe(options[0]);
+    await waitFor(() => expect(trigger).toHaveAttribute('aria-expanded', 'false'));
+
+    // Escape inside the mobile drawer closes only the language menu first.
+    const menuBtn = screen.getByRole('button', { name: 'Navigation menu' });
+    const mobileTrigger = document.querySelector('.lang-switcher-mobile .lang-trigger') as HTMLButtonElement;
+    fireEvent.click(menuBtn);
+    fireEvent.click(mobileTrigger);
+    expect(mobileTrigger).toHaveAttribute('aria-expanded', 'true');
+
+    fireEvent.keyDown(mobileTrigger, { key: 'Escape' });
+    expect(mobileTrigger).toHaveAttribute('aria-expanded', 'false');
+    expect(menuBtn).toHaveAttribute('aria-expanded', 'true');
+
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(menuBtn).toHaveAttribute('aria-expanded', 'false');
   });
 
   it('persists valid stored language and falls back to en on invalid value', () => {
